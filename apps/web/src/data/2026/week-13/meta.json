@@ -1,0 +1,19 @@
+{
+  "gameId": "2026_13_DET_ATL",
+  "gradesVersion": "1.1.0",
+  "pipelineVersion": "1.0.0",
+  "season": 2026,
+  "sources": {
+    "depth_charts": "2026-12-11 12:01:10 EST",
+    "ftn_charting": "2026-12-09 19:00:56 EST",
+    "nextgen_stats": "2026-12-11 02:01:55 EST",
+    "pbp": "2026-12-11 05:03:21 EST",
+    "pfr_advstats": "2026-12-12 01:01:28 EST",
+    "players": "2026-12-11 14:26:50 EST",
+    "schedules": "2026-12-12 01:16:00 EST",
+    "snap_counts": "2026-12-11 07:00:52 EST",
+    "stats_player": "2026-12-11 05:03:21 EST"
+  },
+  "tier": "final",
+  "week": 13
+}

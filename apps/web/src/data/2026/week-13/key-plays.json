@@ -1,0 +1,186 @@
+{
+  "gameId": "2026_13_DET_ATL",
+  "plays": [
+    {
+      "clock": "11:08",
+      "desc": "(11:08) (Shotgun) 16-J.Goff pass short left to 0-J.Gibbs ran ob at 50 for 15 yards (23-D.Hellams).",
+      "down": 3,
+      "epa": 1.99,
+      "playId": 305,
+      "posteam": "DET",
+      "qtr": 1,
+      "tags": [],
+      "wpa": 0.086,
+      "yardline100": 65,
+      "ydstogo": 14
+    },
+    {
+      "clock": "09:20",
+      "desc": "(9:20) 16-J.Goff pass deep middle to 18-I.TeSlaa for 38 yards, TOUCHDOWN.",
+      "down": 1,
+      "epa": 3.244,
+      "playId": 387,
+      "posteam": "DET",
+      "qtr": 1,
+      "tags": [
+        "td",
+        "explosive"
+      ],
+      "wpa": 0.074,
+      "yardline100": 38,
+      "ydstogo": 10
+    },
+    {
+      "clock": "07:10",
+      "desc": "(7:10) (Shotgun) 16-J.Goff sacked in End Zone for -7 yards, SAFETY (55-Z.Smith).",
+      "down": 2,
+      "epa": -2.768,
+      "playId": 599,
+      "posteam": "DET",
+      "qtr": 1,
+      "tags": [
+        "sack"
+      ],
+      "wpa": -0.029,
+      "yardline100": 93,
+      "ydstogo": 13
+    },
+    {
+      "clock": "02:00",
+      "desc": "(2:00) 0-J.Gibbs right tackle to DET 42 for -16 yards (96-Z.Harrison, 56-H.Perkins).",
+      "down": 1,
+      "epa": -1.337,
+      "playId": 1918,
+      "posteam": "DET",
+      "qtr": 2,
+      "tags": [],
+      "wpa": -0.072,
+      "yardline100": 42,
+      "ydstogo": 10
+    },
+    {
+      "clock": "00:04",
+      "desc": "(:04) 39-J.Bates 63 yard field goal is No Good, Wide Right, Center-49-H.Hatten, Holder-3-J.Fox.",
+      "down": 2,
+      "epa": -1.315,
+      "playId": 2228,
+      "posteam": "DET",
+      "qtr": 2,
+      "tags": [
+        "fg"
+      ],
+      "wpa": -0.104,
+      "yardline100": 45,
+      "ydstogo": 10
+    },
+    {
+      "clock": "13:10",
+      "desc": "(13:10) 13-A.Dalton pass deep right intended for 17-Z.Branch INTERCEPTED by 45-D.White (91-T.Williams) at DET 22. 45-D.White to DET 31 for 9 yards (89-C.Woerner).",
+      "down": 1,
+      "epa": -3.267,
+      "playId": 2383,
+      "posteam": "ATL",
+      "qtr": 3,
+      "tags": [
+        "turnover"
+      ],
+      "wpa": -0.118,
+      "yardline100": 52,
+      "ydstogo": 10
+    },
+    {
+      "clock": "05:54",
+      "desc": "(5:54) (Shotgun) 13-A.Dalton pass incomplete short left to 8-K.Pitts.",
+      "down": 4,
+      "epa": -1.962,
+      "playId": 2830,
+      "posteam": "ATL",
+      "qtr": 3,
+      "tags": [
+        "fourth-down"
+      ],
+      "wpa": -0.108,
+      "yardline100": 12,
+      "ydstogo": 3
+    },
+    {
+      "clock": "05:17",
+      "desc": "(5:17) (Shotgun) 16-J.Goff pass short right to 0-J.Gibbs to ATL 38 for 42 yards (12-Av.Terrell).",
+      "down": 2,
+      "epa": 2.055,
+      "playId": 2890,
+      "posteam": "DET",
+      "qtr": 3,
+      "tags": [
+        "explosive"
+      ],
+      "wpa": 0.085,
+      "yardline100": 80,
+      "ydstogo": 2
+    },
+    {
+      "clock": "03:40",
+      "desc": "(3:40) (Shotgun) 16-J.Goff pass short right to 0-J.Gibbs to ATL 16 for 20 yards (31-X.Watts).",
+      "down": 2,
+      "epa": 1.561,
+      "playId": 2937,
+      "posteam": "DET",
+      "qtr": 3,
+      "tags": [
+        "explosive"
+      ],
+      "wpa": 0.073,
+      "yardline100": 36,
+      "ydstogo": 8
+    },
+    {
+      "clock": "01:35",
+      "desc": "(1:35) 0-J.Gibbs left guard for 3 yards, TOUCHDOWN.",
+      "down": 1,
+      "epa": 0.846,
+      "playId": 3014,
+      "posteam": "DET",
+      "qtr": 3,
+      "tags": [
+        "td"
+      ],
+      "wpa": 0.013,
+      "yardline100": 3,
+      "ydstogo": 3
+    },
+    {
+      "clock": "11:20",
+      "desc": "(11:20) 39-J.Bates 29 yard field goal is GOOD, Center-49-H.Hatten, Holder-3-J.Fox.",
+      "down": 4,
+      "epa": 0.086,
+      "playId": 3342,
+      "posteam": "DET",
+      "qtr": 4,
+      "tags": [
+        "fourth-down",
+        "fg"
+      ],
+      "wpa": 0.013,
+      "yardline100": 11,
+      "ydstogo": 7
+    },
+    {
+      "clock": "02:30",
+      "desc": "(2:30) 39-J.Moody 42 yard field goal is GOOD, Center-49-L.McCullough, Holder-16-J.Bailey.",
+      "down": 4,
+      "epa": 0.317,
+      "playId": 4223,
+      "posteam": "ATL",
+      "qtr": 4,
+      "tags": [
+        "fourth-down",
+        "fg"
+      ],
+      "wpa": 0.008,
+      "yardline100": 24,
+      "ydstogo": 9
+    }
+  ],
+  "season": 2026,
+  "week": 13
+}
