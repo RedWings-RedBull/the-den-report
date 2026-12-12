@@ -1,0 +1,32 @@
+{
+  "away": {
+    "score": 20,
+    "team": "DET"
+  },
+  "gameId": "2026_13_DET_ATL",
+  "home": {
+    "score": 12,
+    "team": "ATL"
+  },
+  "kickoffUtc": "2026-12-06T18:00:00Z",
+  "line": {
+    "spread": -6.5,
+    "total": 54.5
+  },
+  "overtime": false,
+  "season": 2026,
+  "team": {
+    "opponent": "ATL",
+    "result": "W",
+    "side": "away"
+  },
+  "tier": "final",
+  "venue": {
+    "roof": "closed",
+    "stadium": "Mercedes-Benz Stadium",
+    "surface": "",
+    "temp": null,
+    "wind": null
+  },
+  "week": 13
+}
