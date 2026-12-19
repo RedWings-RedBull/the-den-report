@@ -1,0 +1,1492 @@
+{
+  "gameId": "2026_14_TEN_DET",
+  "points": [
+    {
+      "oppScore": 0,
+      "playId": 39,
+      "qtr": 1,
+      "secondsRemaining": 3600,
+      "teamScore": 0,
+      "teamWp": 0.552,
+      "vegasTeamWp": 0.783
+    },
+    {
+      "oppScore": 0,
+      "playId": 56,
+      "qtr": 1,
+      "secondsRemaining": 3600,
+      "teamScore": 0,
+      "teamWp": 0.542,
+      "vegasTeamWp": 0.773
+    },
+    {
+      "oppScore": 0,
+      "playId": 78,
+      "qtr": 1,
+      "secondsRemaining": 3564,
+      "teamScore": 0,
+      "teamWp": 0.529,
+      "vegasTeamWp": 0.767
+    },
+    {
+      "oppScore": 0,
+      "playId": 178,
+      "qtr": 1,
+      "secondsRemaining": 3561,
+      "teamScore": 0,
+      "teamWp": 0.499,
+      "vegasTeamWp": 0.755
+    },
+    {
+      "oppScore": 0,
+      "playId": 203,
+      "qtr": 1,
+      "secondsRemaining": 3523,
+      "teamScore": 0,
+      "teamWp": 0.464,
+      "vegasTeamWp": 0.737
+    },
+    {
+      "oppScore": 0,
+      "playId": 227,
+      "qtr": 1,
+      "secondsRemaining": 3516,
+      "teamScore": 0,
+      "teamWp": 0.552,
+      "vegasTeamWp": 0.78
+    },
+    {
+      "oppScore": 0,
+      "playId": 250,
+      "qtr": 1,
+      "secondsRemaining": 3511,
+      "teamScore": 0,
+      "teamWp": 0.534,
+      "vegasTeamWp": 0.771
+    },
+    {
+      "oppScore": 0,
+      "playId": 275,
+      "qtr": 1,
+      "secondsRemaining": 3483,
+      "teamScore": 0,
+      "teamWp": 0.58,
+      "vegasTeamWp": 0.795
+    },
+    {
+      "oppScore": 0,
+      "playId": 307,
+      "qtr": 1,
+      "secondsRemaining": 3447,
+      "teamScore": 0,
+      "teamWp": 0.585,
+      "vegasTeamWp": 0.798
+    },
+    {
+      "oppScore": 0,
+      "playId": 330,
+      "qtr": 1,
+      "secondsRemaining": 3444,
+      "teamScore": 0,
+      "teamWp": 0.558,
+      "vegasTeamWp": 0.786
+    },
+    {
+      "oppScore": 0,
+      "playId": 353,
+      "qtr": 1,
+      "secondsRemaining": 3440,
+      "teamScore": 0,
+      "teamWp": 0.507,
+      "vegasTeamWp": 0.764
+    },
+    {
+      "oppScore": 0,
+      "playId": 378,
+      "qtr": 1,
+      "secondsRemaining": 3431,
+      "teamScore": 0,
+      "teamWp": 0.529,
+      "vegasTeamWp": 0.779
+    },
+    {
+      "oppScore": 0,
+      "playId": 415,
+      "qtr": 1,
+      "secondsRemaining": 3405,
+      "teamScore": 0,
+      "teamWp": 0.528,
+      "vegasTeamWp": 0.779
+    },
+    {
+      "oppScore": 0,
+      "playId": 442,
+      "qtr": 1,
+      "secondsRemaining": 3359,
+      "teamScore": 0,
+      "teamWp": 0.511,
+      "vegasTeamWp": 0.765
+    },
+    {
+      "oppScore": 0,
+      "playId": 464,
+      "qtr": 1,
+      "secondsRemaining": 3322,
+      "teamScore": 0,
+      "teamWp": 0.517,
+      "vegasTeamWp": 0.767
+    },
+    {
+      "oppScore": 0,
+      "playId": 494,
+      "qtr": 1,
+      "secondsRemaining": 3293,
+      "teamScore": 0,
+      "teamWp": 0.524,
+      "vegasTeamWp": 0.765
+    },
+    {
+      "oppScore": 0,
+      "playId": 521,
+      "qtr": 1,
+      "secondsRemaining": 3255,
+      "teamScore": 0,
+      "teamWp": 0.493,
+      "vegasTeamWp": 0.75
+    },
+    {
+      "oppScore": 0,
+      "playId": 546,
+      "qtr": 1,
+      "secondsRemaining": 3224,
+      "teamScore": 0,
+      "teamWp": 0.495,
+      "vegasTeamWp": 0.752
+    },
+    {
+      "oppScore": 0,
+      "playId": 571,
+      "qtr": 1,
+      "secondsRemaining": 3180,
+      "teamScore": 0,
+      "teamWp": 0.511,
+      "vegasTeamWp": 0.752
+    },
+    {
+      "oppScore": 0,
+      "playId": 593,
+      "qtr": 1,
+      "secondsRemaining": 3157,
+      "teamScore": 0,
+      "teamWp": 0.468,
+      "vegasTeamWp": 0.733
+    },
+    {
+      "oppScore": 0,
+      "playId": 628,
+      "qtr": 1,
+      "secondsRemaining": 3148,
+      "teamScore": 0,
+      "teamWp": 0.484,
+      "vegasTeamWp": 0.738
+    },
+    {
+      "oppScore": 0,
+      "playId": 650,
+      "qtr": 1,
+      "secondsRemaining": 3104,
+      "teamScore": 0,
+      "teamWp": 0.517,
+      "vegasTeamWp": 0.745
+    },
+    {
+      "oppScore": 0,
+      "playId": 670,
+      "qtr": 1,
+      "secondsRemaining": 3060,
+      "teamScore": 0,
+      "teamWp": 0.548,
+      "vegasTeamWp": 0.796
+    },
+    {
+      "oppScore": 0,
+      "playId": 698,
+      "qtr": 1,
+      "secondsRemaining": 3053,
+      "teamScore": 0,
+      "teamWp": 0.549,
+      "vegasTeamWp": 0.761
+    },
+    {
+      "oppScore": 0,
+      "playId": 728,
+      "qtr": 1,
+      "secondsRemaining": 3046,
+      "teamScore": 0,
+      "teamWp": 0.531,
+      "vegasTeamWp": 0.75
+    },
+    {
+      "oppScore": 0,
+      "playId": 750,
+      "qtr": 1,
+      "secondsRemaining": 3004,
+      "teamScore": 0,
+      "teamWp": 0.521,
+      "vegasTeamWp": 0.747
+    },
+    {
+      "oppScore": 0,
+      "playId": 775,
+      "qtr": 1,
+      "secondsRemaining": 2967,
+      "teamScore": 0,
+      "teamWp": 0.575,
+      "vegasTeamWp": 0.77
+    },
+    {
+      "oppScore": 0,
+      "playId": 797,
+      "qtr": 1,
+      "secondsRemaining": 2938,
+      "teamScore": 0,
+      "teamWp": 0.587,
+      "vegasTeamWp": 0.783
+    },
+    {
+      "oppScore": 0,
+      "playId": 875,
+      "qtr": 1,
+      "secondsRemaining": 2912,
+      "teamScore": 6,
+      "teamWp": 0.707,
+      "vegasTeamWp": 0.849
+    },
+    {
+      "oppScore": 0,
+      "playId": 898,
+      "qtr": 1,
+      "secondsRemaining": 2909,
+      "teamScore": 7,
+      "teamWp": 0.695,
+      "vegasTeamWp": 0.856
+    },
+    {
+      "oppScore": 0,
+      "playId": 913,
+      "qtr": 1,
+      "secondsRemaining": 2909,
+      "teamScore": 7,
+      "teamWp": 0.697,
+      "vegasTeamWp": 0.857
+    },
+    {
+      "oppScore": 0,
+      "playId": 943,
+      "qtr": 1,
+      "secondsRemaining": 2904,
+      "teamScore": 7,
+      "teamWp": 0.703,
+      "vegasTeamWp": 0.862
+    },
+    {
+      "oppScore": 0,
+      "playId": 977,
+      "qtr": 1,
+      "secondsRemaining": 2901,
+      "teamScore": 7,
+      "teamWp": 0.717,
+      "vegasTeamWp": 0.869
+    },
+    {
+      "oppScore": 0,
+      "playId": 999,
+      "qtr": 1,
+      "secondsRemaining": 2856,
+      "teamScore": 7,
+      "teamWp": 0.737,
+      "vegasTeamWp": 0.875
+    },
+    {
+      "oppScore": 0,
+      "playId": 1030,
+      "qtr": 1,
+      "secondsRemaining": 2842,
+      "teamScore": 7,
+      "teamWp": 0.767,
+      "vegasTeamWp": 0.897
+    },
+    {
+      "oppScore": 0,
+      "playId": 1056,
+      "qtr": 1,
+      "secondsRemaining": 2833,
+      "teamScore": 7,
+      "teamWp": 0.78,
+      "vegasTeamWp": 0.917
+    },
+    {
+      "oppScore": 0,
+      "playId": 1088,
+      "qtr": 1,
+      "secondsRemaining": 2792,
+      "teamScore": 7,
+      "teamWp": 0.794,
+      "vegasTeamWp": 0.928
+    },
+    {
+      "oppScore": 0,
+      "playId": 1110,
+      "qtr": 1,
+      "secondsRemaining": 2748,
+      "teamScore": 7,
+      "teamWp": 0.794,
+      "vegasTeamWp": 0.929
+    },
+    {
+      "oppScore": 0,
+      "playId": 1135,
+      "qtr": 1,
+      "secondsRemaining": 2710,
+      "teamScore": 7,
+      "teamWp": 0.806,
+      "vegasTeamWp": 0.927
+    },
+    {
+      "oppScore": 0,
+      "playId": 1157,
+      "qtr": 1,
+      "secondsRemaining": 2700,
+      "teamScore": 7,
+      "teamWp": 0.821,
+      "vegasTeamWp": 0.938
+    },
+    {
+      "oppScore": 0,
+      "playId": 1177,
+      "qtr": 2,
+      "secondsRemaining": 2700,
+      "teamScore": 7,
+      "teamWp": 0.821,
+      "vegasTeamWp": 0.938
+    },
+    {
+      "oppScore": 0,
+      "playId": 1202,
+      "qtr": 2,
+      "secondsRemaining": 2666,
+      "teamScore": 7,
+      "teamWp": 0.804,
+      "vegasTeamWp": 0.933
+    },
+    {
+      "oppScore": 0,
+      "playId": 1224,
+      "qtr": 2,
+      "secondsRemaining": 2633,
+      "teamScore": 7,
+      "teamWp": 0.788,
+      "vegasTeamWp": 0.924
+    },
+    {
+      "oppScore": 0,
+      "playId": 1254,
+      "qtr": 2,
+      "secondsRemaining": 2619,
+      "teamScore": 13,
+      "teamWp": 0.854,
+      "vegasTeamWp": 0.939
+    },
+    {
+      "oppScore": 0,
+      "playId": 1355,
+      "qtr": 2,
+      "secondsRemaining": 2615,
+      "teamScore": 14,
+      "teamWp": 0.855,
+      "vegasTeamWp": 0.95
+    },
+    {
+      "oppScore": 0,
+      "playId": 1370,
+      "qtr": 2,
+      "secondsRemaining": 2615,
+      "teamScore": 14,
+      "teamWp": 0.855,
+      "vegasTeamWp": 0.95
+    },
+    {
+      "oppScore": 0,
+      "playId": 1396,
+      "qtr": 2,
+      "secondsRemaining": 2615,
+      "teamScore": 14,
+      "teamWp": 0.85,
+      "vegasTeamWp": 0.949
+    },
+    {
+      "oppScore": 0,
+      "playId": 1418,
+      "qtr": 2,
+      "secondsRemaining": 2581,
+      "teamScore": 14,
+      "teamWp": 0.85,
+      "vegasTeamWp": 0.948
+    },
+    {
+      "oppScore": 0,
+      "playId": 1440,
+      "qtr": 2,
+      "secondsRemaining": 2552,
+      "teamScore": 14,
+      "teamWp": 0.87,
+      "vegasTeamWp": 0.954
+    },
+    {
+      "oppScore": 0,
+      "playId": 1472,
+      "qtr": 2,
+      "secondsRemaining": 2514,
+      "teamScore": 14,
+      "teamWp": 0.833,
+      "vegasTeamWp": 0.945
+    },
+    {
+      "oppScore": 0,
+      "playId": 1497,
+      "qtr": 2,
+      "secondsRemaining": 2474,
+      "teamScore": 14,
+      "teamWp": 0.848,
+      "vegasTeamWp": 0.95
+    },
+    {
+      "oppScore": 0,
+      "playId": 1519,
+      "qtr": 2,
+      "secondsRemaining": 2447,
+      "teamScore": 14,
+      "teamWp": 0.864,
+      "vegasTeamWp": 0.95
+    },
+    {
+      "oppScore": 0,
+      "playId": 1541,
+      "qtr": 2,
+      "secondsRemaining": 2409,
+      "teamScore": 14,
+      "teamWp": 0.85,
+      "vegasTeamWp": 0.945
+    },
+    {
+      "oppScore": 0,
+      "playId": 1564,
+      "qtr": 2,
+      "secondsRemaining": 2400,
+      "teamScore": 14,
+      "teamWp": 0.858,
+      "vegasTeamWp": 0.948
+    },
+    {
+      "oppScore": 0,
+      "playId": 1588,
+      "qtr": 2,
+      "secondsRemaining": 2400,
+      "teamScore": 14,
+      "teamWp": 0.865,
+      "vegasTeamWp": 0.952
+    },
+    {
+      "oppScore": 0,
+      "playId": 1613,
+      "qtr": 2,
+      "secondsRemaining": 2373,
+      "teamScore": 14,
+      "teamWp": 0.86,
+      "vegasTeamWp": 0.945
+    },
+    {
+      "oppScore": 0,
+      "playId": 1635,
+      "qtr": 2,
+      "secondsRemaining": 2333,
+      "teamScore": 14,
+      "teamWp": 0.838,
+      "vegasTeamWp": 0.939
+    },
+    {
+      "oppScore": 0,
+      "playId": 1660,
+      "qtr": 2,
+      "secondsRemaining": 2307,
+      "teamScore": 14,
+      "teamWp": 0.815,
+      "vegasTeamWp": 0.934
+    },
+    {
+      "oppScore": 0,
+      "playId": 1682,
+      "qtr": 2,
+      "secondsRemaining": 2275,
+      "teamScore": 14,
+      "teamWp": 0.828,
+      "vegasTeamWp": 0.94
+    },
+    {
+      "oppScore": 0,
+      "playId": 1704,
+      "qtr": 2,
+      "secondsRemaining": 2233,
+      "teamScore": 14,
+      "teamWp": 0.814,
+      "vegasTeamWp": 0.929
+    },
+    {
+      "oppScore": 0,
+      "playId": 1759,
+      "qtr": 2,
+      "secondsRemaining": 2193,
+      "teamScore": 14,
+      "teamWp": 0.813,
+      "vegasTeamWp": 0.923
+    },
+    {
+      "oppScore": 6,
+      "playId": 1781,
+      "qtr": 2,
+      "secondsRemaining": 2151,
+      "teamScore": 14,
+      "teamWp": 0.828,
+      "vegasTeamWp": 0.927
+    },
+    {
+      "oppScore": 7,
+      "playId": 1807,
+      "qtr": 2,
+      "secondsRemaining": 2148,
+      "teamScore": 14,
+      "teamWp": 0.762,
+      "vegasTeamWp": 0.895
+    },
+    {
+      "oppScore": 7,
+      "playId": 1822,
+      "qtr": 2,
+      "secondsRemaining": 2148,
+      "teamScore": 14,
+      "teamWp": 0.76,
+      "vegasTeamWp": 0.894
+    },
+    {
+      "oppScore": 7,
+      "playId": 1852,
+      "qtr": 2,
+      "secondsRemaining": 2142,
+      "teamScore": 14,
+      "teamWp": 0.779,
+      "vegasTeamWp": 0.896
+    },
+    {
+      "oppScore": 7,
+      "playId": 1874,
+      "qtr": 2,
+      "secondsRemaining": 2109,
+      "teamScore": 14,
+      "teamWp": 0.776,
+      "vegasTeamWp": 0.895
+    },
+    {
+      "oppScore": 7,
+      "playId": 1894,
+      "qtr": 2,
+      "secondsRemaining": 2070,
+      "teamScore": 14,
+      "teamWp": 0.724,
+      "vegasTeamWp": 0.871
+    },
+    {
+      "oppScore": 7,
+      "playId": 1919,
+      "qtr": 2,
+      "secondsRemaining": 2031,
+      "teamScore": 14,
+      "teamWp": 0.755,
+      "vegasTeamWp": 0.876
+    },
+    {
+      "oppScore": 7,
+      "playId": 1949,
+      "qtr": 2,
+      "secondsRemaining": 1999,
+      "teamScore": 14,
+      "teamWp": 0.799,
+      "vegasTeamWp": 0.908
+    },
+    {
+      "oppScore": 7,
+      "playId": 1971,
+      "qtr": 2,
+      "secondsRemaining": 1961,
+      "teamScore": 14,
+      "teamWp": 0.804,
+      "vegasTeamWp": 0.908
+    },
+    {
+      "oppScore": 7,
+      "playId": 2007,
+      "qtr": 2,
+      "secondsRemaining": 1939,
+      "teamScore": 14,
+      "teamWp": 0.778,
+      "vegasTeamWp": 0.901
+    },
+    {
+      "oppScore": 7,
+      "playId": 2032,
+      "qtr": 2,
+      "secondsRemaining": 1920,
+      "teamScore": 14,
+      "teamWp": 0.822,
+      "vegasTeamWp": 0.915
+    },
+    {
+      "oppScore": 7,
+      "playId": 2061,
+      "qtr": 2,
+      "secondsRemaining": 1874,
+      "teamScore": 14,
+      "teamWp": 0.795,
+      "vegasTeamWp": 0.906
+    },
+    {
+      "oppScore": 7,
+      "playId": 2088,
+      "qtr": 2,
+      "secondsRemaining": 1866,
+      "teamScore": 14,
+      "teamWp": 0.788,
+      "vegasTeamWp": 0.9
+    },
+    {
+      "oppScore": 7,
+      "playId": 2111,
+      "qtr": 2,
+      "secondsRemaining": 1862,
+      "teamScore": 17,
+      "teamWp": 0.766,
+      "vegasTeamWp": 0.884
+    },
+    {
+      "oppScore": 7,
+      "playId": 2131,
+      "qtr": 2,
+      "secondsRemaining": 1857,
+      "teamScore": 17,
+      "teamWp": 0.809,
+      "vegasTeamWp": 0.908
+    },
+    {
+      "oppScore": 7,
+      "playId": 2159,
+      "qtr": 2,
+      "secondsRemaining": 1852,
+      "teamScore": 17,
+      "teamWp": 0.809,
+      "vegasTeamWp": 0.907
+    },
+    {
+      "oppScore": 7,
+      "playId": 2184,
+      "qtr": 2,
+      "secondsRemaining": 1833,
+      "teamScore": 17,
+      "teamWp": 0.782,
+      "vegasTeamWp": 0.891
+    },
+    {
+      "oppScore": 7,
+      "playId": 2209,
+      "qtr": 2,
+      "secondsRemaining": 1828,
+      "teamScore": 17,
+      "teamWp": 0.784,
+      "vegasTeamWp": 0.89
+    },
+    {
+      "oppScore": 7,
+      "playId": 2243,
+      "qtr": 2,
+      "secondsRemaining": 1821,
+      "teamScore": 17,
+      "teamWp": 0.752,
+      "vegasTeamWp": 0.877
+    },
+    {
+      "oppScore": 7,
+      "playId": 2266,
+      "qtr": 2,
+      "secondsRemaining": 1815,
+      "teamScore": 17,
+      "teamWp": 0.763,
+      "vegasTeamWp": 0.884
+    },
+    {
+      "oppScore": 7,
+      "playId": 2296,
+      "qtr": 2,
+      "secondsRemaining": 1812,
+      "teamScore": 17,
+      "teamWp": 0.754,
+      "vegasTeamWp": 0.88
+    },
+    {
+      "oppScore": 7,
+      "playId": 2326,
+      "qtr": 2,
+      "secondsRemaining": 1807,
+      "teamScore": 17,
+      "teamWp": 0.731,
+      "vegasTeamWp": 0.869
+    },
+    {
+      "oppScore": 10,
+      "playId": 2356,
+      "qtr": 2,
+      "secondsRemaining": 1804,
+      "teamScore": 17,
+      "teamWp": 0.734,
+      "vegasTeamWp": 0.872
+    },
+    {
+      "oppScore": 10,
+      "playId": 2399,
+      "qtr": 3,
+      "secondsRemaining": 1800,
+      "teamScore": 17,
+      "teamWp": 0.749,
+      "vegasTeamWp": 0.865
+    },
+    {
+      "oppScore": 10,
+      "playId": 2422,
+      "qtr": 3,
+      "secondsRemaining": 1793,
+      "teamScore": 17,
+      "teamWp": 0.719,
+      "vegasTeamWp": 0.849
+    },
+    {
+      "oppScore": 10,
+      "playId": 2444,
+      "qtr": 3,
+      "secondsRemaining": 1763,
+      "teamScore": 17,
+      "teamWp": 0.734,
+      "vegasTeamWp": 0.853
+    },
+    {
+      "oppScore": 10,
+      "playId": 2467,
+      "qtr": 3,
+      "secondsRemaining": 1759,
+      "teamScore": 17,
+      "teamWp": 0.759,
+      "vegasTeamWp": 0.864
+    },
+    {
+      "oppScore": 10,
+      "playId": 2497,
+      "qtr": 3,
+      "secondsRemaining": 1730,
+      "teamScore": 17,
+      "teamWp": 0.775,
+      "vegasTeamWp": 0.873
+    },
+    {
+      "oppScore": 10,
+      "playId": 2520,
+      "qtr": 3,
+      "secondsRemaining": 1723,
+      "teamScore": 17,
+      "teamWp": 0.818,
+      "vegasTeamWp": 0.914
+    },
+    {
+      "oppScore": 10,
+      "playId": 2545,
+      "qtr": 3,
+      "secondsRemaining": 1685,
+      "teamScore": 17,
+      "teamWp": 0.829,
+      "vegasTeamWp": 0.92
+    },
+    {
+      "oppScore": 10,
+      "playId": 2570,
+      "qtr": 3,
+      "secondsRemaining": 1661,
+      "teamScore": 17,
+      "teamWp": 0.827,
+      "vegasTeamWp": 0.921
+    },
+    {
+      "oppScore": 10,
+      "playId": 2602,
+      "qtr": 3,
+      "secondsRemaining": 1624,
+      "teamScore": 17,
+      "teamWp": 0.85,
+      "vegasTeamWp": 0.932
+    },
+    {
+      "oppScore": 10,
+      "playId": 2624,
+      "qtr": 3,
+      "secondsRemaining": 1589,
+      "teamScore": 17,
+      "teamWp": 0.882,
+      "vegasTeamWp": 0.939
+    },
+    {
+      "oppScore": 10,
+      "playId": 2646,
+      "qtr": 3,
+      "secondsRemaining": 1555,
+      "teamScore": 17,
+      "teamWp": 0.874,
+      "vegasTeamWp": 0.941
+    },
+    {
+      "oppScore": 10,
+      "playId": 2668,
+      "qtr": 3,
+      "secondsRemaining": 1520,
+      "teamScore": 17,
+      "teamWp": 0.88,
+      "vegasTeamWp": 0.944
+    },
+    {
+      "oppScore": 10,
+      "playId": 2690,
+      "qtr": 3,
+      "secondsRemaining": 1481,
+      "teamScore": 23,
+      "teamWp": 0.88,
+      "vegasTeamWp": 0.939
+    },
+    {
+      "oppScore": 10,
+      "playId": 2716,
+      "qtr": 3,
+      "secondsRemaining": 1477,
+      "teamScore": 24,
+      "teamWp": 0.897,
+      "vegasTeamWp": 0.967
+    },
+    {
+      "oppScore": 10,
+      "playId": 2731,
+      "qtr": 3,
+      "secondsRemaining": 1477,
+      "teamScore": 24,
+      "teamWp": 0.897,
+      "vegasTeamWp": 0.967
+    },
+    {
+      "oppScore": 10,
+      "playId": 2761,
+      "qtr": 3,
+      "secondsRemaining": 1472,
+      "teamScore": 24,
+      "teamWp": 0.911,
+      "vegasTeamWp": 0.969
+    },
+    {
+      "oppScore": 10,
+      "playId": 2786,
+      "qtr": 3,
+      "secondsRemaining": 1440,
+      "teamScore": 24,
+      "teamWp": 0.893,
+      "vegasTeamWp": 0.965
+    },
+    {
+      "oppScore": 10,
+      "playId": 2809,
+      "qtr": 3,
+      "secondsRemaining": 1433,
+      "teamScore": 24,
+      "teamWp": 0.903,
+      "vegasTeamWp": 0.968
+    },
+    {
+      "oppScore": 10,
+      "playId": 2843,
+      "qtr": 3,
+      "secondsRemaining": 1393,
+      "teamScore": 24,
+      "teamWp": 0.915,
+      "vegasTeamWp": 0.972
+    },
+    {
+      "oppScore": 10,
+      "playId": 2866,
+      "qtr": 3,
+      "secondsRemaining": 1388,
+      "teamScore": 24,
+      "teamWp": 0.93,
+      "vegasTeamWp": 0.977
+    },
+    {
+      "oppScore": 10,
+      "playId": 2900,
+      "qtr": 3,
+      "secondsRemaining": 1380,
+      "teamScore": 24,
+      "teamWp": 0.934,
+      "vegasTeamWp": 0.973
+    },
+    {
+      "oppScore": 10,
+      "playId": 2942,
+      "qtr": 3,
+      "secondsRemaining": 1340,
+      "teamScore": 24,
+      "teamWp": 0.944,
+      "vegasTeamWp": 0.981
+    },
+    {
+      "oppScore": 10,
+      "playId": 2964,
+      "qtr": 3,
+      "secondsRemaining": 1305,
+      "teamScore": 24,
+      "teamWp": 0.951,
+      "vegasTeamWp": 0.983
+    },
+    {
+      "oppScore": 10,
+      "playId": 2998,
+      "qtr": 3,
+      "secondsRemaining": 1299,
+      "teamScore": 24,
+      "teamWp": 0.958,
+      "vegasTeamWp": 0.987
+    },
+    {
+      "oppScore": 10,
+      "playId": 3023,
+      "qtr": 3,
+      "secondsRemaining": 1258,
+      "teamScore": 24,
+      "teamWp": 0.963,
+      "vegasTeamWp": 0.988
+    },
+    {
+      "oppScore": 10,
+      "playId": 3045,
+      "qtr": 3,
+      "secondsRemaining": 1222,
+      "teamScore": 24,
+      "teamWp": 0.962,
+      "vegasTeamWp": 0.987
+    },
+    {
+      "oppScore": 10,
+      "playId": 3070,
+      "qtr": 3,
+      "secondsRemaining": 1198,
+      "teamScore": 24,
+      "teamWp": 0.966,
+      "vegasTeamWp": 0.99
+    },
+    {
+      "oppScore": 10,
+      "playId": 3095,
+      "qtr": 3,
+      "secondsRemaining": 1162,
+      "teamScore": 30,
+      "teamWp": 0.969,
+      "vegasTeamWp": 0.991
+    },
+    {
+      "oppScore": 10,
+      "playId": 3121,
+      "qtr": 3,
+      "secondsRemaining": 1157,
+      "teamScore": 31,
+      "teamWp": 0.974,
+      "vegasTeamWp": 0.995
+    },
+    {
+      "oppScore": 10,
+      "playId": 3136,
+      "qtr": 3,
+      "secondsRemaining": 1157,
+      "teamScore": 31,
+      "teamWp": 0.974,
+      "vegasTeamWp": 0.995
+    },
+    {
+      "oppScore": 10,
+      "playId": 3171,
+      "qtr": 3,
+      "secondsRemaining": 1153,
+      "teamScore": 31,
+      "teamWp": 0.978,
+      "vegasTeamWp": 0.996
+    },
+    {
+      "oppScore": 10,
+      "playId": 3193,
+      "qtr": 3,
+      "secondsRemaining": 1122,
+      "teamScore": 31,
+      "teamWp": 0.982,
+      "vegasTeamWp": 0.996
+    },
+    {
+      "oppScore": 10,
+      "playId": 3223,
+      "qtr": 3,
+      "secondsRemaining": 1087,
+      "teamScore": 31,
+      "teamWp": 0.981,
+      "vegasTeamWp": 0.996
+    },
+    {
+      "oppScore": 10,
+      "playId": 3253,
+      "qtr": 3,
+      "secondsRemaining": 1055,
+      "teamScore": 31,
+      "teamWp": 0.983,
+      "vegasTeamWp": 0.995
+    },
+    {
+      "oppScore": 10,
+      "playId": 3275,
+      "qtr": 3,
+      "secondsRemaining": 1020,
+      "teamScore": 31,
+      "teamWp": 0.985,
+      "vegasTeamWp": 0.996
+    },
+    {
+      "oppScore": 10,
+      "playId": 3298,
+      "qtr": 3,
+      "secondsRemaining": 1015,
+      "teamScore": 31,
+      "teamWp": 0.986,
+      "vegasTeamWp": 0.996
+    },
+    {
+      "oppScore": 10,
+      "playId": 3318,
+      "qtr": 3,
+      "secondsRemaining": 972,
+      "teamScore": 31,
+      "teamWp": 0.989,
+      "vegasTeamWp": 0.998
+    },
+    {
+      "oppScore": 10,
+      "playId": 3338,
+      "qtr": 3,
+      "secondsRemaining": 960,
+      "teamScore": 31,
+      "teamWp": 0.991,
+      "vegasTeamWp": 0.998
+    },
+    {
+      "oppScore": 10,
+      "playId": 3360,
+      "qtr": 3,
+      "secondsRemaining": 926,
+      "teamScore": 31,
+      "teamWp": 0.989,
+      "vegasTeamWp": 0.998
+    },
+    {
+      "oppScore": 10,
+      "playId": 3385,
+      "qtr": 3,
+      "secondsRemaining": 900,
+      "teamScore": 31,
+      "teamWp": 0.993,
+      "vegasTeamWp": 0.999
+    },
+    {
+      "oppScore": 10,
+      "playId": 3405,
+      "qtr": 4,
+      "secondsRemaining": 900,
+      "teamScore": 31,
+      "teamWp": 0.993,
+      "vegasTeamWp": 0.999
+    },
+    {
+      "oppScore": 10,
+      "playId": 3437,
+      "qtr": 4,
+      "secondsRemaining": 895,
+      "teamScore": 31,
+      "teamWp": 0.992,
+      "vegasTeamWp": 0.999
+    },
+    {
+      "oppScore": 10,
+      "playId": 3459,
+      "qtr": 4,
+      "secondsRemaining": 852,
+      "teamScore": 31,
+      "teamWp": 0.993,
+      "vegasTeamWp": 0.999
+    },
+    {
+      "oppScore": 10,
+      "playId": 3482,
+      "qtr": 4,
+      "secondsRemaining": 847,
+      "teamScore": 31,
+      "teamWp": 0.989,
+      "vegasTeamWp": 0.998
+    },
+    {
+      "oppScore": 10,
+      "playId": 3502,
+      "qtr": 4,
+      "secondsRemaining": 841,
+      "teamScore": 31,
+      "teamWp": 0.988,
+      "vegasTeamWp": 0.998
+    },
+    {
+      "oppScore": 10,
+      "playId": 3534,
+      "qtr": 4,
+      "secondsRemaining": 819,
+      "teamScore": 31,
+      "teamWp": 0.987,
+      "vegasTeamWp": 0.997
+    },
+    {
+      "oppScore": 10,
+      "playId": 3556,
+      "qtr": 4,
+      "secondsRemaining": 792,
+      "teamScore": 31,
+      "teamWp": 0.987,
+      "vegasTeamWp": 0.997
+    },
+    {
+      "oppScore": 10,
+      "playId": 3578,
+      "qtr": 4,
+      "secondsRemaining": 760,
+      "teamScore": 31,
+      "teamWp": 0.985,
+      "vegasTeamWp": 0.997
+    },
+    {
+      "oppScore": 10,
+      "playId": 3600,
+      "qtr": 4,
+      "secondsRemaining": 737,
+      "teamScore": 31,
+      "teamWp": 0.986,
+      "vegasTeamWp": 0.997
+    },
+    {
+      "oppScore": 10,
+      "playId": 3629,
+      "qtr": 4,
+      "secondsRemaining": 698,
+      "teamScore": 31,
+      "teamWp": 0.99,
+      "vegasTeamWp": 0.997
+    },
+    {
+      "oppScore": 10,
+      "playId": 3654,
+      "qtr": 4,
+      "secondsRemaining": 661,
+      "teamScore": 31,
+      "teamWp": 0.989,
+      "vegasTeamWp": 0.997
+    },
+    {
+      "oppScore": 10,
+      "playId": 3677,
+      "qtr": 4,
+      "secondsRemaining": 658,
+      "teamScore": 31,
+      "teamWp": 0.992,
+      "vegasTeamWp": 0.998
+    },
+    {
+      "oppScore": 10,
+      "playId": 3702,
+      "qtr": 4,
+      "secondsRemaining": 638,
+      "teamScore": 31,
+      "teamWp": 0.988,
+      "vegasTeamWp": 0.994
+    },
+    {
+      "oppScore": 10,
+      "playId": 3727,
+      "qtr": 4,
+      "secondsRemaining": 611,
+      "teamScore": 31,
+      "teamWp": 0.983,
+      "vegasTeamWp": 0.992
+    },
+    {
+      "oppScore": 16,
+      "playId": 3754,
+      "qtr": 4,
+      "secondsRemaining": 576,
+      "teamScore": 31,
+      "teamWp": 0.985,
+      "vegasTeamWp": 0.992
+    },
+    {
+      "oppScore": 17,
+      "playId": 3779,
+      "qtr": 4,
+      "secondsRemaining": 573,
+      "teamScore": 31,
+      "teamWp": 0.982,
+      "vegasTeamWp": 0.988
+    },
+    {
+      "oppScore": 17,
+      "playId": 3794,
+      "qtr": 4,
+      "secondsRemaining": 573,
+      "teamScore": 31,
+      "teamWp": 0.982,
+      "vegasTeamWp": 0.987
+    },
+    {
+      "oppScore": 17,
+      "playId": 3834,
+      "qtr": 4,
+      "secondsRemaining": 567,
+      "teamScore": 31,
+      "teamWp": 0.982,
+      "vegasTeamWp": 0.988
+    },
+    {
+      "oppScore": 17,
+      "playId": 3859,
+      "qtr": 4,
+      "secondsRemaining": 521,
+      "teamScore": 31,
+      "teamWp": 0.988,
+      "vegasTeamWp": 0.995
+    },
+    {
+      "oppScore": 17,
+      "playId": 3881,
+      "qtr": 4,
+      "secondsRemaining": 477,
+      "teamScore": 31,
+      "teamWp": 0.986,
+      "vegasTeamWp": 0.995
+    },
+    {
+      "oppScore": 17,
+      "playId": 3906,
+      "qtr": 4,
+      "secondsRemaining": 440,
+      "teamScore": 31,
+      "teamWp": 0.993,
+      "vegasTeamWp": 0.995
+    },
+    {
+      "oppScore": 17,
+      "playId": 3928,
+      "qtr": 4,
+      "secondsRemaining": 396,
+      "teamScore": 31,
+      "teamWp": 0.995,
+      "vegasTeamWp": 0.997
+    },
+    {
+      "oppScore": 17,
+      "playId": 3950,
+      "qtr": 4,
+      "secondsRemaining": 387,
+      "teamScore": 31,
+      "teamWp": 0.994,
+      "vegasTeamWp": 0.997
+    },
+    {
+      "oppScore": 17,
+      "playId": 3981,
+      "qtr": 4,
+      "secondsRemaining": 387,
+      "teamScore": 31,
+      "teamWp": 0.993,
+      "vegasTeamWp": 0.996
+    },
+    {
+      "oppScore": 17,
+      "playId": 4030,
+      "qtr": 4,
+      "secondsRemaining": 322,
+      "teamScore": 31,
+      "teamWp": 0.996,
+      "vegasTeamWp": 0.999
+    },
+    {
+      "oppScore": 17,
+      "playId": 4064,
+      "qtr": 4,
+      "secondsRemaining": 281,
+      "teamScore": 31,
+      "teamWp": 0.995,
+      "vegasTeamWp": 0.999
+    },
+    {
+      "oppScore": 17,
+      "playId": 4089,
+      "qtr": 4,
+      "secondsRemaining": 240,
+      "teamScore": 31,
+      "teamWp": 0.996,
+      "vegasTeamWp": 0.999
+    },
+    {
+      "oppScore": 17,
+      "playId": 4119,
+      "qtr": 4,
+      "secondsRemaining": 237,
+      "teamScore": 31,
+      "teamWp": 0.995,
+      "vegasTeamWp": 0.999
+    },
+    {
+      "oppScore": 17,
+      "playId": 4142,
+      "qtr": 4,
+      "secondsRemaining": 233,
+      "teamScore": 31,
+      "teamWp": 0.986,
+      "vegasTeamWp": 0.996
+    },
+    {
+      "oppScore": 17,
+      "playId": 4164,
+      "qtr": 4,
+      "secondsRemaining": 211,
+      "teamScore": 31,
+      "teamWp": 0.987,
+      "vegasTeamWp": 0.996
+    },
+    {
+      "oppScore": 17,
+      "playId": 4186,
+      "qtr": 4,
+      "secondsRemaining": 185,
+      "teamScore": 31,
+      "teamWp": 0.989,
+      "vegasTeamWp": 0.997
+    },
+    {
+      "oppScore": 17,
+      "playId": 4211,
+      "qtr": 4,
+      "secondsRemaining": 158,
+      "teamScore": 31,
+      "teamWp": 0.994,
+      "vegasTeamWp": 0.998
+    },
+    {
+      "oppScore": 17,
+      "playId": 4234,
+      "qtr": 4,
+      "secondsRemaining": 154,
+      "teamScore": 31,
+      "teamWp": 0.995,
+      "vegasTeamWp": 0.999
+    },
+    {
+      "oppScore": 17,
+      "playId": 4271,
+      "qtr": 4,
+      "secondsRemaining": 141,
+      "teamScore": 31,
+      "teamWp": 0.987,
+      "vegasTeamWp": 0.993
+    },
+    {
+      "oppScore": 23,
+      "playId": 4296,
+      "qtr": 4,
+      "secondsRemaining": 120,
+      "teamScore": 31,
+      "teamWp": 0.988,
+      "vegasTeamWp": 0.994
+    },
+    {
+      "oppScore": 24,
+      "playId": 4334,
+      "qtr": 4,
+      "secondsRemaining": 116,
+      "teamScore": 31,
+      "teamWp": 0.981,
+      "vegasTeamWp": 0.99
+    },
+    {
+      "oppScore": 24,
+      "playId": 4349,
+      "qtr": 4,
+      "secondsRemaining": 116,
+      "teamScore": 31,
+      "teamWp": 0.981,
+      "vegasTeamWp": 0.99
+    },
+    {
+      "oppScore": 24,
+      "playId": 4372,
+      "qtr": 4,
+      "secondsRemaining": 115,
+      "teamScore": 31,
+      "teamWp": 0.988,
+      "vegasTeamWp": 0.993
+    },
+    {
+      "oppScore": 24,
+      "playId": 4394,
+      "qtr": 4,
+      "secondsRemaining": 109,
+      "teamScore": 31,
+      "teamWp": 0.988,
+      "vegasTeamWp": 0.995
+    },
+    {
+      "oppScore": 24,
+      "playId": 4423,
+      "qtr": 4,
+      "secondsRemaining": 66,
+      "teamScore": 31,
+      "teamWp": 0.993,
+      "vegasTeamWp": 1
+    },
+    {
+      "oppScore": 24,
+      "playId": 4451,
+      "qtr": 4,
+      "secondsRemaining": 26,
+      "teamScore": 31,
+      "teamWp": 0.991,
+      "vegasTeamWp": 1
+    }
+  ],
+  "season": 2026,
+  "week": 14
+}

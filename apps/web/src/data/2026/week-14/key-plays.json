@@ -1,0 +1,181 @@
+{
+  "gameId": "2026_14_TEN_DET",
+  "plays": [
+    {
+      "clock": "13:43",
+      "desc": "(13:43) (Punt formation) PENALTY on TEN-88-D.Martin-Robinson, Neutral Zone Infraction, 5 yards, enforced at DET 25 - No Play.",
+      "down": 4,
+      "epa": 2.16,
+      "playId": 203,
+      "posteam": "DET",
+      "qtr": 1,
+      "tags": [
+        "fourth-down",
+        "penalty"
+      ],
+      "wpa": 0.088,
+      "yardline100": 75,
+      "ydstogo": 5
+    },
+    {
+      "clock": "13:31",
+      "desc": "(13:31) 16-J.Goff pass short right to 14-A.St. Brown to DET 46 for 16 yards (18-C.Flott). DET-76-B.Miller was injured during the play.",
+      "down": 2,
+      "epa": 1.124,
+      "playId": 250,
+      "posteam": "DET",
+      "qtr": 1,
+      "tags": [],
+      "wpa": 0.046,
+      "yardline100": 70,
+      "ydstogo": 10
+    },
+    {
+      "clock": "12:24",
+      "desc": "(12:24) (Shotgun) 16-J.Goff pass incomplete short middle to 1-J.Williams (26-M.Harris).",
+      "down": 3,
+      "epa": -1.198,
+      "playId": 330,
+      "posteam": "DET",
+      "qtr": 1,
+      "tags": [],
+      "wpa": -0.051,
+      "yardline100": 48,
+      "ydstogo": 4
+    },
+    {
+      "clock": "05:04",
+      "desc": "(5:04) (Shotgun) 16-J.Goff pass short right to 14-A.St. Brown to DET 36 for 6 yards (91-J.Franklin-Myers; 23-K.Winston).",
+      "down": 3,
+      "epa": 1.006,
+      "playId": 750,
+      "posteam": "DET",
+      "qtr": 1,
+      "tags": [],
+      "wpa": 0.054,
+      "yardline100": 70,
+      "ydstogo": 5
+    },
+    {
+      "clock": "03:58",
+      "desc": "(3:58) (No Huddle) 16-J.Goff pass deep middle to 1-J.Williams for 51 yards, TOUCHDOWN. Penalty on TEN-23-K.Winston, Defensive Pass Interference, declined. The Replay Official reviewed the runner broke the plane ruling, and the play was REVERSED. (No Huddle) 16-J.Goff pass deep middle to 1-J.Williams to TEN 1 for 50 yards (23-K.Winston). Penalty on TEN-23-K.Winston, Defensive Pass Interference, declined.",
+      "down": 1,
+      "epa": 2.91,
+      "playId": 797,
+      "posteam": "DET",
+      "qtr": 1,
+      "tags": [
+        "explosive"
+      ],
+      "wpa": 0.12,
+      "yardline100": 51,
+      "ydstogo": 10
+    },
+    {
+      "clock": "13:53",
+      "desc": "(13:53) (Shotgun) 16-J.Goff pass deep left to 14-A.St. Brown pushed ob at TEN 3 for 16 yards (18-C.Flott). Tennessee challenged the pass completion ruling, and the play was Upheld. The ruling on the field stands. (Timeout #1.)",
+      "down": 3,
+      "epa": 2.709,
+      "playId": 1224,
+      "posteam": "DET",
+      "qtr": 2,
+      "tags": [],
+      "wpa": 0.066,
+      "yardline100": 19,
+      "ydstogo": 14
+    },
+    {
+      "clock": "05:51",
+      "desc": "(5:51) (Shotgun) 1-C.Ward pass short left to 14-C.Tate for 3 yards, TOUCHDOWN.",
+      "down": 3,
+      "epa": 1.465,
+      "playId": 1781,
+      "posteam": "TEN",
+      "qtr": 2,
+      "tags": [
+        "td"
+      ],
+      "wpa": 0.066,
+      "yardline100": 3,
+      "ydstogo": 1
+    },
+    {
+      "clock": "05:09",
+      "desc": "(5:09) 16-J.Goff sacked at DET 29 for -9 yards (53-A.Hill).",
+      "down": 2,
+      "epa": -1.274,
+      "playId": 1874,
+      "posteam": "DET",
+      "qtr": 2,
+      "tags": [
+        "sack"
+      ],
+      "wpa": -0.051,
+      "yardline100": 62,
+      "ydstogo": 6
+    },
+    {
+      "clock": "03:51",
+      "desc": "(3:51) (Punt formation) 3-J.Fox pass short left to 17-T.Martin pushed ob at TEN 49 for 10 yards (26-M.Harris).",
+      "down": 4,
+      "epa": 1.996,
+      "playId": 1919,
+      "posteam": "DET",
+      "qtr": 2,
+      "tags": [
+        "fourth-down"
+      ],
+      "wpa": 0.043,
+      "yardline100": 59,
+      "ydstogo": 3
+    },
+    {
+      "clock": "01:02",
+      "desc": "(1:02) 39-J.Bates 58 yard field goal is GOOD, Center-49-H.Hatten, Holder-3-J.Fox.",
+      "down": 4,
+      "epa": 1.47,
+      "playId": 2111,
+      "posteam": "DET",
+      "qtr": 2,
+      "tags": [
+        "fourth-down",
+        "fg"
+      ],
+      "wpa": 0.043,
+      "yardline100": 40,
+      "ydstogo": 11
+    },
+    {
+      "clock": "00:04",
+      "desc": "(:04) 6-J.Slye 31 yard field goal is GOOD, Center-46-M.Cox, Holder-13-T.Morstead.",
+      "down": 2,
+      "epa": 0.116,
+      "playId": 2356,
+      "posteam": "TEN",
+      "qtr": 2,
+      "tags": [
+        "fg"
+      ],
+      "wpa": -0.015,
+      "yardline100": 13,
+      "ydstogo": 5
+    },
+    {
+      "clock": "09:41",
+      "desc": "(9:41) (Shotgun) 16-J.Goff pass short left to 1-J.Williams for 8 yards, TOUCHDOWN.",
+      "down": 3,
+      "epa": 2.094,
+      "playId": 2690,
+      "posteam": "DET",
+      "qtr": 3,
+      "tags": [
+        "td"
+      ],
+      "wpa": 0.017,
+      "yardline100": 8,
+      "ydstogo": 3
+    }
+  ],
+  "season": 2026,
+  "week": 14
+}
