@@ -121,7 +121,11 @@
         "espn": "4429795",
         "pfr": "GibbJa01"
       },
-      "injury": null,
+      "injury": {
+        "practiceStatus": "Limited Participation in Practice",
+        "primary": null,
+        "reportStatus": null
+      },
       "jersey": 0,
       "lastName": "Gibbs",
       "position": "RB",
@@ -148,13 +152,17 @@
         "espn": "4361529",
         "pfr": "PachIs00"
       },
-      "injury": null,
+      "injury": {
+        "practiceStatus": "Did Not Participate In Practice",
+        "primary": "Ankle",
+        "reportStatus": "Out"
+      },
       "jersey": 10,
       "lastName": "Pacheco",
       "position": "RB",
       "positionGroup": "RB",
       "rookieYear": 2022,
-      "status": "RES",
+      "status": "ACT",
       "weightLb": 210,
       "yearsExp": 4
     },
@@ -171,11 +179,7 @@
         "espn": "4383429",
         "pfr": "SaylJa00"
       },
-      "injury": {
-        "practiceStatus": "Limited Participation in Practice",
-        "primary": "Neck",
-        "reportStatus": "Questionable"
-      },
+      "injury": null,
       "jersey": 25,
       "lastName": "Saylors",
       "position": "RB",
@@ -227,8 +231,8 @@
       },
       "injury": {
         "practiceStatus": "Did Not Participate In Practice",
-        "primary": "Ankle",
-        "reportStatus": "Questionable"
+        "primary": "Concussion",
+        "reportStatus": "Out"
       },
       "jersey": 33,
       "lastName": "Vaki",
@@ -306,11 +310,7 @@
         "espn": "4374302",
         "pfr": "StxxAm00"
       },
-      "injury": {
-        "practiceStatus": "Limited Participation in Practice",
-        "primary": "Rib",
-        "reportStatus": "Questionable"
-      },
+      "injury": null,
       "jersey": 14,
       "lastName": "St. Brown",
       "position": "WR",
@@ -398,6 +398,33 @@
       "yearsExp": 1
     },
     {
+      "birthDate": "1995-11-20",
+      "college": "Boise State; Coffeyville CC",
+      "depthChartPosition": "WR",
+      "draft": {
+        "club": "DAL",
+        "overall": 208,
+        "year": 2018
+      },
+      "firstName": "Cedrick",
+      "fullName": "Cedrick Wilson Jr.",
+      "gsisId": "00-0034418",
+      "heightIn": 74,
+      "ids": {
+        "espn": "4036335",
+        "pfr": "WilsCe01"
+      },
+      "injury": null,
+      "jersey": 80,
+      "lastName": "Wilson",
+      "position": "WR",
+      "positionGroup": "WR",
+      "rookieYear": 2018,
+      "status": "DEV",
+      "weightLb": 188,
+      "yearsExp": 8
+    },
+    {
       "birthDate": "1996-07-29",
       "college": "Bryant",
       "depthChartPosition": "WR",
@@ -433,7 +460,11 @@
         "espn": "2580216",
         "pfr": "CartDe02"
       },
-      "injury": null,
+      "injury": {
+        "practiceStatus": "Limited Participation in Practice",
+        "primary": "Abdomen",
+        "reportStatus": "Questionable"
+      },
       "jersey": 86,
       "lastName": "Carter",
       "position": "WR",
@@ -489,7 +520,7 @@
       "position": "TE",
       "positionGroup": "TE",
       "rookieYear": 2025,
-      "status": "INA",
+      "status": "DEV",
       "weightLb": 235,
       "yearsExp": 1
     },
@@ -503,8 +534,8 @@
       "gsisId": "00-0040697",
       "heightIn": 76,
       "ids": {
-        "espn": null,
-        "pfr": null
+        "espn": "4569615",
+        "pfr": "GordTh00"
       },
       "injury": null,
       "jersey": 82,
@@ -553,8 +584,8 @@
       "gsisId": "00-0041457",
       "heightIn": 77,
       "ids": {
-        "espn": null,
-        "pfr": null
+        "espn": "5089453",
+        "pfr": "KitsMi00"
       },
       "injury": null,
       "jersey": 84,
@@ -630,8 +661,8 @@
       "gsisId": "00-0036880",
       "heightIn": 77,
       "ids": {
-        "espn": null,
-        "pfr": null
+        "espn": "4373825",
+        "pfr": "SewePe00"
       },
       "injury": null,
       "jersey": 58,
@@ -639,7 +670,7 @@
       "position": "OT",
       "positionGroup": "OL",
       "rookieYear": 2021,
-      "status": "ACT",
+      "status": "RES",
       "weightLb": 335,
       "yearsExp": 5
     },
@@ -657,10 +688,14 @@
       "gsisId": "00-0039362",
       "heightIn": 79,
       "ids": {
-        "espn": null,
-        "pfr": null
+        "espn": "5209589",
+        "pfr": "ManuGi00"
       },
-      "injury": null,
+      "injury": {
+        "practiceStatus": "Full Participation in Practice",
+        "primary": "Achilles",
+        "reportStatus": "Out"
+      },
       "jersey": 59,
       "lastName": "Manu",
       "position": "OL",
@@ -669,6 +704,33 @@
       "status": "RES",
       "weightLb": 345,
       "yearsExp": 2
+    },
+    {
+      "birthDate": "1996-11-20",
+      "college": "North Carolina",
+      "depthChartPosition": "T",
+      "draft": {
+        "club": "HOU",
+        "overall": 126,
+        "year": 2020
+      },
+      "firstName": "Charles",
+      "fullName": "Charlie Heck",
+      "gsisId": "00-0036195",
+      "heightIn": 80,
+      "ids": {
+        "espn": "3895840",
+        "pfr": "HeckCh00"
+      },
+      "injury": null,
+      "jersey": 62,
+      "lastName": "Heck",
+      "position": "OT",
+      "positionGroup": "OL",
+      "rookieYear": 2020,
+      "status": "DEV",
+      "weightLb": 315,
+      "yearsExp": 6
     },
     {
       "birthDate": "2001-11-26",
@@ -680,8 +742,8 @@
       "gsisId": "00-0040391",
       "heightIn": 79,
       "ids": {
-        "espn": null,
-        "pfr": null
+        "espn": "4693332",
+        "pfr": "MillMa03"
       },
       "injury": null,
       "jersey": 63,
@@ -707,20 +769,16 @@
       "gsisId": "00-0037297",
       "heightIn": 78,
       "ids": {
-        "espn": null,
-        "pfr": null
+        "espn": "4361788",
+        "pfr": "MaysCa00"
       },
-      "injury": {
-        "practiceStatus": "Did Not Participate In Practice",
-        "primary": "Ankle",
-        "reportStatus": "Out"
-      },
+      "injury": null,
       "jersey": 64,
       "lastName": "Mays",
       "position": "C",
       "positionGroup": "OL",
       "rookieYear": 2022,
-      "status": "ACT",
+      "status": "RES",
       "weightLb": 325,
       "yearsExp": 4
     },
@@ -734,45 +792,76 @@
       "gsisId": "00-0040374",
       "heightIn": 76,
       "ids": {
-        "espn": null,
-        "pfr": null
+        "espn": "4429187",
+        "pfr": "McLaSe00"
       },
-      "injury": null,
+      "injury": {
+        "practiceStatus": "Full Participation in Practice",
+        "primary": null,
+        "reportStatus": null
+      },
       "jersey": 65,
       "lastName": "McLaughlin",
       "position": "C",
       "positionGroup": "OL",
       "rookieYear": 2025,
-      "status": "INA",
+      "status": "ACT",
       "weightLb": 305,
       "yearsExp": 1
     },
     {
-      "birthDate": "2000-04-08",
-      "college": "Texas-El Paso",
-      "depthChartPosition": "G",
+      "birthDate": "1998-06-09",
+      "college": "Pittsburgh",
+      "depthChartPosition": "C",
       "draft": {
-        "club": "TB",
-        "overall": 220,
-        "year": 2024
+        "club": "LV",
+        "overall": 230,
+        "year": 2021
       },
-      "firstName": "Elijah",
-      "fullName": "Elijah Klein",
-      "gsisId": "00-0039411",
+      "firstName": "Jimmy",
+      "fullName": "Jimmy Morrissey",
+      "gsisId": "00-0036859",
       "heightIn": 76,
       "ids": {
-        "espn": null,
-        "pfr": null
+        "espn": "4046165",
+        "pfr": "MorrJi00"
       },
       "injury": null,
       "jersey": 67,
-      "lastName": "Klein",
-      "position": "G",
+      "lastName": "Morrissey",
+      "position": "C",
       "positionGroup": "OL",
-      "rookieYear": 2024,
+      "rookieYear": 2021,
       "status": "DEV",
-      "weightLb": 319,
-      "yearsExp": 2
+      "weightLb": 305,
+      "yearsExp": 5
+    },
+    {
+      "birthDate": "1989-06-08",
+      "college": "SMU",
+      "depthChartPosition": "T",
+      "draft": {
+        "club": "PIT",
+        "overall": 248,
+        "year": 2012
+      },
+      "firstName": "Kelvin",
+      "fullName": "Kelvin Beachum",
+      "gsisId": "00-0029316",
+      "heightIn": 75,
+      "ids": {
+        "espn": "15035",
+        "pfr": "BeacKe00"
+      },
+      "injury": null,
+      "jersey": 68,
+      "lastName": "Beachum",
+      "position": "OT",
+      "positionGroup": "OL",
+      "rookieYear": 2012,
+      "status": "ACT",
+      "weightLb": 308,
+      "yearsExp": 14
     },
     {
       "birthDate": "2001-04-26",
@@ -788,8 +877,8 @@
       "gsisId": "00-0040728",
       "heightIn": 78,
       "ids": {
-        "espn": null,
-        "pfr": null
+        "espn": "4429035",
+        "pfr": "RatlTa00"
       },
       "injury": null,
       "jersey": 69,
@@ -815,8 +904,8 @@
       "gsisId": "00-0038936",
       "heightIn": 75,
       "ids": {
-        "espn": null,
-        "pfr": null
+        "espn": "4361425",
+        "pfr": "ScruJu00"
       },
       "injury": null,
       "jersey": 70,
@@ -842,8 +931,8 @@
       "gsisId": "00-0040193",
       "heightIn": 78,
       "ids": {
-        "espn": null,
-        "pfr": null
+        "espn": "4608890",
+        "pfr": "FrazMi00"
       },
       "injury": null,
       "jersey": 71,
@@ -869,8 +958,8 @@
       "gsisId": "00-0039408",
       "heightIn": 75,
       "ids": {
-        "espn": null,
-        "pfr": null
+        "espn": "4427864",
+        "pfr": "MahoCh00"
       },
       "injury": null,
       "jersey": 73,
@@ -881,6 +970,56 @@
       "status": "ACT",
       "weightLb": 327,
       "yearsExp": 2
+    },
+    {
+      "birthDate": "2000-03-01",
+      "college": "William & Mary",
+      "depthChartPosition": "T",
+      "draft": {
+        "club": "DET",
+        "overall": 152,
+        "year": 2023
+      },
+      "firstName": "Colby",
+      "fullName": "Colby Sorsdal",
+      "gsisId": "00-0038592",
+      "heightIn": 78,
+      "ids": {
+        "espn": "4367775",
+        "pfr": "SorsCo00"
+      },
+      "injury": null,
+      "jersey": 74,
+      "lastName": "Sorsdal",
+      "position": "G",
+      "positionGroup": "OL",
+      "rookieYear": 2023,
+      "status": "DEV",
+      "weightLb": 305,
+      "yearsExp": 3
+    },
+    {
+      "birthDate": "1991-04-23",
+      "college": "UAB",
+      "depthChartPosition": "T",
+      "draft": null,
+      "firstName": "Christopher",
+      "fullName": "Chris Hubbard",
+      "gsisId": "00-0029963",
+      "heightIn": 76,
+      "ids": {
+        "espn": "16076",
+        "pfr": "HubbCh00"
+      },
+      "injury": null,
+      "jersey": 75,
+      "lastName": "Hubbard",
+      "position": "OT",
+      "positionGroup": "OL",
+      "rookieYear": 2013,
+      "status": "ACT",
+      "weightLb": 295,
+      "yearsExp": 13
     },
     {
       "birthDate": "2004-02-25",
@@ -896,10 +1035,14 @@
       "gsisId": "00-0041439",
       "heightIn": 78,
       "ids": {
-        "espn": null,
-        "pfr": null
+        "espn": "5081450",
+        "pfr": "MillBl01"
       },
-      "injury": null,
+      "injury": {
+        "practiceStatus": "Did Not Participate In Practice",
+        "primary": "Knee",
+        "reportStatus": "Out"
+      },
       "jersey": 76,
       "lastName": "Miller",
       "position": "OT",
@@ -919,16 +1062,20 @@
       "gsisId": "00-0037414",
       "heightIn": 79,
       "ids": {
-        "espn": null,
-        "pfr": null
+        "espn": "4035270",
+        "pfr": "CochDe00"
       },
-      "injury": null,
+      "injury": {
+        "practiceStatus": "Did Not Participate In Practice",
+        "primary": "Knee",
+        "reportStatus": "Out"
+      },
       "jersey": 77,
       "lastName": "Cochran",
       "position": "OT",
       "positionGroup": "OL",
       "rookieYear": 2022,
-      "status": "DEV",
+      "status": "ACT",
       "weightLb": 322,
       "yearsExp": 4
     },
@@ -946,8 +1093,8 @@
       "gsisId": "00-0036272",
       "heightIn": 78,
       "ids": {
-        "espn": null,
-        "pfr": null
+        "espn": "4611506",
+        "pfr": "BartBe00"
       },
       "injury": null,
       "jersey": 78,
@@ -973,8 +1120,8 @@
       "gsisId": "00-0036905",
       "heightIn": 77,
       "ids": {
-        "espn": null,
-        "pfr": null
+        "espn": "4241217",
+        "pfr": "BoroLa00"
       },
       "injury": null,
       "jersey": 79,
@@ -1009,7 +1156,7 @@
       "position": "DT",
       "positionGroup": "DL",
       "rookieYear": 2026,
-      "status": "ACT",
+      "status": "RES",
       "weightLb": 280,
       "yearsExp": 0
     },
@@ -1050,8 +1197,8 @@
       "gsisId": "00-0040864",
       "heightIn": 78,
       "ids": {
-        "espn": null,
-        "pfr": null
+        "espn": "5081056",
+        "pfr": "MbaxJe00"
       },
       "injury": null,
       "jersey": 60,
@@ -1073,8 +1220,8 @@
       "gsisId": "00-0041456",
       "heightIn": 75,
       "ids": {
-        "espn": null,
-        "pfr": null
+        "espn": "4430121",
+        "pfr": "KeanAi00"
       },
       "injury": null,
       "jersey": 72,
@@ -1085,29 +1232,6 @@
       "status": "DEV",
       "weightLb": 320,
       "yearsExp": 0
-    },
-    {
-      "birthDate": "1999-10-06",
-      "college": "Oregon; Washington",
-      "depthChartPosition": "NT",
-      "draft": null,
-      "firstName": "Sam",
-      "fullName": "Taki Taimani",
-      "gsisId": "00-0039720",
-      "heightIn": 73,
-      "ids": {
-        "espn": "4361114",
-        "pfr": "TaimTa00"
-      },
-      "injury": null,
-      "jersey": 74,
-      "lastName": "Taimani",
-      "position": "DT",
-      "positionGroup": "DL",
-      "rookieYear": 2024,
-      "status": "DEV",
-      "weightLb": 324,
-      "yearsExp": 2
     },
     {
       "birthDate": "2003-02-24",
@@ -1137,6 +1261,37 @@
       "yearsExp": 1
     },
     {
+      "birthDate": "1999-11-10",
+      "college": "Oklahoma State",
+      "depthChartPosition": "DE",
+      "draft": {
+        "club": "JAX",
+        "overall": 130,
+        "year": 2023
+      },
+      "firstName": "Tyler",
+      "fullName": "Tyler Lacy",
+      "gsisId": "00-0038940",
+      "heightIn": 76,
+      "ids": {
+        "espn": "4361861",
+        "pfr": "LacyTy00"
+      },
+      "injury": {
+        "practiceStatus": "Did Not Participate In Practice",
+        "primary": "Shoulder",
+        "reportStatus": "Out"
+      },
+      "jersey": 93,
+      "lastName": "Lacy",
+      "position": "DE",
+      "positionGroup": "DL",
+      "rookieYear": 2023,
+      "status": "ACT",
+      "weightLb": 300,
+      "yearsExp": 3
+    },
+    {
       "birthDate": "2003-04-17",
       "college": "LSU; Missouri",
       "depthChartPosition": "DT",
@@ -1159,7 +1314,7 @@
       "position": "DT",
       "positionGroup": "DL",
       "rookieYear": 2024,
-      "status": "INA",
+      "status": "ACT",
       "weightLb": 282,
       "yearsExp": 2
     },
@@ -1191,27 +1346,54 @@
       "yearsExp": 5
     },
     {
-      "birthDate": "1997-11-12",
-      "college": "Nebraska",
-      "depthChartPosition": "DT",
+      "birthDate": "1999-10-06",
+      "college": "Oregon; Washington",
+      "depthChartPosition": "NT",
       "draft": null,
-      "firstName": "Ben",
-      "fullName": "Ben Stille",
-      "gsisId": "00-0037356",
-      "heightIn": 76,
+      "firstName": "Sam",
+      "fullName": "Taki Taimani",
+      "gsisId": "00-0039720",
+      "heightIn": 73,
       "ids": {
-        "espn": "4034861",
-        "pfr": "StilBe00"
+        "espn": "4361114",
+        "pfr": "TaimTa00"
       },
       "injury": null,
       "jersey": 96,
-      "lastName": "Stille",
+      "lastName": "Taimani",
+      "position": "DT",
+      "positionGroup": "DL",
+      "rookieYear": 2024,
+      "status": "DEV",
+      "weightLb": 324,
+      "yearsExp": 2
+    },
+    {
+      "birthDate": "2002-07-09",
+      "college": "Boise State",
+      "depthChartPosition": "DE",
+      "draft": {
+        "club": "DET",
+        "overall": 196,
+        "year": 2025
+      },
+      "firstName": "Ahmed",
+      "fullName": "Ahmed Hassanein",
+      "gsisId": "00-0040761",
+      "heightIn": 74,
+      "ids": {
+        "espn": "4710422",
+        "pfr": "HassAh00"
+      },
+      "injury": null,
+      "jersey": 99,
+      "lastName": "Hassanein",
       "position": "DE",
       "positionGroup": "DL",
-      "rookieYear": 2022,
-      "status": "DEV",
-      "weightLb": 293,
-      "yearsExp": 4
+      "rookieYear": 2025,
+      "status": "ACT",
+      "weightLb": 275,
+      "yearsExp": 1
     },
     {
       "birthDate": "2002-12-06",
@@ -1241,27 +1423,54 @@
       "yearsExp": 0
     },
     {
-      "birthDate": "1998-02-26",
-      "college": "Michigan State",
+      "birthDate": "2000-06-28",
+      "college": "LSU",
       "depthChartPosition": "OLB",
-      "draft": null,
-      "firstName": "Joe",
-      "fullName": "Joe Bachie",
-      "gsisId": "00-0035895",
+      "draft": {
+        "club": "DAL",
+        "overall": 176,
+        "year": 2022
+      },
+      "firstName": "Damone",
+      "fullName": "Damone Clark",
+      "gsisId": "00-0037281",
       "heightIn": 74,
       "ids": {
-        "espn": "4036507",
-        "pfr": "BachJo01"
+        "espn": "4362636",
+        "pfr": "ClarDa02"
       },
       "injury": null,
-      "jersey": 35,
-      "lastName": "Bachie",
+      "jersey": 11,
+      "lastName": "Clark",
       "position": "LB",
       "positionGroup": "EDGE",
-      "rookieYear": 2020,
+      "rookieYear": 2022,
+      "status": "RES",
+      "weightLb": 239,
+      "yearsExp": 4
+    },
+    {
+      "birthDate": "1998-11-07",
+      "college": "Saginaw Valley State",
+      "depthChartPosition": "OLB",
+      "draft": null,
+      "firstName": "Trevor",
+      "fullName": "Trevor Nowaske",
+      "gsisId": "00-0038660",
+      "heightIn": 75,
+      "ids": {
+        "espn": "5144894",
+        "pfr": "NowaTr00"
+      },
+      "injury": null,
+      "jersey": 53,
+      "lastName": "Nowaske",
+      "position": "LB",
+      "positionGroup": "EDGE",
+      "rookieYear": 2023,
       "status": "ACT",
       "weightLb": 235,
-      "yearsExp": 6
+      "yearsExp": 3
     },
     {
       "birthDate": "2004-10-08",
@@ -1273,8 +1482,8 @@
       "gsisId": "00-0041458",
       "heightIn": 77,
       "ids": {
-        "espn": null,
-        "pfr": null
+        "espn": "4685442",
+        "pfr": "LucaAn00"
       },
       "injury": null,
       "jersey": 61,
@@ -1310,6 +1519,29 @@
       "yearsExp": 0
     },
     {
+      "birthDate": "1999-12-08",
+      "college": "Mississippi State",
+      "depthChartPosition": "OLB",
+      "draft": null,
+      "firstName": "Tyrus",
+      "fullName": "Tyrus Wheat",
+      "gsisId": "00-0038742",
+      "heightIn": 74,
+      "ids": {
+        "espn": "4689333",
+        "pfr": "WheaTy02"
+      },
+      "injury": null,
+      "jersey": 90,
+      "lastName": "Wheat",
+      "position": "LB",
+      "positionGroup": "EDGE",
+      "rookieYear": 2023,
+      "status": "ACT",
+      "weightLb": 260,
+      "yearsExp": 3
+    },
+    {
       "birthDate": "1999-01-07",
       "college": "Houston",
       "depthChartPosition": "DE",
@@ -1337,33 +1569,6 @@
       "yearsExp": 5
     },
     {
-      "birthDate": "1999-11-10",
-      "college": "Oklahoma State",
-      "depthChartPosition": "DE",
-      "draft": {
-        "club": "JAX",
-        "overall": 130,
-        "year": 2023
-      },
-      "firstName": "Tyler",
-      "fullName": "Tyler Lacy",
-      "gsisId": "00-0038940",
-      "heightIn": 76,
-      "ids": {
-        "espn": "4361861",
-        "pfr": "LacyTy00"
-      },
-      "injury": null,
-      "jersey": 93,
-      "lastName": "Lacy",
-      "position": "DE",
-      "positionGroup": "EDGE",
-      "rookieYear": 2023,
-      "status": "ACT",
-      "weightLb": 300,
-      "yearsExp": 3
-    },
-    {
       "birthDate": "2000-08-09",
       "college": "Michigan",
       "depthChartPosition": "DE",
@@ -1386,7 +1591,7 @@
       "position": "DE",
       "positionGroup": "EDGE",
       "rookieYear": 2022,
-      "status": "ACT",
+      "status": "RES",
       "weightLb": 265,
       "yearsExp": 4
     },
@@ -1407,11 +1612,7 @@
         "espn": "4038849",
         "pfr": "WonnDJ00"
       },
-      "injury": {
-        "practiceStatus": "Did Not Participate In Practice",
-        "primary": "Concussion",
-        "reportStatus": "Out"
-      },
+      "injury": null,
       "jersey": 98,
       "lastName": "Wonnum",
       "position": "DE",
@@ -1422,58 +1623,27 @@
       "yearsExp": 6
     },
     {
-      "birthDate": "2002-07-09",
-      "college": "Boise State",
-      "depthChartPosition": "DE",
-      "draft": {
-        "club": "DET",
-        "overall": 196,
-        "year": 2025
-      },
-      "firstName": "Ahmed",
-      "fullName": "Ahmed Hassanein",
-      "gsisId": "00-0040761",
-      "heightIn": 74,
-      "ids": {
-        "espn": "4710422",
-        "pfr": "HassAh00"
-      },
-      "injury": null,
-      "jersey": 99,
-      "lastName": "Hassanein",
-      "position": "DE",
-      "positionGroup": "EDGE",
-      "rookieYear": 2025,
-      "status": "INA",
-      "weightLb": 275,
-      "yearsExp": 1
-    },
-    {
-      "birthDate": "2000-06-28",
-      "college": "LSU",
+      "birthDate": "1998-02-26",
+      "college": "Michigan State",
       "depthChartPosition": "OLB",
-      "draft": {
-        "club": "DAL",
-        "overall": 176,
-        "year": 2022
-      },
-      "firstName": "Damone",
-      "fullName": "Damone Clark",
-      "gsisId": "00-0037281",
+      "draft": null,
+      "firstName": "Joe",
+      "fullName": "Joe Bachie",
+      "gsisId": "00-0035895",
       "heightIn": 74,
       "ids": {
-        "espn": "4362636",
-        "pfr": "ClarDa02"
+        "espn": "4036507",
+        "pfr": "BachJo01"
       },
       "injury": null,
-      "jersey": 11,
-      "lastName": "Clark",
+      "jersey": 35,
+      "lastName": "Bachie",
       "position": "LB",
       "positionGroup": "LB",
-      "rookieYear": 2022,
+      "rookieYear": 2020,
       "status": "RES",
-      "weightLb": 239,
-      "yearsExp": 4
+      "weightLb": 235,
+      "yearsExp": 6
     },
     {
       "birthDate": "1999-06-04",
@@ -1552,7 +1722,7 @@
       "position": "LB",
       "positionGroup": "LB",
       "rookieYear": 2022,
-      "status": "ACT",
+      "status": "RES",
       "weightLb": 230,
       "yearsExp": 4
     },
@@ -1579,7 +1749,7 @@
       "position": "LB",
       "positionGroup": "LB",
       "rookieYear": 2019,
-      "status": "RES",
+      "status": "ACT",
       "weightLb": 252,
       "yearsExp": 7
     },
@@ -1600,17 +1770,13 @@
         "espn": "4569465",
         "pfr": "CampJa04"
       },
-      "injury": {
-        "practiceStatus": "Did Not Participate In Practice",
-        "primary": "Neck",
-        "reportStatus": "Out"
-      },
+      "injury": null,
       "jersey": 46,
       "lastName": "Campbell",
       "position": "LB",
       "positionGroup": "LB",
       "rookieYear": 2023,
-      "status": "ACT",
+      "status": "RES",
       "weightLb": 243,
       "yearsExp": 3
     },
@@ -1640,6 +1806,33 @@
       "status": "DEV",
       "weightLb": 230,
       "yearsExp": 3
+    },
+    {
+      "birthDate": "1990-06-27",
+      "college": "Utah State",
+      "depthChartPosition": "MLB",
+      "draft": {
+        "club": "SEA",
+        "overall": 47,
+        "year": 2012
+      },
+      "firstName": "Bobby",
+      "fullName": "Bobby Wagner",
+      "gsisId": "00-0029255",
+      "heightIn": 72,
+      "ids": {
+        "espn": "14979",
+        "pfr": "WagnBo00"
+      },
+      "injury": null,
+      "jersey": 52,
+      "lastName": "Wagner",
+      "position": "MLB",
+      "positionGroup": "LB",
+      "rookieYear": 2012,
+      "status": "ACT",
+      "weightLb": 242,
+      "yearsExp": 14
     },
     {
       "birthDate": "1999-05-29",
@@ -1681,11 +1874,7 @@
         "espn": "4038432",
         "pfr": "OgboAm00"
       },
-      "injury": {
-        "practiceStatus": "Full Participation in Practice",
-        "primary": null,
-        "reportStatus": null
-      },
+      "injury": null,
       "jersey": 57,
       "lastName": "Ogbongbemiga",
       "position": "LB",
@@ -1713,9 +1902,9 @@
         "pfr": "RakeEn00"
       },
       "injury": {
-        "practiceStatus": "Full Participation in Practice",
-        "primary": null,
-        "reportStatus": null
+        "practiceStatus": "Limited Participation in Practice",
+        "primary": "Shoulder",
+        "reportStatus": "Questionable"
       },
       "jersey": 2,
       "lastName": "Rakestraw",
@@ -1743,11 +1932,7 @@
         "espn": "3139387",
         "pfr": "ReedD.00"
       },
-      "injury": {
-        "practiceStatus": "Did Not Participate In Practice",
-        "primary": "Hip",
-        "reportStatus": "Out"
-      },
+      "injury": null,
       "jersey": 4,
       "lastName": "Reed",
       "position": "CB",
@@ -1774,11 +1959,7 @@
         "espn": "4371973",
         "pfr": "McCrRo01"
       },
-      "injury": {
-        "practiceStatus": "Limited Participation in Practice",
-        "primary": "Foot",
-        "reportStatus": "Questionable"
-      },
+      "injury": null,
       "jersey": 21,
       "lastName": "McCreary",
       "position": "CB",
@@ -1805,11 +1986,7 @@
         "espn": "3910229",
         "pfr": "Ya-SRo00"
       },
-      "injury": {
-        "practiceStatus": "Full Participation in Practice",
-        "primary": null,
-        "reportStatus": null
-      },
+      "injury": null,
       "jersey": 23,
       "lastName": "Ya-Sin",
       "position": "CB",
@@ -1838,7 +2015,7 @@
       "position": "CB",
       "positionGroup": "CB",
       "rookieYear": 2020,
-      "status": "DEV",
+      "status": "CUT",
       "weightLb": 192,
       "yearsExp": 6
     },
@@ -1886,29 +2063,6 @@
       "rookieYear": 2023,
       "status": "DEV",
       "weightLb": 200,
-      "yearsExp": 3
-    },
-    {
-      "birthDate": "1998-11-07",
-      "college": "Saginaw Valley State",
-      "depthChartPosition": "OLB",
-      "draft": null,
-      "firstName": "Trevor",
-      "fullName": "Trevor Nowaske",
-      "gsisId": "00-0038660",
-      "heightIn": 75,
-      "ids": {
-        "espn": "5144894",
-        "pfr": "NowaTr00"
-      },
-      "injury": null,
-      "jersey": 53,
-      "lastName": "Nowaske",
-      "position": "LB",
-      "positionGroup": "CB",
-      "rookieYear": 2023,
-      "status": "ACT",
-      "weightLb": 235,
       "yearsExp": 3
     },
     {
@@ -1974,7 +2128,11 @@
         "espn": "4569323",
         "pfr": "HarpTh00"
       },
-      "injury": null,
+      "injury": {
+        "practiceStatus": "Full Participation in Practice",
+        "primary": "Ankle",
+        "reportStatus": "Out"
+      },
       "jersey": 12,
       "lastName": "Harper",
       "position": "SAF",
@@ -1994,8 +2152,8 @@
       "gsisId": "00-0041454",
       "heightIn": 70,
       "ids": {
-        "espn": null,
-        "pfr": null
+        "espn": "4565445",
+        "pfr": "BrowAa02"
       },
       "injury": null,
       "jersey": 24,
@@ -2006,6 +2164,33 @@
       "status": "DEV",
       "weightLb": 198,
       "yearsExp": 0
+    },
+    {
+      "birthDate": "2000-03-23",
+      "college": "Syracuse",
+      "depthChartPosition": "SS",
+      "draft": {
+        "club": "JAX",
+        "overall": 65,
+        "year": 2021
+      },
+      "firstName": "Andre",
+      "fullName": "Andre Cisco",
+      "gsisId": "00-0036941",
+      "heightIn": 72,
+      "ids": {
+        "espn": "4361939",
+        "pfr": "CiscAn00"
+      },
+      "injury": null,
+      "jersey": 28,
+      "lastName": "Cisco",
+      "position": "SAF",
+      "positionGroup": "S",
+      "rookieYear": 2021,
+      "status": "ACT",
+      "weightLb": 210,
+      "yearsExp": 5
     },
     {
       "birthDate": "1996-03-31",
@@ -2051,17 +2236,13 @@
         "espn": "4360383",
         "pfr": "JoseKe03"
       },
-      "injury": {
-        "practiceStatus": "Limited Participation in Practice",
-        "primary": "Knee",
-        "reportStatus": "Out"
-      },
+      "injury": null,
       "jersey": 31,
       "lastName": "Joseph",
       "position": "SAF",
       "positionGroup": "S",
       "rookieYear": 2022,
-      "status": "RES",
+      "status": "ACT",
       "weightLb": 210,
       "yearsExp": 4
     },
@@ -2082,42 +2263,15 @@
         "espn": "4692025",
         "pfr": "BranBr00"
       },
-      "injury": {
-        "practiceStatus": "Full Participation in Practice",
-        "primary": null,
-        "reportStatus": null
-      },
+      "injury": null,
       "jersey": 32,
       "lastName": "Branch",
-      "position": "CB",
+      "position": "SAF",
       "positionGroup": "S",
       "rookieYear": 2023,
       "status": "ACT",
       "weightLb": 203,
       "yearsExp": 3
-    },
-    {
-      "birthDate": "2003-07-14",
-      "college": "USC; N.C. State; Coffeyville CC",
-      "depthChartPosition": "SS",
-      "draft": null,
-      "firstName": "Bishop",
-      "fullName": "Bishop Fitzgerald",
-      "gsisId": "00-0040914",
-      "heightIn": 71,
-      "ids": {
-        "espn": null,
-        "pfr": null
-      },
-      "injury": null,
-      "jersey": 34,
-      "lastName": "Fitzgerald",
-      "position": "SAF",
-      "positionGroup": "S",
-      "rookieYear": 2026,
-      "status": "INA",
-      "weightLb": 201,
-      "yearsExp": 0
     },
     {
       "birthDate": "1995-04-19",
@@ -2142,7 +2296,7 @@
       "position": "SAF",
       "positionGroup": "S",
       "rookieYear": 2017,
-      "status": "ACT",
+      "status": "RES",
       "weightLb": 210,
       "yearsExp": 9
     },
@@ -2202,8 +2356,8 @@
       "gsisId": "00-0039445",
       "heightIn": 74,
       "ids": {
-        "espn": null,
-        "pfr": null
+        "espn": "4571755",
+        "pfr": "HattHo00"
       },
       "injury": null,
       "jersey": 49,
@@ -2218,5 +2372,5 @@
   ],
   "season": 2026,
   "team": "DET",
-  "week": 9
+  "week": 15
 }

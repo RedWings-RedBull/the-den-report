@@ -1,0 +1,19 @@
+{
+  "gameId": "2026_14_TEN_DET",
+  "gradesVersion": "1.1.0",
+  "pipelineVersion": "1.0.0",
+  "season": 2026,
+  "sources": {
+    "depth_charts": "2026-12-19 12:01:26 EST",
+    "ftn_charting": "2026-12-17 09:49:39 EST",
+    "nextgen_stats": "2026-12-19 02:01:15 EST",
+    "pbp": "2026-12-19 05:02:44 EST",
+    "pfr_advstats": "2026-12-18 13:09:42 EST",
+    "players": "2026-12-19 03:05:10 EST",
+    "schedules": "2026-12-19 12:35:59 EST",
+    "snap_counts": "2026-12-18 07:01:02 EST",
+    "stats_player": "2026-12-19 05:02:44 EST"
+  },
+  "tier": "final",
+  "week": 14
+}
