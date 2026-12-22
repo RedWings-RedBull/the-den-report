@@ -1,0 +1,118 @@
+{
+  "gameId": "2026_15_DET_MIN",
+  "opponent": {
+    "epaPerPlay": {
+      "leaguePercentile": 32.813,
+      "leagueRank": 22,
+      "n": 68,
+      "value": -0.093
+    },
+    "explosiveRate": {
+      "leaguePercentile": 17.188,
+      "leagueRank": 27,
+      "n": 68,
+      "value": 0.059
+    },
+    "fourthDown": {
+      "att": 1,
+      "conv": 1
+    },
+    "passEpaPerDropback": {
+      "leaguePercentile": 23.438,
+      "leagueRank": 25,
+      "n": 50,
+      "value": -0.139
+    },
+    "penalties": {
+      "count": 4,
+      "yards": 40
+    },
+    "rushEpaPerAtt": {
+      "leaguePercentile": 51.563,
+      "leagueRank": 16,
+      "n": 18,
+      "value": 0.036
+    },
+    "sackRate": {
+      "leaguePercentile": 7.813,
+      "leagueRank": 30,
+      "n": 50,
+      "value": 0.14
+    },
+    "successRate": {
+      "leaguePercentile": 85.938,
+      "leagueRank": 5,
+      "n": 68,
+      "value": 0.529
+    },
+    "thirdDownRate": {
+      "leaguePercentile": 39.063,
+      "leagueRank": 20,
+      "n": 13,
+      "value": 0.385
+    },
+    "turnovers": 2
+  },
+  "season": 2026,
+  "team": {
+    "epaPerPlay": {
+      "leaguePercentile": 57.813,
+      "leagueRank": 14,
+      "n": 55,
+      "value": 0.05
+    },
+    "explosiveRate": {
+      "leaguePercentile": 14.063,
+      "leagueRank": 28,
+      "n": 55,
+      "value": 0.055
+    },
+    "fourthDown": {
+      "att": 0,
+      "conv": 0
+    },
+    "passEpaPerDropback": {
+      "leaguePercentile": 45.313,
+      "leagueRank": 18,
+      "n": 27,
+      "value": 0.049
+    },
+    "penalties": {
+      "count": 3,
+      "yards": 18
+    },
+    "rushEpaPerAtt": {
+      "leaguePercentile": 60.938,
+      "leagueRank": 13,
+      "n": 28,
+      "value": 0.05
+    },
+    "sackRate": {
+      "leaguePercentile": 82.813,
+      "leagueRank": 6,
+      "n": 27,
+      "value": 0.037
+    },
+    "successRate": {
+      "leaguePercentile": 23.438,
+      "leagueRank": 25,
+      "n": 55,
+      "value": 0.382
+    },
+    "thirdDownRate": {
+      "leaguePercentile": 56.25,
+      "leagueRank": 13,
+      "n": 14,
+      "value": 0.429
+    },
+    "turnovers": 0
+  },
+  "teamGrade": {
+    "defense": 67.188,
+    "offense": 57.813,
+    "overall": 57.969,
+    "specialTeams": 17.188
+  },
+  "tier": "provisional",
+  "week": 15
+}
