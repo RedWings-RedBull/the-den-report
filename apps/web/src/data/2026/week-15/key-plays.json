@@ -1,0 +1,192 @@
+{
+  "gameId": "2026_15_DET_MIN",
+  "plays": [
+    {
+      "clock": "03:33",
+      "desc": "(3:33) 8-K.Cousins pass deep left to 3-J.Addison for 28 yards, TOUCHDOWN.",
+      "down": 1,
+      "epa": 2.376,
+      "playId": 599,
+      "posteam": "MIN",
+      "qtr": 1,
+      "tags": [
+        "td",
+        "explosive"
+      ],
+      "wpa": 0.055,
+      "yardline100": 28,
+      "ydstogo": 10
+    },
+    {
+      "clock": "13:42",
+      "desc": "(13:42) 0-J.Gibbs up the middle for 14 yards, TOUCHDOWN.",
+      "down": 2,
+      "epa": 1.804,
+      "playId": 892,
+      "posteam": "DET",
+      "qtr": 2,
+      "tags": [
+        "td",
+        "explosive"
+      ],
+      "wpa": 0.041,
+      "yardline100": 14,
+      "ydstogo": 2
+    },
+    {
+      "clock": "11:28",
+      "desc": "(11:28) 3-J.Fox punts 45 yards to MIN 36, Center-49-H.Hatten. 4-M.Price to MIN 38 for 2 yards (17-T.Martin). PENALTY on MIN-14-C.White, Roughing the Kicker, 15 yards, enforced at DET 19 - No Play.",
+      "down": 4,
+      "epa": 2.705,
+      "playId": 1256,
+      "posteam": "DET",
+      "qtr": 2,
+      "tags": [
+        "fourth-down",
+        "penalty"
+      ],
+      "wpa": 0.105,
+      "yardline100": 81,
+      "ydstogo": 11
+    },
+    {
+      "clock": "00:36",
+      "desc": "(:36) (Shotgun) 8-K.Cousins sacked at MIN 47 for -8 yards (55-D.Barnes).",
+      "down": 1,
+      "epa": -0.933,
+      "playId": 1932,
+      "posteam": "MIN",
+      "qtr": 2,
+      "tags": [
+        "sack"
+      ],
+      "wpa": -0.091,
+      "yardline100": 45,
+      "ydstogo": 10
+    },
+    {
+      "clock": "11:03",
+      "desc": "(11:03) 0-J.Gibbs left guard for 57 yards, TOUCHDOWN.",
+      "down": 3,
+      "epa": 4.577,
+      "playId": 2349,
+      "posteam": "DET",
+      "qtr": 3,
+      "tags": [
+        "td",
+        "explosive"
+      ],
+      "wpa": 0.242,
+      "yardline100": 57,
+      "ydstogo": 2
+    },
+    {
+      "clock": "02:21",
+      "desc": "(2:21) 8-K.Cousins pass short left to 18-J.Jefferson for 7 yards, TOUCHDOWN.",
+      "down": 1,
+      "epa": 1.236,
+      "playId": 2858,
+      "posteam": "MIN",
+      "qtr": 3,
+      "tags": [
+        "td"
+      ],
+      "wpa": 0.09,
+      "yardline100": 7,
+      "ydstogo": 7
+    },
+    {
+      "clock": "01:29",
+      "desc": "(1:29) (Shotgun) 16-J.Goff sacked at DET 25 for -9 yards (sack split by 50-L.Rodriguez and 55-E.Wilson).",
+      "down": 3,
+      "epa": -1.668,
+      "playId": 2982,
+      "posteam": "DET",
+      "qtr": 3,
+      "tags": [
+        "sack"
+      ],
+      "wpa": -0.091,
+      "yardline100": 66,
+      "ydstogo": 5
+    },
+    {
+      "clock": "14:18",
+      "desc": "(14:18) (Shotgun) 8-K.Cousins pass deep middle intended for 18-J.Jefferson INTERCEPTED by 4-D.Reed (53-T.Nowaske) at MIN 32. 4-D.Reed for 32 yards, TOUCHDOWN.",
+      "down": 3,
+      "epa": -5.183,
+      "playId": 3087,
+      "posteam": "MIN",
+      "qtr": 4,
+      "tags": [
+        "td",
+        "turnover"
+      ],
+      "wpa": -0.253,
+      "yardline100": 84,
+      "ydstogo": 14
+    },
+    {
+      "clock": "02:08",
+      "desc": "(2:08) 8-K.Cousins pass short left to 87-T.Hockenson for 1 yard, TOUCHDOWN.",
+      "down": 1,
+      "epa": 0.504,
+      "playId": 3803,
+      "posteam": "MIN",
+      "qtr": 4,
+      "tags": [
+        "td"
+      ],
+      "wpa": 0.07,
+      "yardline100": 1,
+      "ydstogo": 1
+    },
+    {
+      "clock": "01:51",
+      "desc": "(1:51) 3-J.Fox punts 45 yards to MIN 13, Center-49-H.Hatten, fair catch by 4-M.Price.",
+      "down": 4,
+      "epa": -0.494,
+      "playId": 3943,
+      "posteam": "DET",
+      "qtr": 4,
+      "tags": [
+        "fourth-down"
+      ],
+      "wpa": -0.117,
+      "yardline100": 58,
+      "ydstogo": 3
+    },
+    {
+      "clock": "00:39",
+      "desc": "(:39) (Shotgun) PENALTY on MIN, Delay of Game, 5 yards, enforced at MIN 32 - No Play.",
+      "down": 3,
+      "epa": -0.254,
+      "playId": 4071,
+      "posteam": "MIN",
+      "qtr": 4,
+      "tags": [
+        "penalty"
+      ],
+      "wpa": -0.091,
+      "yardline100": 68,
+      "ydstogo": 4
+    },
+    {
+      "clock": "00:39",
+      "desc": "(:39) (Shotgun) 8-K.Cousins pass short left intended for 3-J.Addison INTERCEPTED by 28-A.Cisco (45-D.White) [45-D.White] at MIN 33. 28-A.Cisco to MIN 21 for 12 yards.",
+      "down": 3,
+      "epa": -3.457,
+      "playId": 4095,
+      "posteam": "MIN",
+      "qtr": 4,
+      "tags": [
+        "turnover"
+      ],
+      "wpa": -0.135,
+      "yardline100": 73,
+      "ydstogo": 9
+    }
+  ],
+  "season": 2026,
+  "week": 15
+}

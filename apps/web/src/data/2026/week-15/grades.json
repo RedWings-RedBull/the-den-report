@@ -1,0 +1,3946 @@
+{
+  "gameId": "2026_15_DET_MIN",
+  "olUnit": {
+    "components": [
+      {
+        "direction": "lower",
+        "key": "ol.pressureRateAllowed",
+        "label": "Pressure rate allowed",
+        "n": 27,
+        "percentile": 4.688,
+        "poolN": 32,
+        "source": "pfr",
+        "unit": "pct",
+        "value": 0.407,
+        "weight": 0.3
+      },
+      {
+        "direction": "lower",
+        "key": "ol.sackRate",
+        "label": "Sack rate allowed",
+        "n": 27,
+        "percentile": 82.813,
+        "poolN": 32,
+        "source": "pbp",
+        "unit": "pct",
+        "value": 0.037,
+        "weight": 0.15
+      },
+      {
+        "direction": "lower",
+        "key": "ol.protectionVsFour",
+        "label": "Protection vs four rushers",
+        "n": 8,
+        "percentile": 1.563,
+        "poolN": 32,
+        "source": "ftn",
+        "unit": "pct",
+        "value": 0.5,
+        "weight": 0.1
+      },
+      {
+        "direction": "higher",
+        "key": "ol.yardsBeforeContact",
+        "label": "Rush yards before contact",
+        "n": 28,
+        "percentile": 95.313,
+        "poolN": 32,
+        "source": "pfr",
+        "unit": "yds",
+        "value": 4.071,
+        "weight": 0.2
+      },
+      {
+        "direction": "lower",
+        "key": "ol.stuffRate",
+        "label": "Stuff rate",
+        "n": 28,
+        "percentile": 29.688,
+        "poolN": 32,
+        "source": "pbp",
+        "unit": "pct",
+        "value": 0.214,
+        "weight": 0.15
+      },
+      {
+        "direction": "higher",
+        "key": "ol.adjustedLineYards",
+        "label": "Adjusted line yards",
+        "n": 28,
+        "percentile": 35.938,
+        "poolN": 32,
+        "source": "pbp",
+        "unit": "yds",
+        "value": 2.646,
+        "weight": 0.1
+      }
+    ],
+    "gapHeat": [
+      {
+        "epaPerRush": 0.057,
+        "n": 5,
+        "successRate": 0.4,
+        "zone": "LT"
+      },
+      {
+        "epaPerRush": 0.726,
+        "n": 4,
+        "successRate": 0.25,
+        "zone": "LG"
+      },
+      {
+        "epaPerRush": 0.186,
+        "n": 7,
+        "successRate": 0.571,
+        "zone": "C"
+      },
+      {
+        "epaPerRush": -0.442,
+        "n": 3,
+        "successRate": 0,
+        "zone": "RG"
+      },
+      {
+        "epaPerRush": -0.196,
+        "n": 9,
+        "successRate": 0.222,
+        "zone": "RT"
+      }
+    ],
+    "grade": {
+      "bin": "neutral",
+      "k": 0,
+      "n": 55,
+      "qualified": true,
+      "rawComposite": 41.094,
+      "reason": null,
+      "value": 41.094
+    }
+  },
+  "pools": {
+    "CB": {
+      "n": 104,
+      "threshold": "20 defensive snaps"
+    },
+    "EDGE": {
+      "n": 115,
+      "threshold": "15 defensive snaps"
+    },
+    "IDL": {
+      "n": 129,
+      "threshold": "15 defensive snaps"
+    },
+    "K": {
+      "n": 32,
+      "threshold": "1 kick"
+    },
+    "LB": {
+      "n": 75,
+      "threshold": "20 defensive snaps"
+    },
+    "OL": {
+      "n": 32,
+      "threshold": "all 32 units"
+    },
+    "P": {
+      "n": 31,
+      "threshold": "1 punt"
+    },
+    "QB": {
+      "n": 33,
+      "threshold": "14 dropbacks"
+    },
+    "RB": {
+      "n": 48,
+      "threshold": "6 carries or 8 touches"
+    },
+    "RET": {
+      "n": 31,
+      "threshold": "2 returns"
+    },
+    "S": {
+      "n": 76,
+      "threshold": "20 defensive snaps"
+    },
+    "TE": {
+      "n": 76,
+      "threshold": "3 targets or 15 offensive snaps"
+    },
+    "WR": {
+      "n": 116,
+      "threshold": "3 targets or 15 offensive snaps"
+    }
+  },
+  "season": 2026,
+  "slots": [
+    {
+      "bin": "neutral",
+      "label": "Quarterback",
+      "players": [
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "qb.epaPerDropback",
+              "label": "EPA per dropback",
+              "n": 27,
+              "percentile": 43.939,
+              "poolN": 33,
+              "source": "pbp",
+              "unit": "epa",
+              "value": 0.049,
+              "weight": 0.35
+            },
+            {
+              "direction": "higher",
+              "key": "qb.successRate",
+              "label": "Dropback success rate",
+              "n": 27,
+              "percentile": 40.909,
+              "poolN": 33,
+              "source": "pbp",
+              "unit": "pct",
+              "value": 0.444,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "qb.cpoe",
+              "label": "Completion % over expected",
+              "n": 26,
+              "percentile": 40.909,
+              "poolN": 33,
+              "source": "pbp",
+              "unit": "pct",
+              "value": 1.235,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "qb.sackRate",
+              "label": "QB-fault sack rate",
+              "n": 27,
+              "percentile": 56.061,
+              "poolN": 33,
+              "source": "pbp",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.1
+            },
+            {
+              "direction": "lower",
+              "key": "qb.turnoverWorthyRate",
+              "label": "Turnover-worthy play rate",
+              "n": 27,
+              "percentile": 83.333,
+              "poolN": 33,
+              "source": "ftn",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.1
+            },
+            {
+              "direction": "lower",
+              "key": "qb.badThrowPct",
+              "label": "Bad throw %",
+              "n": 27,
+              "percentile": 98.485,
+              "poolN": 33,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0.038,
+              "weight": 0.1
+            },
+            {
+              "direction": "higher",
+              "key": "qb.ngsCpoe",
+              "label": "NGS completion % above expectation",
+              "n": 27,
+              "percentile": 53.03,
+              "poolN": 33,
+              "source": "ngs",
+              "unit": "pct",
+              "value": 1.895,
+              "weight": 0.05
+            }
+          ],
+          "grade": {
+            "bin": "neutral",
+            "k": 15,
+            "n": 27,
+            "qualified": true,
+            "rawComposite": 54.091,
+            "reason": null,
+            "value": 52.63
+          },
+          "gsisId": "00-0033106",
+          "jersey": 16,
+          "name": "Jared Goff",
+          "penalties": [],
+          "pool": "QB",
+          "position": "QB",
+          "snapPct": 1,
+          "snaps": 57
+        }
+      ],
+      "slot": "QB",
+      "tileGrade": 52.63,
+      "unit": "offense",
+      "unitOnly": false
+    },
+    {
+      "bin": "neutral",
+      "label": "Running back",
+      "players": [
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "rb.rushEpaPerAtt",
+              "label": "Rush EPA per attempt",
+              "n": 26,
+              "percentile": 69.792,
+              "poolN": 48,
+              "source": "stats_player",
+              "unit": "epa",
+              "value": 0.077,
+              "weight": 0.3
+            },
+            {
+              "direction": "higher",
+              "key": "rb.successRate",
+              "label": "Rush success rate",
+              "n": 26,
+              "percentile": 40.625,
+              "poolN": 48,
+              "source": "pbp",
+              "unit": "pct",
+              "value": 0.346,
+              "weight": 0.2
+            },
+            {
+              "direction": "higher",
+              "key": "rb.ryoePerAtt",
+              "label": "Rush yards over expected per attempt",
+              "n": 26,
+              "percentile": 96.875,
+              "poolN": 48,
+              "source": "ngs",
+              "unit": "yds",
+              "value": 2.501,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "rb.contact",
+              "label": "Yards after contact + broken tackles",
+              "n": 26,
+              "percentile": 11.458,
+              "poolN": 48,
+              "source": "pfr",
+              "unit": "yds",
+              "value": 0.8,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "rb.recEpaPerTarget",
+              "label": "Receiving EPA per target",
+              "n": 4,
+              "percentile": 52.326,
+              "poolN": 43,
+              "source": "stats_player",
+              "unit": "epa",
+              "value": -0.019,
+              "weight": 0.2
+            }
+          ],
+          "grade": {
+            "bin": "neutral",
+            "k": 8,
+            "n": 26,
+            "qualified": true,
+            "rawComposite": 55.778,
+            "reason": null,
+            "value": 54.418
+          },
+          "gsisId": "00-0039139",
+          "jersey": 0,
+          "name": "Jahmyr Gibbs",
+          "penalties": [],
+          "pool": "RB",
+          "position": "RB",
+          "snapPct": 0.86,
+          "snaps": 49
+        },
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "rb.rushEpaPerAtt",
+              "label": "Rush EPA per attempt",
+              "n": 2,
+              "percentile": 8.333,
+              "poolN": 48,
+              "source": "stats_player",
+              "unit": "epa",
+              "value": -0.3,
+              "weight": 0.3
+            },
+            {
+              "direction": "higher",
+              "key": "rb.successRate",
+              "label": "Rush success rate",
+              "n": 2,
+              "percentile": 0,
+              "poolN": 48,
+              "source": "pbp",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.2
+            },
+            {
+              "direction": "higher",
+              "key": "rb.ryoePerAtt",
+              "label": "Rush yards over expected per attempt",
+              "n": 2,
+              "percentile": 46.875,
+              "poolN": 48,
+              "source": "ngs",
+              "unit": "yds",
+              "value": 0,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "rb.contact",
+              "label": "Yards after contact + broken tackles",
+              "n": 2,
+              "percentile": 18.75,
+              "poolN": 48,
+              "source": "pfr",
+              "unit": "yds",
+              "value": 1,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "rb.recEpaPerTarget",
+              "label": "Receiving EPA per target",
+              "n": 0,
+              "percentile": null,
+              "poolN": 43,
+              "source": "stats_player",
+              "unit": "epa",
+              "value": null,
+              "weight": 0.2
+            }
+          ],
+          "grade": {
+            "bin": "na",
+            "k": 8,
+            "n": 2,
+            "qualified": false,
+            "rawComposite": 15.43,
+            "reason": "below 6 carries or 8 touches",
+            "value": null
+          },
+          "gsisId": "00-0038896",
+          "jersey": 25,
+          "name": "Jacob Saylors",
+          "penalties": [],
+          "pool": "RB",
+          "position": "RB",
+          "snapPct": 0.14,
+          "snaps": 8
+        },
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "ret.returnEpa",
+              "label": "Return EPA",
+              "n": 3,
+              "percentile": 66.129,
+              "poolN": 31,
+              "source": "pbp",
+              "unit": "epa",
+              "value": 0.175,
+              "weight": 0.6
+            },
+            {
+              "direction": "higher",
+              "key": "ret.yardsPerReturn",
+              "label": "Yards per return",
+              "n": 3,
+              "percentile": 79.032,
+              "poolN": 31,
+              "source": "pbp",
+              "unit": "yds",
+              "value": 26.667,
+              "weight": 0.4
+            }
+          ],
+          "grade": {
+            "bin": "warm",
+            "k": 3,
+            "n": 3,
+            "qualified": true,
+            "rawComposite": 71.29,
+            "reason": null,
+            "value": 60.645
+          },
+          "gsisId": "00-0039652",
+          "jersey": null,
+          "name": "Jabari Small",
+          "penalties": [],
+          "pool": "RET",
+          "position": "RB",
+          "snapPct": 0.02,
+          "snaps": 1
+        }
+      ],
+      "slot": "RB",
+      "tileGrade": 54.418,
+      "unit": "offense",
+      "unitOnly": false
+    },
+    {
+      "bin": "neutral",
+      "label": "Wide receiver 1",
+      "players": [
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "wr.recEpaPerTarget",
+              "label": "Receiving EPA per target",
+              "n": 3,
+              "percentile": 84.091,
+              "poolN": 110,
+              "source": "stats_player",
+              "unit": "epa",
+              "value": 0.876,
+              "weight": 0.25
+            },
+            {
+              "direction": "higher",
+              "key": "wr.yardsPerEstRoute",
+              "label": "Yards per estimated route",
+              "n": 12,
+              "percentile": 85.652,
+              "poolN": 115,
+              "source": "snap_counts",
+              "unit": "yds",
+              "value": 2.886,
+              "weight": 0.2
+            },
+            {
+              "direction": "higher",
+              "key": "wr.targetShare",
+              "label": "Target share",
+              "n": 3,
+              "percentile": 42.174,
+              "poolN": 115,
+              "source": "stats_player",
+              "unit": "pct",
+              "value": 0.115,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "wr.catchRateOverExpected",
+              "label": "Catch rate over expected",
+              "n": 3,
+              "percentile": 88.636,
+              "poolN": 110,
+              "source": "pbp",
+              "unit": "pct",
+              "value": 0.309,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "wr.yacOverExpected",
+              "label": "YAC over expected",
+              "n": 3,
+              "percentile": 50.99,
+              "poolN": 101,
+              "source": "ngs",
+              "unit": "yds",
+              "value": -0.033,
+              "weight": 0.1
+            },
+            {
+              "direction": "lower",
+              "key": "wr.dropRate",
+              "label": "Drop rate",
+              "n": 3,
+              "percentile": 56.311,
+              "poolN": 103,
+              "source": "ftn",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.1
+            },
+            {
+              "direction": "higher",
+              "key": "wr.contestedCatchRate",
+              "label": "Contested catch rate",
+              "n": 0,
+              "percentile": null,
+              "poolN": 57,
+              "source": "ftn",
+              "unit": "pct",
+              "value": null,
+              "weight": 0.05
+            }
+          ],
+          "grade": {
+            "bin": "neutral",
+            "k": 5,
+            "n": 3,
+            "qualified": true,
+            "rawComposite": 72.11,
+            "reason": null,
+            "value": 58.291
+          },
+          "gsisId": "00-0036963",
+          "jersey": 14,
+          "name": "Amon-Ra St. Brown",
+          "penalties": [],
+          "pool": "WR",
+          "position": "WR",
+          "snapPct": 0.42,
+          "snaps": 24
+        }
+      ],
+      "slot": "WR1",
+      "tileGrade": 58.291,
+      "unit": "offense",
+      "unitOnly": false
+    },
+    {
+      "bin": "warm",
+      "label": "Wide receiver 2",
+      "players": [
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "wr.recEpaPerTarget",
+              "label": "Receiving EPA per target",
+              "n": 8,
+              "percentile": 56.818,
+              "poolN": 110,
+              "source": "stats_player",
+              "unit": "epa",
+              "value": 0.395,
+              "weight": 0.25
+            },
+            {
+              "direction": "higher",
+              "key": "wr.yardsPerEstRoute",
+              "label": "Yards per estimated route",
+              "n": 22,
+              "percentile": 92.609,
+              "poolN": 115,
+              "source": "snap_counts",
+              "unit": "yds",
+              "value": 3.531,
+              "weight": 0.2
+            },
+            {
+              "direction": "higher",
+              "key": "wr.targetShare",
+              "label": "Target share",
+              "n": 8,
+              "percentile": 93.478,
+              "poolN": 115,
+              "source": "stats_player",
+              "unit": "pct",
+              "value": 0.308,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "wr.catchRateOverExpected",
+              "label": "Catch rate over expected",
+              "n": 8,
+              "percentile": 50.455,
+              "poolN": 110,
+              "source": "pbp",
+              "unit": "pct",
+              "value": 0.045,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "wr.yacOverExpected",
+              "label": "YAC over expected",
+              "n": 6,
+              "percentile": 89.604,
+              "poolN": 101,
+              "source": "ngs",
+              "unit": "yds",
+              "value": 1.992,
+              "weight": 0.1
+            },
+            {
+              "direction": "lower",
+              "key": "wr.dropRate",
+              "label": "Drop rate",
+              "n": 6,
+              "percentile": 56.311,
+              "poolN": 103,
+              "source": "ftn",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.1
+            },
+            {
+              "direction": "higher",
+              "key": "wr.contestedCatchRate",
+              "label": "Contested catch rate",
+              "n": 2,
+              "percentile": 62.281,
+              "poolN": 57,
+              "source": "ftn",
+              "unit": "pct",
+              "value": 0.5,
+              "weight": 0.05
+            }
+          ],
+          "grade": {
+            "bin": "warm",
+            "k": 5,
+            "n": 8,
+            "qualified": true,
+            "rawComposite": 72.022,
+            "reason": null,
+            "value": 63.552
+          },
+          "gsisId": "00-0037240",
+          "jersey": 1,
+          "name": "Jameson Williams",
+          "penalties": [],
+          "pool": "WR",
+          "position": "WR",
+          "snapPct": 0.79,
+          "snaps": 45
+        }
+      ],
+      "slot": "WR2",
+      "tileGrade": 63.552,
+      "unit": "offense",
+      "unitOnly": false
+    },
+    {
+      "bin": "neutral",
+      "label": "Wide receiver 3",
+      "players": [
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "wr.recEpaPerTarget",
+              "label": "Receiving EPA per target",
+              "n": 2,
+              "percentile": 48.636,
+              "poolN": 110,
+              "source": "stats_player",
+              "unit": "epa",
+              "value": 0.211,
+              "weight": 0.25
+            },
+            {
+              "direction": "higher",
+              "key": "wr.yardsPerEstRoute",
+              "label": "Yards per estimated route",
+              "n": 18,
+              "percentile": 20.435,
+              "poolN": 115,
+              "source": "snap_counts",
+              "unit": "yds",
+              "value": 0.44,
+              "weight": 0.2
+            },
+            {
+              "direction": "higher",
+              "key": "wr.targetShare",
+              "label": "Target share",
+              "n": 2,
+              "percentile": 24.348,
+              "poolN": 115,
+              "source": "stats_player",
+              "unit": "pct",
+              "value": 0.077,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "wr.catchRateOverExpected",
+              "label": "Catch rate over expected",
+              "n": 2,
+              "percentile": 19.545,
+              "poolN": 110,
+              "source": "pbp",
+              "unit": "pct",
+              "value": -0.209,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "wr.yacOverExpected",
+              "label": "YAC over expected",
+              "n": 1,
+              "percentile": 67.822,
+              "poolN": 101,
+              "source": "ngs",
+              "unit": "yds",
+              "value": 0.49,
+              "weight": 0.1
+            },
+            {
+              "direction": "lower",
+              "key": "wr.dropRate",
+              "label": "Drop rate",
+              "n": 1,
+              "percentile": 56.311,
+              "poolN": 103,
+              "source": "ftn",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.1
+            },
+            {
+              "direction": "higher",
+              "key": "wr.contestedCatchRate",
+              "label": "Contested catch rate",
+              "n": 0,
+              "percentile": null,
+              "poolN": 57,
+              "source": "ftn",
+              "unit": "pct",
+              "value": null,
+              "weight": 0.05
+            }
+          ],
+          "grade": {
+            "bin": "neutral",
+            "k": 5,
+            "n": 2,
+            "qualified": true,
+            "rawComposite": 37.098,
+            "reason": null,
+            "value": 46.314
+          },
+          "gsisId": "00-0040669",
+          "jersey": 18,
+          "name": "Isaac TeSlaa",
+          "penalties": [],
+          "pool": "WR",
+          "position": "WR",
+          "snapPct": 0.65,
+          "snaps": 37
+        },
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "ret.returnEpa",
+              "label": "Return EPA",
+              "n": 3,
+              "percentile": 56.452,
+              "poolN": 31,
+              "source": "pbp",
+              "unit": "epa",
+              "value": -0.055,
+              "weight": 0.6
+            },
+            {
+              "direction": "higher",
+              "key": "ret.yardsPerReturn",
+              "label": "Yards per return",
+              "n": 3,
+              "percentile": 8.065,
+              "poolN": 31,
+              "source": "pbp",
+              "unit": "yds",
+              "value": 10.333,
+              "weight": 0.4
+            }
+          ],
+          "grade": {
+            "bin": "neutral",
+            "k": 3,
+            "n": 3,
+            "qualified": true,
+            "rawComposite": 37.097,
+            "reason": null,
+            "value": 43.548
+          },
+          "gsisId": "00-0034418",
+          "jersey": 80,
+          "name": "Cedrick Wilson Jr.",
+          "penalties": [],
+          "pool": "RET",
+          "position": "WR",
+          "snapPct": 0.07,
+          "snaps": 4
+        },
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "wr.recEpaPerTarget",
+              "label": "Receiving EPA per target",
+              "n": 0,
+              "percentile": null,
+              "poolN": 110,
+              "source": "stats_player",
+              "unit": "epa",
+              "value": null,
+              "weight": 0.25
+            },
+            {
+              "direction": "higher",
+              "key": "wr.yardsPerEstRoute",
+              "label": "Yards per estimated route",
+              "n": 0,
+              "percentile": 6.957,
+              "poolN": 115,
+              "source": "snap_counts",
+              "unit": "yds",
+              "value": 0,
+              "weight": 0.2
+            },
+            {
+              "direction": "higher",
+              "key": "wr.targetShare",
+              "label": "Target share",
+              "n": 0,
+              "percentile": 2.174,
+              "poolN": 115,
+              "source": "stats_player",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "wr.catchRateOverExpected",
+              "label": "Catch rate over expected",
+              "n": 0,
+              "percentile": null,
+              "poolN": 110,
+              "source": "pbp",
+              "unit": "pct",
+              "value": null,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "wr.yacOverExpected",
+              "label": "YAC over expected",
+              "n": 0,
+              "percentile": null,
+              "poolN": 101,
+              "source": "ngs",
+              "unit": "yds",
+              "value": null,
+              "weight": 0.1
+            },
+            {
+              "direction": "lower",
+              "key": "wr.dropRate",
+              "label": "Drop rate",
+              "n": 0,
+              "percentile": null,
+              "poolN": 103,
+              "source": "ftn",
+              "unit": "pct",
+              "value": null,
+              "weight": 0.1
+            },
+            {
+              "direction": "higher",
+              "key": "wr.contestedCatchRate",
+              "label": "Contested catch rate",
+              "n": 0,
+              "percentile": null,
+              "poolN": 57,
+              "source": "ftn",
+              "unit": "pct",
+              "value": null,
+              "weight": 0.05
+            }
+          ],
+          "grade": {
+            "bin": "na",
+            "k": 5,
+            "n": 0,
+            "qualified": false,
+            "rawComposite": 4.907,
+            "reason": "below 3 targets or 15 offensive snaps",
+            "value": null
+          },
+          "gsisId": "00-0037524",
+          "jersey": 17,
+          "name": "Tay Martin",
+          "penalties": [],
+          "pool": "WR",
+          "position": "WR",
+          "snapPct": 0.02,
+          "snaps": 1
+        }
+      ],
+      "slot": "WR3",
+      "tileGrade": 46.314,
+      "unit": "offense",
+      "unitOnly": false
+    },
+    {
+      "bin": "neutral",
+      "label": "Tight end",
+      "players": [
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "te.recEpaPerTarget",
+              "label": "Receiving EPA per target",
+              "n": 8,
+              "percentile": 12.295,
+              "poolN": 61,
+              "source": "stats_player",
+              "unit": "epa",
+              "value": -0.492,
+              "weight": 0.25
+            },
+            {
+              "direction": "higher",
+              "key": "te.yardsPerEstRoute",
+              "label": "Yards per estimated route",
+              "n": 27,
+              "percentile": 31.538,
+              "poolN": 65,
+              "source": "snap_counts",
+              "unit": "yds",
+              "value": 0.481,
+              "weight": 0.2
+            },
+            {
+              "direction": "higher",
+              "key": "te.targetShare",
+              "label": "Target share",
+              "n": 8,
+              "percentile": 91.538,
+              "poolN": 65,
+              "source": "stats_player",
+              "unit": "pct",
+              "value": 0.308,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "te.catchRateOverExpected",
+              "label": "Catch rate over expected",
+              "n": 8,
+              "percentile": 36.885,
+              "poolN": 61,
+              "source": "pbp",
+              "unit": "pct",
+              "value": -0.088,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "te.yacOverExpected",
+              "label": "YAC over expected",
+              "n": 5,
+              "percentile": 13.636,
+              "poolN": 55,
+              "source": "ngs",
+              "unit": "yds",
+              "value": -0.688,
+              "weight": 0.1
+            },
+            {
+              "direction": "lower",
+              "key": "te.dropRate",
+              "label": "Drop rate",
+              "n": 5,
+              "percentile": 58.036,
+              "poolN": 56,
+              "source": "ftn",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.1
+            },
+            {
+              "direction": "higher",
+              "key": "te.contestedCatchRate",
+              "label": "Contested catch rate",
+              "n": 0,
+              "percentile": null,
+              "poolN": 22,
+              "source": "ftn",
+              "unit": "pct",
+              "value": null,
+              "weight": 0.05
+            }
+          ],
+          "grade": {
+            "bin": "neutral",
+            "k": 5,
+            "n": 8,
+            "qualified": true,
+            "rawComposite": 37.697,
+            "reason": null,
+            "value": 42.429
+          },
+          "gsisId": "00-0039065",
+          "jersey": 87,
+          "name": "Sam LaPorta",
+          "penalties": [],
+          "pool": "TE",
+          "position": "TE",
+          "snapPct": 0.96,
+          "snaps": 55
+        },
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "te.recEpaPerTarget",
+              "label": "Receiving EPA per target",
+              "n": 0,
+              "percentile": null,
+              "poolN": 61,
+              "source": "stats_player",
+              "unit": "epa",
+              "value": null,
+              "weight": 0.25
+            },
+            {
+              "direction": "higher",
+              "key": "te.yardsPerEstRoute",
+              "label": "Yards per estimated route",
+              "n": 22,
+              "percentile": null,
+              "poolN": 65,
+              "source": "snap_counts",
+              "unit": "yds",
+              "value": null,
+              "weight": 0.2
+            },
+            {
+              "direction": "higher",
+              "key": "te.targetShare",
+              "label": "Target share",
+              "n": 0,
+              "percentile": null,
+              "poolN": 65,
+              "source": "stats_player",
+              "unit": "pct",
+              "value": null,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "te.catchRateOverExpected",
+              "label": "Catch rate over expected",
+              "n": 0,
+              "percentile": null,
+              "poolN": 61,
+              "source": "pbp",
+              "unit": "pct",
+              "value": null,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "te.yacOverExpected",
+              "label": "YAC over expected",
+              "n": 0,
+              "percentile": null,
+              "poolN": 55,
+              "source": "ngs",
+              "unit": "yds",
+              "value": null,
+              "weight": 0.1
+            },
+            {
+              "direction": "lower",
+              "key": "te.dropRate",
+              "label": "Drop rate",
+              "n": 0,
+              "percentile": null,
+              "poolN": 56,
+              "source": "ftn",
+              "unit": "pct",
+              "value": null,
+              "weight": 0.1
+            },
+            {
+              "direction": "higher",
+              "key": "te.contestedCatchRate",
+              "label": "Contested catch rate",
+              "n": 0,
+              "percentile": null,
+              "poolN": 22,
+              "source": "ftn",
+              "unit": "pct",
+              "value": null,
+              "weight": 0.05
+            }
+          ],
+          "grade": {
+            "bin": "na",
+            "k": 5,
+            "n": 0,
+            "qualified": true,
+            "rawComposite": null,
+            "reason": "no metric inputs",
+            "value": null
+          },
+          "gsisId": "00-0036754",
+          "jersey": 89,
+          "name": "Brock Wright",
+          "penalties": [],
+          "pool": "TE",
+          "position": "TE",
+          "snapPct": 0.79,
+          "snaps": 45
+        },
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "te.recEpaPerTarget",
+              "label": "Receiving EPA per target",
+              "n": 1,
+              "percentile": 77.869,
+              "poolN": 61,
+              "source": "stats_player",
+              "unit": "epa",
+              "value": 0.796,
+              "weight": 0.25
+            },
+            {
+              "direction": "higher",
+              "key": "te.yardsPerEstRoute",
+              "label": "Yards per estimated route",
+              "n": 8,
+              "percentile": 80.769,
+              "poolN": 65,
+              "source": "snap_counts",
+              "unit": "yds",
+              "value": 1.91,
+              "weight": 0.2
+            },
+            {
+              "direction": "higher",
+              "key": "te.targetShare",
+              "label": "Target share",
+              "n": 1,
+              "percentile": 20.769,
+              "poolN": 65,
+              "source": "stats_player",
+              "unit": "pct",
+              "value": 0.038,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "te.catchRateOverExpected",
+              "label": "Catch rate over expected",
+              "n": 1,
+              "percentile": 69.672,
+              "poolN": 61,
+              "source": "pbp",
+              "unit": "pct",
+              "value": 0.198,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "te.yacOverExpected",
+              "label": "YAC over expected",
+              "n": 1,
+              "percentile": 68.182,
+              "poolN": 55,
+              "source": "ngs",
+              "unit": "yds",
+              "value": 0.292,
+              "weight": 0.1
+            },
+            {
+              "direction": "lower",
+              "key": "te.dropRate",
+              "label": "Drop rate",
+              "n": 1,
+              "percentile": 58.036,
+              "poolN": 56,
+              "source": "ftn",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.1
+            },
+            {
+              "direction": "higher",
+              "key": "te.contestedCatchRate",
+              "label": "Contested catch rate",
+              "n": 0,
+              "percentile": null,
+              "poolN": 22,
+              "source": "ftn",
+              "unit": "pct",
+              "value": null,
+              "weight": 0.05
+            }
+          ],
+          "grade": {
+            "bin": "neutral",
+            "k": 5,
+            "n": 1,
+            "qualified": true,
+            "rawComposite": 65.062,
+            "reason": null,
+            "value": 52.51
+          },
+          "gsisId": "00-0034270",
+          "jersey": 83,
+          "name": "Tyler Conklin",
+          "penalties": [],
+          "pool": "TE",
+          "position": "TE",
+          "snapPct": 0.28,
+          "snaps": 16
+        }
+      ],
+      "slot": "TE",
+      "tileGrade": 44.701,
+      "unit": "offense",
+      "unitOnly": false
+    },
+    {
+      "bin": "neutral",
+      "label": "Left tackle",
+      "players": [
+        {
+          "components": [],
+          "grade": {
+            "bin": "na",
+            "k": 0,
+            "n": 56,
+            "qualified": false,
+            "rawComposite": null,
+            "reason": "unit grade only",
+            "value": null
+          },
+          "gsisId": "00-0029963",
+          "jersey": 75,
+          "name": "Chris Hubbard",
+          "penalties": [],
+          "pool": "OL",
+          "position": "LT",
+          "snapPct": 0.98,
+          "snaps": 56
+        },
+        {
+          "components": [],
+          "grade": {
+            "bin": "na",
+            "k": 0,
+            "n": 1,
+            "qualified": false,
+            "rawComposite": null,
+            "reason": "unit grade only",
+            "value": null
+          },
+          "gsisId": "00-0029316",
+          "jersey": null,
+          "name": "Kelvin Beachum",
+          "penalties": [],
+          "pool": "OL",
+          "position": "LT",
+          "snapPct": 0.02,
+          "snaps": 1
+        }
+      ],
+      "slot": "LT",
+      "tileGrade": 41.094,
+      "unit": "offense",
+      "unitOnly": true
+    },
+    {
+      "bin": "neutral",
+      "label": "Left guard",
+      "players": [
+        {
+          "components": [],
+          "grade": {
+            "bin": "na",
+            "k": 0,
+            "n": 57,
+            "qualified": false,
+            "rawComposite": null,
+            "reason": "unit grade only",
+            "value": null
+          },
+          "gsisId": "00-0039408",
+          "jersey": 73,
+          "name": "Christian Mahogany",
+          "penalties": [],
+          "pool": "OL",
+          "position": "LG",
+          "snapPct": 1,
+          "snaps": 57
+        }
+      ],
+      "slot": "LG",
+      "tileGrade": 41.094,
+      "unit": "offense",
+      "unitOnly": true
+    },
+    {
+      "bin": "neutral",
+      "label": "Center",
+      "players": [
+        {
+          "components": [],
+          "grade": {
+            "bin": "na",
+            "k": 0,
+            "n": 57,
+            "qualified": false,
+            "rawComposite": null,
+            "reason": "unit grade only",
+            "value": null
+          },
+          "gsisId": "00-0038936",
+          "jersey": 70,
+          "name": "Juice Scruggs",
+          "penalties": [],
+          "pool": "OL",
+          "position": "C",
+          "snapPct": 1,
+          "snaps": 57
+        }
+      ],
+      "slot": "C",
+      "tileGrade": 41.094,
+      "unit": "offense",
+      "unitOnly": true
+    },
+    {
+      "bin": "neutral",
+      "label": "Right guard",
+      "players": [
+        {
+          "components": [],
+          "grade": {
+            "bin": "na",
+            "k": 0,
+            "n": 57,
+            "qualified": false,
+            "rawComposite": null,
+            "reason": "unit grade only",
+            "value": null
+          },
+          "gsisId": "00-0040728",
+          "jersey": 69,
+          "name": "Tate Ratledge",
+          "penalties": [
+            {
+              "type": "Offensive Holding",
+              "yards": 10
+            }
+          ],
+          "pool": "OL",
+          "position": "RG",
+          "snapPct": 1,
+          "snaps": 57
+        }
+      ],
+      "slot": "RG",
+      "tileGrade": 41.094,
+      "unit": "offense",
+      "unitOnly": true
+    },
+    {
+      "bin": "neutral",
+      "label": "Right tackle",
+      "players": [
+        {
+          "components": [],
+          "grade": {
+            "bin": "na",
+            "k": 0,
+            "n": 57,
+            "qualified": false,
+            "rawComposite": null,
+            "reason": "unit grade only",
+            "value": null
+          },
+          "gsisId": "00-0036905",
+          "jersey": 79,
+          "name": "Larry Borom",
+          "penalties": [],
+          "pool": "OL",
+          "position": "RT",
+          "snapPct": 1,
+          "snaps": 57
+        }
+      ],
+      "slot": "RT",
+      "tileGrade": 41.094,
+      "unit": "offense",
+      "unitOnly": true
+    },
+    {
+      "bin": "neutral",
+      "label": "Left edge",
+      "players": [
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "edge.pressureRate",
+              "label": "Pressure rate",
+              "n": 40,
+              "percentile": 36.598,
+              "poolN": 97,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0.049,
+              "weight": 0.35
+            },
+            {
+              "direction": "higher",
+              "key": "edge.sacks",
+              "label": "Sacks",
+              "n": 55,
+              "percentile": 34.783,
+              "poolN": 115,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 0,
+              "weight": 0.2
+            },
+            {
+              "direction": "higher",
+              "key": "edge.qbHits",
+              "label": "QB hits",
+              "n": 55,
+              "percentile": 24.348,
+              "poolN": 115,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 0,
+              "weight": 0.1
+            },
+            {
+              "direction": "higher",
+              "key": "edge.tfl",
+              "label": "Tackles for loss",
+              "n": 55,
+              "percentile": 30.435,
+              "poolN": 115,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 0,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "edge.runStopRate",
+              "label": "Run stop rate",
+              "n": 15,
+              "percentile": 48.261,
+              "poolN": 115,
+              "source": "pbp",
+              "unit": "pct",
+              "value": 0.069,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "edge.missedTacklePct",
+              "label": "Missed tackle %",
+              "n": 55,
+              "percentile": 66.848,
+              "poolN": 92,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.05
+            }
+          ],
+          "grade": {
+            "bin": "neutral",
+            "k": 25,
+            "n": 55,
+            "qualified": true,
+            "rawComposite": 37.347,
+            "reason": null,
+            "value": 41.301
+          },
+          "gsisId": "00-0041441",
+          "jersey": 8,
+          "name": "Derrick Moore",
+          "penalties": [],
+          "pool": "EDGE",
+          "position": "LDE",
+          "snapPct": 0.77,
+          "snaps": 55
+        },
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "edge.pressureRate",
+              "label": "Pressure rate",
+              "n": 17,
+              "percentile": 45.876,
+              "poolN": 97,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0.059,
+              "weight": 0.35
+            },
+            {
+              "direction": "higher",
+              "key": "edge.sacks",
+              "label": "Sacks",
+              "n": 23,
+              "percentile": 72.174,
+              "poolN": 115,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 0.5,
+              "weight": 0.2
+            },
+            {
+              "direction": "higher",
+              "key": "edge.qbHits",
+              "label": "QB hits",
+              "n": 23,
+              "percentile": 61.739,
+              "poolN": 115,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 1,
+              "weight": 0.1
+            },
+            {
+              "direction": "higher",
+              "key": "edge.tfl",
+              "label": "Tackles for loss",
+              "n": 23,
+              "percentile": 30.435,
+              "poolN": 115,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 0,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "edge.runStopRate",
+              "label": "Run stop rate",
+              "n": 6,
+              "percentile": 18.261,
+              "poolN": 115,
+              "source": "pbp",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "edge.missedTacklePct",
+              "label": "Missed tackle %",
+              "n": 23,
+              "percentile": 6.522,
+              "poolN": 92,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0.5,
+              "weight": 0.05
+            }
+          ],
+          "grade": {
+            "bin": "neutral",
+            "k": 25,
+            "n": 23,
+            "qualified": true,
+            "rawComposite": 44.296,
+            "reason": null,
+            "value": 47.267
+          },
+          "gsisId": "00-0040761",
+          "jersey": 99,
+          "name": "Ahmed Hassanein",
+          "penalties": [],
+          "pool": "EDGE",
+          "position": "LDE",
+          "snapPct": 0.32,
+          "snaps": 23
+        },
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "edge.pressureRate",
+              "label": "Pressure rate",
+              "n": 4,
+              "percentile": null,
+              "poolN": 97,
+              "source": "pfr",
+              "unit": "pct",
+              "value": null,
+              "weight": 0.35
+            },
+            {
+              "direction": "higher",
+              "key": "edge.sacks",
+              "label": "Sacks",
+              "n": 5,
+              "percentile": 34.783,
+              "poolN": 115,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 0,
+              "weight": 0.2
+            },
+            {
+              "direction": "higher",
+              "key": "edge.qbHits",
+              "label": "QB hits",
+              "n": 5,
+              "percentile": 24.348,
+              "poolN": 115,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 0,
+              "weight": 0.1
+            },
+            {
+              "direction": "higher",
+              "key": "edge.tfl",
+              "label": "Tackles for loss",
+              "n": 5,
+              "percentile": 30.435,
+              "poolN": 115,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 0,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "edge.runStopRate",
+              "label": "Run stop rate",
+              "n": 1,
+              "percentile": 18.261,
+              "poolN": 115,
+              "source": "pbp",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "edge.missedTacklePct",
+              "label": "Missed tackle %",
+              "n": 5,
+              "percentile": null,
+              "poolN": 92,
+              "source": "pfr",
+              "unit": "pct",
+              "value": null,
+              "weight": 0.05
+            }
+          ],
+          "grade": {
+            "bin": "na",
+            "k": 25,
+            "n": 5,
+            "qualified": false,
+            "rawComposite": 27.826,
+            "reason": "below 15 defensive snaps",
+            "value": null
+          },
+          "gsisId": "00-0041459",
+          "jersey": 66,
+          "name": "Eric O'Neill",
+          "penalties": [],
+          "pool": "EDGE",
+          "position": "LDE",
+          "snapPct": 0.07,
+          "snaps": 5
+        }
+      ],
+      "slot": "EDGE_L",
+      "tileGrade": 43.06,
+      "unit": "defense",
+      "unitOnly": false
+    },
+    {
+      "bin": "warm",
+      "label": "Left interior",
+      "players": [
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "idl.pressureRate",
+              "label": "Pressure rate",
+              "n": 40,
+              "percentile": 86.184,
+              "poolN": 76,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0.101,
+              "weight": 0.35
+            },
+            {
+              "direction": "higher",
+              "key": "idl.sacks",
+              "label": "Sacks",
+              "n": 54,
+              "percentile": 89.922,
+              "poolN": 129,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 1,
+              "weight": 0.2
+            },
+            {
+              "direction": "higher",
+              "key": "idl.qbHits",
+              "label": "QB hits",
+              "n": 54,
+              "percentile": 81.008,
+              "poolN": 129,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 1,
+              "weight": 0.1
+            },
+            {
+              "direction": "higher",
+              "key": "idl.tfl",
+              "label": "Tackles for loss",
+              "n": 54,
+              "percentile": 87.209,
+              "poolN": 129,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 1,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "idl.runStopRate",
+              "label": "Run stop rate",
+              "n": 14,
+              "percentile": 17.829,
+              "poolN": 129,
+              "source": "pbp",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "idl.missedTacklePct",
+              "label": "Missed tackle %",
+              "n": 54,
+              "percentile": 11.486,
+              "poolN": 74,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0.5,
+              "weight": 0.05
+            }
+          ],
+          "grade": {
+            "bin": "warm",
+            "k": 25,
+            "n": 54,
+            "qualified": true,
+            "rawComposite": 72.58,
+            "reason": null,
+            "value": 65.434
+          },
+          "gsisId": "00-0036624",
+          "jersey": 54,
+          "name": "Alim McNeill",
+          "penalties": [],
+          "pool": "IDL",
+          "position": "LDT",
+          "snapPct": 0.76,
+          "snaps": 54
+        },
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "idl.pressureRate",
+              "label": "Pressure rate",
+              "n": 24,
+              "percentile": 49.342,
+              "poolN": 76,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0.042,
+              "weight": 0.35
+            },
+            {
+              "direction": "higher",
+              "key": "idl.sacks",
+              "label": "Sacks",
+              "n": 32,
+              "percentile": 89.922,
+              "poolN": 129,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 1,
+              "weight": 0.2
+            },
+            {
+              "direction": "higher",
+              "key": "idl.qbHits",
+              "label": "QB hits",
+              "n": 32,
+              "percentile": 81.008,
+              "poolN": 129,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 1,
+              "weight": 0.1
+            },
+            {
+              "direction": "higher",
+              "key": "idl.tfl",
+              "label": "Tackles for loss",
+              "n": 32,
+              "percentile": 87.209,
+              "poolN": 129,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 1,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "idl.runStopRate",
+              "label": "Run stop rate",
+              "n": 8,
+              "percentile": 17.829,
+              "poolN": 129,
+              "source": "pbp",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "idl.missedTacklePct",
+              "label": "Missed tackle %",
+              "n": 32,
+              "percentile": 70.946,
+              "poolN": 74,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.05
+            }
+          ],
+          "grade": {
+            "bin": "neutral",
+            "k": 25,
+            "n": 32,
+            "qualified": true,
+            "rawComposite": 62.658,
+            "reason": null,
+            "value": 57.106
+          },
+          "gsisId": "00-0039396",
+          "jersey": 94,
+          "name": "Mekhi Wingo",
+          "penalties": [],
+          "pool": "IDL",
+          "position": "LDT",
+          "snapPct": 0.45,
+          "snaps": 32
+        }
+      ],
+      "slot": "IDL_L",
+      "tileGrade": 62.336,
+      "unit": "defense",
+      "unitOnly": false
+    },
+    {
+      "bin": "neutral",
+      "label": "Right interior",
+      "players": [
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "idl.pressureRate",
+              "label": "Pressure rate",
+              "n": 25,
+              "percentile": null,
+              "poolN": 76,
+              "source": "pfr",
+              "unit": "pct",
+              "value": null,
+              "weight": 0.35
+            },
+            {
+              "direction": "higher",
+              "key": "idl.sacks",
+              "label": "Sacks",
+              "n": 34,
+              "percentile": 40.698,
+              "poolN": 129,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 0,
+              "weight": 0.2
+            },
+            {
+              "direction": "higher",
+              "key": "idl.qbHits",
+              "label": "QB hits",
+              "n": 34,
+              "percentile": 34.496,
+              "poolN": 129,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 0,
+              "weight": 0.1
+            },
+            {
+              "direction": "higher",
+              "key": "idl.tfl",
+              "label": "Tackles for loss",
+              "n": 34,
+              "percentile": 38.372,
+              "poolN": 129,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 0,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "idl.runStopRate",
+              "label": "Run stop rate",
+              "n": 9,
+              "percentile": 66.279,
+              "poolN": 129,
+              "source": "pbp",
+              "unit": "pct",
+              "value": 0.111,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "idl.missedTacklePct",
+              "label": "Missed tackle %",
+              "n": 34,
+              "percentile": null,
+              "poolN": 74,
+              "source": "pfr",
+              "unit": "pct",
+              "value": null,
+              "weight": 0.05
+            }
+          ],
+          "grade": {
+            "bin": "neutral",
+            "k": 25,
+            "n": 34,
+            "qualified": true,
+            "rawComposite": 45.478,
+            "reason": null,
+            "value": 47.394
+          },
+          "gsisId": "00-0040672",
+          "jersey": 91,
+          "name": "Tyleik Williams",
+          "penalties": [],
+          "pool": "IDL",
+          "position": "RDT",
+          "snapPct": 0.48,
+          "snaps": 34
+        },
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "idl.pressureRate",
+              "label": "Pressure rate",
+              "n": 5,
+              "percentile": 98.684,
+              "poolN": 76,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0.194,
+              "weight": 0.35
+            },
+            {
+              "direction": "higher",
+              "key": "idl.sacks",
+              "label": "Sacks",
+              "n": 7,
+              "percentile": 40.698,
+              "poolN": 129,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 0,
+              "weight": 0.2
+            },
+            {
+              "direction": "higher",
+              "key": "idl.qbHits",
+              "label": "QB hits",
+              "n": 7,
+              "percentile": 81.008,
+              "poolN": 129,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 1,
+              "weight": 0.1
+            },
+            {
+              "direction": "higher",
+              "key": "idl.tfl",
+              "label": "Tackles for loss",
+              "n": 7,
+              "percentile": 38.372,
+              "poolN": 129,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 0,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "idl.runStopRate",
+              "label": "Run stop rate",
+              "n": 2,
+              "percentile": 100,
+              "poolN": 129,
+              "source": "pbp",
+              "unit": "pct",
+              "value": 0.54,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "idl.missedTacklePct",
+              "label": "Missed tackle %",
+              "n": 7,
+              "percentile": 70.946,
+              "poolN": 74,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.05
+            }
+          ],
+          "grade": {
+            "bin": "na",
+            "k": 25,
+            "n": 7,
+            "qualified": false,
+            "rawComposite": 75.083,
+            "reason": "below 15 defensive snaps",
+            "value": null
+          },
+          "gsisId": "00-0036954",
+          "jersey": null,
+          "name": "Levi Onwuzurike",
+          "penalties": [],
+          "pool": "IDL",
+          "position": "RDT",
+          "snapPct": 0.1,
+          "snaps": 7
+        }
+      ],
+      "slot": "IDL_R",
+      "tileGrade": 47.394,
+      "unit": "defense",
+      "unitOnly": false
+    },
+    {
+      "bin": "neutral",
+      "label": "Right edge",
+      "players": [
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "edge.pressureRate",
+              "label": "Pressure rate",
+              "n": 43,
+              "percentile": 74.742,
+              "poolN": 97,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0.094,
+              "weight": 0.35
+            },
+            {
+              "direction": "higher",
+              "key": "edge.sacks",
+              "label": "Sacks",
+              "n": 58,
+              "percentile": 34.783,
+              "poolN": 115,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 0,
+              "weight": 0.2
+            },
+            {
+              "direction": "higher",
+              "key": "edge.qbHits",
+              "label": "QB hits",
+              "n": 58,
+              "percentile": 95.652,
+              "poolN": 115,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 3,
+              "weight": 0.1
+            },
+            {
+              "direction": "higher",
+              "key": "edge.tfl",
+              "label": "Tackles for loss",
+              "n": 58,
+              "percentile": 30.435,
+              "poolN": 115,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 0,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "edge.runStopRate",
+              "label": "Run stop rate",
+              "n": 15,
+              "percentile": 82.174,
+              "poolN": 115,
+              "source": "pbp",
+              "unit": "pct",
+              "value": 0.13,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "edge.missedTacklePct",
+              "label": "Missed tackle %",
+              "n": 58,
+              "percentile": 66.848,
+              "poolN": 92,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.05
+            }
+          ],
+          "grade": {
+            "bin": "neutral",
+            "k": 25,
+            "n": 58,
+            "qualified": true,
+            "rawComposite": 62.915,
+            "reason": null,
+            "value": 59.025
+          },
+          "gsisId": "00-0036335",
+          "jersey": 98,
+          "name": "DJ Wonnum",
+          "penalties": [],
+          "pool": "EDGE",
+          "position": "RDE",
+          "snapPct": 0.82,
+          "snaps": 58
+        }
+      ],
+      "slot": "EDGE_R",
+      "tileGrade": 59.025,
+      "unit": "defense",
+      "unitOnly": false
+    },
+    {
+      "bin": "neutral",
+      "label": "Linebacker 1",
+      "players": [
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "lb.runStopRate",
+              "label": "Run stop rate",
+              "n": 19,
+              "percentile": 6.667,
+              "poolN": 75,
+              "source": "pbp",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.25
+            },
+            {
+              "direction": "higher",
+              "key": "lb.tacklesPerSnap",
+              "label": "Tackles per snap",
+              "n": 71,
+              "percentile": 63.333,
+              "poolN": 75,
+              "source": "stats_player",
+              "unit": "rate",
+              "value": 0.113,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "lb.tflPlusSacks",
+              "label": "TFL + sacks",
+              "n": 71,
+              "percentile": 92.667,
+              "poolN": 75,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 2,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "lb.missedTacklePct",
+              "label": "Missed tackle %",
+              "n": 71,
+              "percentile": 36.62,
+              "poolN": 71,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0.091,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "lb.coverage",
+              "label": "Coverage",
+              "n": 5,
+              "percentile": 65.686,
+              "poolN": 51,
+              "source": "pfr",
+              "unit": "score",
+              "value": 63.1,
+              "weight": 0.2
+            },
+            {
+              "direction": "higher",
+              "key": "lb.blitzPressureRate",
+              "label": "Blitz pressure rate",
+              "n": 6,
+              "percentile": 89.655,
+              "poolN": 58,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0.333,
+              "weight": 0.1
+            }
+          ],
+          "grade": {
+            "bin": "neutral",
+            "k": 25,
+            "n": 71,
+            "qualified": true,
+            "rawComposite": 52.662,
+            "reason": null,
+            "value": 51.969
+          },
+          "gsisId": "00-0035707",
+          "jersey": 45,
+          "name": "Devin White",
+          "penalties": [],
+          "pool": "LB",
+          "position": "MLB",
+          "snapPct": 1,
+          "snaps": 71
+        },
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "lb.runStopRate",
+              "label": "Run stop rate",
+              "n": 1,
+              "percentile": 6.667,
+              "poolN": 75,
+              "source": "pbp",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.25
+            },
+            {
+              "direction": "higher",
+              "key": "lb.tacklesPerSnap",
+              "label": "Tackles per snap",
+              "n": 2,
+              "percentile": 1.333,
+              "poolN": 75,
+              "source": "stats_player",
+              "unit": "rate",
+              "value": 0,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "lb.tflPlusSacks",
+              "label": "TFL + sacks",
+              "n": 2,
+              "percentile": 32.667,
+              "poolN": 75,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 0,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "lb.missedTacklePct",
+              "label": "Missed tackle %",
+              "n": 2,
+              "percentile": null,
+              "poolN": 71,
+              "source": "pfr",
+              "unit": "pct",
+              "value": null,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "lb.coverage",
+              "label": "Coverage",
+              "n": 0,
+              "percentile": null,
+              "poolN": 51,
+              "source": "pfr",
+              "unit": "score",
+              "value": null,
+              "weight": 0.2
+            },
+            {
+              "direction": "higher",
+              "key": "lb.blitzPressureRate",
+              "label": "Blitz pressure rate",
+              "n": 1,
+              "percentile": 34.483,
+              "poolN": 58,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.1
+            }
+          ],
+          "grade": {
+            "bin": "na",
+            "k": 25,
+            "n": 2,
+            "qualified": false,
+            "rawComposite": 15.715,
+            "reason": "below 20 defensive snaps",
+            "value": null
+          },
+          "gsisId": "00-0036643",
+          "jersey": null,
+          "name": "K.J. Britt",
+          "penalties": [],
+          "pool": "LB",
+          "position": "SLB",
+          "snapPct": 0.03,
+          "snaps": 2
+        }
+      ],
+      "slot": "LB1",
+      "tileGrade": 51.969,
+      "unit": "defense",
+      "unitOnly": false
+    },
+    {
+      "bin": "neutral",
+      "label": "Linebacker 2",
+      "players": [
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "lb.runStopRate",
+              "label": "Run stop rate",
+              "n": 10,
+              "percentile": 6.667,
+              "poolN": 75,
+              "source": "pbp",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.25
+            },
+            {
+              "direction": "higher",
+              "key": "lb.tacklesPerSnap",
+              "label": "Tackles per snap",
+              "n": 36,
+              "percentile": 95.333,
+              "poolN": 75,
+              "source": "stats_player",
+              "unit": "rate",
+              "value": 0.167,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "lb.tflPlusSacks",
+              "label": "TFL + sacks",
+              "n": 36,
+              "percentile": 99.333,
+              "poolN": 75,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 4,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "lb.missedTacklePct",
+              "label": "Missed tackle %",
+              "n": 36,
+              "percentile": 72.535,
+              "poolN": 71,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "lb.coverage",
+              "label": "Coverage",
+              "n": 4,
+              "percentile": 59.804,
+              "poolN": 51,
+              "source": "pfr",
+              "unit": "score",
+              "value": 69.75,
+              "weight": 0.2
+            },
+            {
+              "direction": "higher",
+              "key": "lb.blitzPressureRate",
+              "label": "Blitz pressure rate",
+              "n": 2,
+              "percentile": 97.414,
+              "poolN": 58,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 1,
+              "weight": 0.1
+            }
+          ],
+          "grade": {
+            "bin": "neutral",
+            "k": 25,
+            "n": 36,
+            "qualified": true,
+            "rawComposite": 63.449,
+            "reason": null,
+            "value": 57.937
+          },
+          "gsisId": "00-0036964",
+          "jersey": 55,
+          "name": "Derrick Barnes",
+          "penalties": [],
+          "pool": "LB",
+          "position": "WLB",
+          "snapPct": 0.51,
+          "snaps": 36
+        },
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "lb.runStopRate",
+              "label": "Run stop rate",
+              "n": 8,
+              "percentile": 87.333,
+              "poolN": 75,
+              "source": "pbp",
+              "unit": "pct",
+              "value": 0.244,
+              "weight": 0.25
+            },
+            {
+              "direction": "higher",
+              "key": "lb.tacklesPerSnap",
+              "label": "Tackles per snap",
+              "n": 31,
+              "percentile": 65.333,
+              "poolN": 75,
+              "source": "stats_player",
+              "unit": "rate",
+              "value": 0.113,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "lb.tflPlusSacks",
+              "label": "TFL + sacks",
+              "n": 31,
+              "percentile": 32.667,
+              "poolN": 75,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 0,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "lb.missedTacklePct",
+              "label": "Missed tackle %",
+              "n": 31,
+              "percentile": 72.535,
+              "poolN": 71,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "lb.coverage",
+              "label": "Coverage",
+              "n": 0,
+              "percentile": null,
+              "poolN": 51,
+              "source": "pfr",
+              "unit": "score",
+              "value": null,
+              "weight": 0.2
+            },
+            {
+              "direction": "higher",
+              "key": "lb.blitzPressureRate",
+              "label": "Blitz pressure rate",
+              "n": 1,
+              "percentile": 34.483,
+              "poolN": 58,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.1
+            }
+          ],
+          "grade": {
+            "bin": "neutral",
+            "k": 25,
+            "n": 31,
+            "qualified": true,
+            "rawComposite": 63.577,
+            "reason": null,
+            "value": 57.516
+          },
+          "gsisId": "00-0029255",
+          "jersey": null,
+          "name": "Bobby Wagner",
+          "penalties": [],
+          "pool": "LB",
+          "position": "MLB",
+          "snapPct": 0.44,
+          "snaps": 31
+        },
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "lb.runStopRate",
+              "label": "Run stop rate",
+              "n": 8,
+              "percentile": 60.667,
+              "poolN": 75,
+              "source": "pbp",
+              "unit": "pct",
+              "value": 0.126,
+              "weight": 0.25
+            },
+            {
+              "direction": "higher",
+              "key": "lb.tacklesPerSnap",
+              "label": "Tackles per snap",
+              "n": 30,
+              "percentile": 7.333,
+              "poolN": 75,
+              "source": "stats_player",
+              "unit": "rate",
+              "value": 0.05,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "lb.tflPlusSacks",
+              "label": "TFL + sacks",
+              "n": 30,
+              "percentile": 86,
+              "poolN": 75,
+              "source": "stats_player",
+              "unit": "count",
+              "value": 1.5,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "lb.missedTacklePct",
+              "label": "Missed tackle %",
+              "n": 30,
+              "percentile": 72.535,
+              "poolN": 71,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "lb.coverage",
+              "label": "Coverage",
+              "n": 1,
+              "percentile": null,
+              "poolN": 51,
+              "source": "pfr",
+              "unit": "score",
+              "value": null,
+              "weight": 0.2
+            },
+            {
+              "direction": "higher",
+              "key": "lb.blitzPressureRate",
+              "label": "Blitz pressure rate",
+              "n": 2,
+              "percentile": 93.966,
+              "poolN": 58,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0.5,
+              "weight": 0.1
+            }
+          ],
+          "grade": {
+            "bin": "neutral",
+            "k": 25,
+            "n": 30,
+            "qualified": true,
+            "rawComposite": 61.804,
+            "reason": null,
+            "value": 56.439
+          },
+          "gsisId": "00-0038660",
+          "jersey": 53,
+          "name": "Trevor Nowaske",
+          "penalties": [],
+          "pool": "LB",
+          "position": "SLB",
+          "snapPct": 0.42,
+          "snaps": 30
+        }
+      ],
+      "slot": "LB2",
+      "tileGrade": 57.339,
+      "unit": "defense",
+      "unitOnly": false
+    },
+    {
+      "bin": "neutral",
+      "label": "Left cornerback",
+      "players": [
+        {
+          "components": [
+            {
+              "direction": "lower",
+              "key": "cb.yardsPerCoverageSnap",
+              "label": "Yards allowed per coverage snap",
+              "n": 9,
+              "percentile": 22.436,
+              "poolN": 78,
+              "source": "pfr",
+              "unit": "yds",
+              "value": 1.8,
+              "weight": 0.3
+            },
+            {
+              "direction": "lower",
+              "key": "cb.passerRatingAllowed",
+              "label": "Passer rating allowed",
+              "n": 9,
+              "percentile": 26.282,
+              "poolN": 78,
+              "source": "pfr",
+              "unit": "score",
+              "value": 108.3,
+              "weight": 0.2
+            },
+            {
+              "direction": "lower",
+              "key": "cb.completionPctAllowed",
+              "label": "Completion % allowed",
+              "n": 9,
+              "percentile": 18.59,
+              "poolN": 78,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0.889,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "cb.ballProduction",
+              "label": "Ball production",
+              "n": 50,
+              "percentile": 26.923,
+              "poolN": 104,
+              "source": "pbp",
+              "unit": "rate",
+              "value": 0,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "cb.missedTacklePct",
+              "label": "Missed tackle %",
+              "n": 68,
+              "percentile": 21.078,
+              "poolN": 102,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0.111,
+              "weight": 0.1
+            },
+            {
+              "direction": "lower",
+              "key": "cb.tdAllowed",
+              "label": "TDs allowed",
+              "n": 9,
+              "percentile": 61.538,
+              "poolN": 78,
+              "source": "pfr",
+              "unit": "count",
+              "value": 0,
+              "weight": 0.1
+            }
+          ],
+          "grade": {
+            "bin": "cool",
+            "k": 25,
+            "n": 68,
+            "qualified": true,
+            "rawComposite": 27.076,
+            "reason": null,
+            "value": 33.238
+          },
+          "gsisId": "00-0038125",
+          "jersey": 21,
+          "name": "Roger McCreary",
+          "penalties": [
+            {
+              "type": "Illegal Contact",
+              "yards": 5
+            }
+          ],
+          "pool": "CB",
+          "position": "LCB",
+          "snapPct": 0.96,
+          "snaps": 68
+        },
+        {
+          "components": [
+            {
+              "direction": "lower",
+              "key": "cb.yardsPerCoverageSnap",
+              "label": "Yards allowed per coverage snap",
+              "n": 6,
+              "percentile": 55.769,
+              "poolN": 78,
+              "source": "pfr",
+              "unit": "yds",
+              "value": 0.956,
+              "weight": 0.3
+            },
+            {
+              "direction": "lower",
+              "key": "cb.passerRatingAllowed",
+              "label": "Passer rating allowed",
+              "n": 6,
+              "percentile": 92.949,
+              "poolN": 78,
+              "source": "pfr",
+              "unit": "score",
+              "value": 36.1,
+              "weight": 0.2
+            },
+            {
+              "direction": "lower",
+              "key": "cb.completionPctAllowed",
+              "label": "Completion % allowed",
+              "n": 6,
+              "percentile": 42.308,
+              "poolN": 78,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0.667,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "cb.ballProduction",
+              "label": "Ball production",
+              "n": 27,
+              "percentile": 98.558,
+              "poolN": 104,
+              "source": "pbp",
+              "unit": "rate",
+              "value": 0.11,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "cb.missedTacklePct",
+              "label": "Missed tackle %",
+              "n": 37,
+              "percentile": 61.275,
+              "poolN": 102,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.1
+            },
+            {
+              "direction": "lower",
+              "key": "cb.tdAllowed",
+              "label": "TDs allowed",
+              "n": 6,
+              "percentile": 61.538,
+              "poolN": 78,
+              "source": "pfr",
+              "unit": "count",
+              "value": 0,
+              "weight": 0.1
+            }
+          ],
+          "grade": {
+            "bin": "warm",
+            "k": 25,
+            "n": 37,
+            "qualified": true,
+            "rawComposite": 68.732,
+            "reason": null,
+            "value": 61.179
+          },
+          "gsisId": "00-0034384",
+          "jersey": 4,
+          "name": "D.J. Reed",
+          "penalties": [],
+          "pool": "CB",
+          "position": "LCB",
+          "snapPct": 0.52,
+          "snaps": 37
+        },
+        {
+          "components": [
+            {
+              "direction": "lower",
+              "key": "cb.yardsPerCoverageSnap",
+              "label": "Yards allowed per coverage snap",
+              "n": 0,
+              "percentile": null,
+              "poolN": 78,
+              "source": "pfr",
+              "unit": "yds",
+              "value": null,
+              "weight": 0.3
+            },
+            {
+              "direction": "lower",
+              "key": "cb.passerRatingAllowed",
+              "label": "Passer rating allowed",
+              "n": 0,
+              "percentile": null,
+              "poolN": 78,
+              "source": "pfr",
+              "unit": "score",
+              "value": null,
+              "weight": 0.2
+            },
+            {
+              "direction": "lower",
+              "key": "cb.completionPctAllowed",
+              "label": "Completion % allowed",
+              "n": 0,
+              "percentile": null,
+              "poolN": 78,
+              "source": "pfr",
+              "unit": "pct",
+              "value": null,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "cb.ballProduction",
+              "label": "Ball production",
+              "n": 1,
+              "percentile": 26.923,
+              "poolN": 104,
+              "source": "pbp",
+              "unit": "rate",
+              "value": 0,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "cb.missedTacklePct",
+              "label": "Missed tackle %",
+              "n": 1,
+              "percentile": null,
+              "poolN": 102,
+              "source": "pfr",
+              "unit": "pct",
+              "value": null,
+              "weight": 0.1
+            },
+            {
+              "direction": "lower",
+              "key": "cb.tdAllowed",
+              "label": "TDs allowed",
+              "n": 0,
+              "percentile": null,
+              "poolN": 78,
+              "source": "pfr",
+              "unit": "count",
+              "value": null,
+              "weight": 0.1
+            }
+          ],
+          "grade": {
+            "bin": "na",
+            "k": 25,
+            "n": 1,
+            "qualified": false,
+            "rawComposite": 26.923,
+            "reason": "below 20 defensive snaps",
+            "value": null
+          },
+          "gsisId": "00-0036124",
+          "jersey": 30,
+          "name": "Khalil Dorsey",
+          "penalties": [],
+          "pool": "CB",
+          "position": "LCB",
+          "snapPct": 0.01,
+          "snaps": 1
+        }
+      ],
+      "slot": "CB_L",
+      "tileGrade": 43.084,
+      "unit": "defense",
+      "unitOnly": false
+    },
+    {
+      "bin": "neutral",
+      "label": "Right cornerback",
+      "players": [
+        {
+          "components": [
+            {
+              "direction": "lower",
+              "key": "cb.yardsPerCoverageSnap",
+              "label": "Yards allowed per coverage snap",
+              "n": 6,
+              "percentile": 54.487,
+              "poolN": 78,
+              "source": "pfr",
+              "unit": "yds",
+              "value": 0.962,
+              "weight": 0.3
+            },
+            {
+              "direction": "lower",
+              "key": "cb.passerRatingAllowed",
+              "label": "Passer rating allowed",
+              "n": 6,
+              "percentile": 42.949,
+              "poolN": 78,
+              "source": "pfr",
+              "unit": "score",
+              "value": 86.8,
+              "weight": 0.2
+            },
+            {
+              "direction": "lower",
+              "key": "cb.completionPctAllowed",
+              "label": "Completion % allowed",
+              "n": 6,
+              "percentile": 8.974,
+              "poolN": 78,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 1,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "cb.ballProduction",
+              "label": "Ball production",
+              "n": 30,
+              "percentile": 26.923,
+              "poolN": 104,
+              "source": "pbp",
+              "unit": "rate",
+              "value": 0,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "cb.missedTacklePct",
+              "label": "Missed tackle %",
+              "n": 41,
+              "percentile": 61.275,
+              "poolN": 102,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.1
+            },
+            {
+              "direction": "lower",
+              "key": "cb.tdAllowed",
+              "label": "TDs allowed",
+              "n": 6,
+              "percentile": 61.538,
+              "poolN": 78,
+              "source": "pfr",
+              "unit": "count",
+              "value": 0,
+              "weight": 0.1
+            }
+          ],
+          "grade": {
+            "bin": "neutral",
+            "k": 25,
+            "n": 41,
+            "qualified": true,
+            "rawComposite": 42.602,
+            "reason": null,
+            "value": 45.404
+          },
+          "gsisId": "00-0035637",
+          "jersey": 23,
+          "name": "Rock Ya-Sin",
+          "penalties": [
+            {
+              "type": "Defensive Pass Interference",
+              "yards": 3
+            }
+          ],
+          "pool": "CB",
+          "position": "RCB",
+          "snapPct": 0.58,
+          "snaps": 41
+        },
+        {
+          "components": [
+            {
+              "direction": "lower",
+              "key": "cb.yardsPerCoverageSnap",
+              "label": "Yards allowed per coverage snap",
+              "n": 0,
+              "percentile": null,
+              "poolN": 78,
+              "source": "pfr",
+              "unit": "yds",
+              "value": null,
+              "weight": 0.3
+            },
+            {
+              "direction": "lower",
+              "key": "cb.passerRatingAllowed",
+              "label": "Passer rating allowed",
+              "n": 0,
+              "percentile": null,
+              "poolN": 78,
+              "source": "pfr",
+              "unit": "score",
+              "value": null,
+              "weight": 0.2
+            },
+            {
+              "direction": "lower",
+              "key": "cb.completionPctAllowed",
+              "label": "Completion % allowed",
+              "n": 0,
+              "percentile": null,
+              "poolN": 78,
+              "source": "pfr",
+              "unit": "pct",
+              "value": null,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "cb.ballProduction",
+              "label": "Ball production",
+              "n": 1,
+              "percentile": 26.923,
+              "poolN": 104,
+              "source": "pbp",
+              "unit": "rate",
+              "value": 0,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "cb.missedTacklePct",
+              "label": "Missed tackle %",
+              "n": 1,
+              "percentile": null,
+              "poolN": 102,
+              "source": "pfr",
+              "unit": "pct",
+              "value": null,
+              "weight": 0.1
+            },
+            {
+              "direction": "lower",
+              "key": "cb.tdAllowed",
+              "label": "TDs allowed",
+              "n": 0,
+              "percentile": null,
+              "poolN": 78,
+              "source": "pfr",
+              "unit": "count",
+              "value": null,
+              "weight": 0.1
+            }
+          ],
+          "grade": {
+            "bin": "na",
+            "k": 25,
+            "n": 1,
+            "qualified": false,
+            "rawComposite": 26.923,
+            "reason": "below 20 defensive snaps",
+            "value": null
+          },
+          "gsisId": "00-0041445",
+          "jersey": 6,
+          "name": "Keith Abney II",
+          "penalties": [],
+          "pool": "CB",
+          "position": "RCB",
+          "snapPct": 0.01,
+          "snaps": 1
+        }
+      ],
+      "slot": "CB_R",
+      "tileGrade": 45.404,
+      "unit": "defense",
+      "unitOnly": false
+    },
+    {
+      "bin": "neutral",
+      "label": "Nickel",
+      "players": [
+        {
+          "components": [
+            {
+              "direction": "lower",
+              "key": "cb.yardsPerCoverageSnap",
+              "label": "Yards allowed per coverage snap",
+              "n": 4,
+              "percentile": 87.821,
+              "poolN": 78,
+              "source": "pfr",
+              "unit": "yds",
+              "value": 0.306,
+              "weight": 0.3
+            },
+            {
+              "direction": "lower",
+              "key": "cb.passerRatingAllowed",
+              "label": "Passer rating allowed",
+              "n": 4,
+              "percentile": 46.795,
+              "poolN": 78,
+              "source": "pfr",
+              "unit": "score",
+              "value": 83.3,
+              "weight": 0.2
+            },
+            {
+              "direction": "lower",
+              "key": "cb.completionPctAllowed",
+              "label": "Completion % allowed",
+              "n": 4,
+              "percentile": 8.974,
+              "poolN": 78,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 1,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "cb.ballProduction",
+              "label": "Ball production",
+              "n": 52,
+              "percentile": 26.923,
+              "poolN": 104,
+              "source": "pbp",
+              "unit": "rate",
+              "value": 0,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "cb.missedTacklePct",
+              "label": "Missed tackle %",
+              "n": 71,
+              "percentile": 61.275,
+              "poolN": 102,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.1
+            },
+            {
+              "direction": "lower",
+              "key": "cb.tdAllowed",
+              "label": "TDs allowed",
+              "n": 4,
+              "percentile": 61.538,
+              "poolN": 78,
+              "source": "pfr",
+              "unit": "count",
+              "value": 0,
+              "weight": 0.1
+            }
+          ],
+          "grade": {
+            "bin": "neutral",
+            "k": 25,
+            "n": 71,
+            "qualified": true,
+            "rawComposite": 53.371,
+            "reason": null,
+            "value": 52.493
+          },
+          "gsisId": "00-0039141",
+          "jersey": 32,
+          "name": "Brian Branch",
+          "penalties": [],
+          "pool": "CB",
+          "position": "NB",
+          "snapPct": 1,
+          "snaps": 71
+        },
+        {
+          "components": [
+            {
+              "direction": "lower",
+              "key": "s.yardsPerCoverageSnap",
+              "label": "Yards allowed per coverage snap",
+              "n": 0,
+              "percentile": null,
+              "poolN": 33,
+              "source": "pfr",
+              "unit": "yds",
+              "value": null,
+              "weight": 0.3
+            },
+            {
+              "direction": "lower",
+              "key": "s.passerRatingAllowed",
+              "label": "Passer rating allowed",
+              "n": 0,
+              "percentile": null,
+              "poolN": 37,
+              "source": "pfr",
+              "unit": "score",
+              "value": null,
+              "weight": 0.2
+            },
+            {
+              "direction": "lower",
+              "key": "s.completionPctAllowed",
+              "label": "Completion % allowed",
+              "n": 0,
+              "percentile": null,
+              "poolN": 37,
+              "source": "pfr",
+              "unit": "pct",
+              "value": null,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "s.ballProduction",
+              "label": "Ball production",
+              "n": 4,
+              "percentile": 36.842,
+              "poolN": 76,
+              "source": "pbp",
+              "unit": "rate",
+              "value": 0,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "s.missedTacklePct",
+              "label": "Missed tackle %",
+              "n": 5,
+              "percentile": null,
+              "poolN": 68,
+              "source": "pfr",
+              "unit": "pct",
+              "value": null,
+              "weight": 0.1
+            },
+            {
+              "direction": "lower",
+              "key": "s.tdAllowed",
+              "label": "TDs allowed",
+              "n": 0,
+              "percentile": null,
+              "poolN": 37,
+              "source": "pfr",
+              "unit": "count",
+              "value": null,
+              "weight": 0.1
+            }
+          ],
+          "grade": {
+            "bin": "na",
+            "k": 25,
+            "n": 5,
+            "qualified": false,
+            "rawComposite": 36.842,
+            "reason": "below 20 defensive snaps",
+            "value": null
+          },
+          "gsisId": "00-0038820",
+          "jersey": 5,
+          "name": "Christian Izien",
+          "penalties": [],
+          "pool": "S",
+          "position": "NB",
+          "snapPct": 0.07,
+          "snaps": 5
+        }
+      ],
+      "slot": "NB",
+      "tileGrade": 52.493,
+      "unit": "defense",
+      "unitOnly": false
+    },
+    {
+      "bin": "neutral",
+      "label": "Safety 1",
+      "players": [
+        {
+          "components": [
+            {
+              "direction": "lower",
+              "key": "s.yardsPerCoverageSnap",
+              "label": "Yards allowed per coverage snap",
+              "n": 2,
+              "percentile": 50,
+              "poolN": 33,
+              "source": "pfr",
+              "unit": "yds",
+              "value": 0.139,
+              "weight": 0.3
+            },
+            {
+              "direction": "lower",
+              "key": "s.passerRatingAllowed",
+              "label": "Passer rating allowed",
+              "n": 2,
+              "percentile": 50,
+              "poolN": 37,
+              "source": "pfr",
+              "unit": "score",
+              "value": 16.7,
+              "weight": 0.2
+            },
+            {
+              "direction": "lower",
+              "key": "s.completionPctAllowed",
+              "label": "Completion % allowed",
+              "n": 2,
+              "percentile": 50,
+              "poolN": 37,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0.5,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "s.ballProduction",
+              "label": "Ball production",
+              "n": 36,
+              "percentile": 95.395,
+              "poolN": 76,
+              "source": "pbp",
+              "unit": "rate",
+              "value": 0.056,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "s.missedTacklePct",
+              "label": "Missed tackle %",
+              "n": 49,
+              "percentile": 66.912,
+              "poolN": 68,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.1
+            },
+            {
+              "direction": "lower",
+              "key": "s.tdAllowed",
+              "label": "TDs allowed",
+              "n": 2,
+              "percentile": 50,
+              "poolN": 37,
+              "source": "pfr",
+              "unit": "count",
+              "value": 0,
+              "weight": 0.1
+            }
+          ],
+          "grade": {
+            "bin": "neutral",
+            "k": 25,
+            "n": 49,
+            "qualified": true,
+            "rawComposite": 58.5,
+            "reason": null,
+            "value": 55.629
+          },
+          "gsisId": "00-0036941",
+          "jersey": null,
+          "name": "Andre Cisco",
+          "penalties": [],
+          "pool": "S",
+          "position": "FS",
+          "snapPct": 0.69,
+          "snaps": 49
+        }
+      ],
+      "slot": "S1",
+      "tileGrade": 55.629,
+      "unit": "defense",
+      "unitOnly": false
+    },
+    {
+      "bin": "cool",
+      "label": "Safety 2",
+      "players": [
+        {
+          "components": [
+            {
+              "direction": "lower",
+              "key": "s.yardsPerCoverageSnap",
+              "label": "Yards allowed per coverage snap",
+              "n": 4,
+              "percentile": 37.879,
+              "poolN": 33,
+              "source": "pfr",
+              "unit": "yds",
+              "value": 1.03,
+              "weight": 0.3
+            },
+            {
+              "direction": "lower",
+              "key": "s.passerRatingAllowed",
+              "label": "Passer rating allowed",
+              "n": 4,
+              "percentile": 2.703,
+              "poolN": 37,
+              "source": "pfr",
+              "unit": "score",
+              "value": 158.3,
+              "weight": 0.2
+            },
+            {
+              "direction": "lower",
+              "key": "s.completionPctAllowed",
+              "label": "Completion % allowed",
+              "n": 4,
+              "percentile": 14.865,
+              "poolN": 37,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 1,
+              "weight": 0.15
+            },
+            {
+              "direction": "higher",
+              "key": "s.ballProduction",
+              "label": "Ball production",
+              "n": 51,
+              "percentile": 36.842,
+              "poolN": 76,
+              "source": "pbp",
+              "unit": "rate",
+              "value": 0,
+              "weight": 0.15
+            },
+            {
+              "direction": "lower",
+              "key": "s.missedTacklePct",
+              "label": "Missed tackle %",
+              "n": 70,
+              "percentile": 66.912,
+              "poolN": 68,
+              "source": "pfr",
+              "unit": "pct",
+              "value": 0,
+              "weight": 0.1
+            },
+            {
+              "direction": "lower",
+              "key": "s.tdAllowed",
+              "label": "TDs allowed",
+              "n": 4,
+              "percentile": 1.351,
+              "poolN": 37,
+              "source": "pfr",
+              "unit": "count",
+              "value": 2,
+              "weight": 0.1
+            }
+          ],
+          "grade": {
+            "bin": "cool",
+            "k": 25,
+            "n": 70,
+            "qualified": true,
+            "rawComposite": 26.487,
+            "reason": null,
+            "value": 32.674
+          },
+          "gsisId": "00-0037667",
+          "jersey": 31,
+          "name": "Kerby Joseph",
+          "penalties": [],
+          "pool": "S",
+          "position": "FS",
+          "snapPct": 0.99,
+          "snaps": 70
+        }
+      ],
+      "slot": "S2",
+      "tileGrade": 32.674,
+      "unit": "defense",
+      "unitOnly": false
+    },
+    {
+      "bin": "warm",
+      "label": "Kicker",
+      "players": [
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "k.fgPointsOverExpected",
+              "label": "FG points over expected",
+              "n": 2,
+              "percentile": 76.786,
+              "poolN": 28,
+              "source": "pbp",
+              "unit": "score",
+              "value": 1.079,
+              "weight": 0.7
+            },
+            {
+              "direction": "higher",
+              "key": "k.xpRate",
+              "label": "Extra point rate",
+              "n": 3,
+              "percentile": 54.688,
+              "poolN": 32,
+              "source": "pbp",
+              "unit": "pct",
+              "value": 1,
+              "weight": 0.2
+            },
+            {
+              "direction": "higher",
+              "key": "k.kickoffTouchbackRate",
+              "label": "Kickoff touchback rate",
+              "n": 6,
+              "percentile": 94.643,
+              "poolN": 28,
+              "source": "pbp",
+              "unit": "pct",
+              "value": 0.667,
+              "weight": 0.1
+            }
+          ],
+          "grade": {
+            "bin": "warm",
+            "k": 3,
+            "n": 5,
+            "qualified": true,
+            "rawComposite": 74.152,
+            "reason": null,
+            "value": 65.095
+          },
+          "gsisId": "00-0039172",
+          "jersey": 39,
+          "name": "Jake Bates",
+          "penalties": [],
+          "pool": "K",
+          "position": "PK",
+          "snapPct": 0.37,
+          "snaps": 11
+        }
+      ],
+      "slot": "K",
+      "tileGrade": 65.095,
+      "unit": "st",
+      "unitOnly": false
+    },
+    {
+      "bin": "neutral",
+      "label": "Punter",
+      "players": [
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "p.netAvg",
+              "label": "Net punt average",
+              "n": 5,
+              "percentile": 75.806,
+              "poolN": 31,
+              "source": "stats_player",
+              "unit": "yds",
+              "value": 45.2,
+              "weight": 0.4
+            },
+            {
+              "direction": "higher",
+              "key": "p.inside20Rate",
+              "label": "Inside-20 rate",
+              "n": 5,
+              "percentile": 96.774,
+              "poolN": 31,
+              "source": "stats_player",
+              "unit": "pct",
+              "value": 0.8,
+              "weight": 0.3
+            },
+            {
+              "direction": "higher",
+              "key": "p.puntEpa",
+              "label": "Punt EPA",
+              "n": 5,
+              "percentile": 17.742,
+              "poolN": 31,
+              "source": "pbp",
+              "unit": "epa",
+              "value": -1.391,
+              "weight": 0.3
+            }
+          ],
+          "grade": {
+            "bin": "neutral",
+            "k": 3,
+            "n": 5,
+            "qualified": true,
+            "rawComposite": 64.677,
+            "reason": null,
+            "value": 59.173
+          },
+          "gsisId": "00-0035156",
+          "jersey": 3,
+          "name": "Jack Fox",
+          "penalties": [],
+          "pool": "P",
+          "position": "P",
+          "snapPct": 0.37,
+          "snaps": 11
+        }
+      ],
+      "slot": "P",
+      "tileGrade": 59.173,
+      "unit": "st",
+      "unitOnly": false
+    },
+    {
+      "bin": "na",
+      "label": "Long snapper",
+      "players": [
+        {
+          "components": [],
+          "grade": {
+            "bin": "na",
+            "k": 0,
+            "n": 0,
+            "qualified": false,
+            "rawComposite": null,
+            "reason": "long snappers are not graded",
+            "value": null
+          },
+          "gsisId": "00-0039445",
+          "jersey": 49,
+          "name": "Hogan Hatten",
+          "penalties": [],
+          "pool": "P",
+          "position": "LS",
+          "snapPct": 0.37,
+          "snaps": 11
+        }
+      ],
+      "slot": "LS",
+      "tileGrade": null,
+      "unit": "st",
+      "unitOnly": false
+    },
+    {
+      "bin": "warm",
+      "label": "Kick returner",
+      "players": [
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "ret.returnEpa",
+              "label": "Return EPA",
+              "n": 3,
+              "percentile": 66.129,
+              "poolN": 31,
+              "source": "pbp",
+              "unit": "epa",
+              "value": 0.175,
+              "weight": 0.6
+            },
+            {
+              "direction": "higher",
+              "key": "ret.yardsPerReturn",
+              "label": "Yards per return",
+              "n": 3,
+              "percentile": 79.032,
+              "poolN": 31,
+              "source": "pbp",
+              "unit": "yds",
+              "value": 26.667,
+              "weight": 0.4
+            }
+          ],
+          "grade": {
+            "bin": "warm",
+            "k": 3,
+            "n": 3,
+            "qualified": true,
+            "rawComposite": 71.29,
+            "reason": null,
+            "value": 60.645
+          },
+          "gsisId": "00-0039652",
+          "jersey": null,
+          "name": "Jabari Small",
+          "penalties": [],
+          "pool": "RET",
+          "position": "RB",
+          "snapPct": 0.17,
+          "snaps": 5
+        }
+      ],
+      "slot": "KR",
+      "tileGrade": 60.645,
+      "unit": "st",
+      "unitOnly": false
+    },
+    {
+      "bin": "neutral",
+      "label": "Punt returner",
+      "players": [
+        {
+          "components": [
+            {
+              "direction": "higher",
+              "key": "ret.returnEpa",
+              "label": "Return EPA",
+              "n": 3,
+              "percentile": 56.452,
+              "poolN": 31,
+              "source": "pbp",
+              "unit": "epa",
+              "value": -0.055,
+              "weight": 0.6
+            },
+            {
+              "direction": "higher",
+              "key": "ret.yardsPerReturn",
+              "label": "Yards per return",
+              "n": 3,
+              "percentile": 8.065,
+              "poolN": 31,
+              "source": "pbp",
+              "unit": "yds",
+              "value": 10.333,
+              "weight": 0.4
+            }
+          ],
+          "grade": {
+            "bin": "neutral",
+            "k": 3,
+            "n": 3,
+            "qualified": true,
+            "rawComposite": 37.097,
+            "reason": null,
+            "value": 43.548
+          },
+          "gsisId": "00-0034418",
+          "jersey": 80,
+          "name": "Cedrick Wilson Jr.",
+          "penalties": [],
+          "pool": "RET",
+          "position": "WR",
+          "snapPct": 0.17,
+          "snaps": 5
+        }
+      ],
+      "slot": "PR",
+      "tileGrade": 43.548,
+      "unit": "st",
+      "unitOnly": false
+    }
+  ],
+  "tier": "final",
+  "week": 15
+}

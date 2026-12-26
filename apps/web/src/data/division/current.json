@@ -3,9 +3,9 @@
   "division": "NFC North",
   "odds": [
     {
-      "division": 0.286,
-      "expectedWins": 11.286,
-      "playoffs": 0.898,
+      "division": 0.501,
+      "expectedWins": 13.082,
+      "playoffs": 1,
       "team": "CHI",
       "winDistribution": [
         0,
@@ -15,23 +15,23 @@
         0,
         0,
         0,
-        0.003,
-        0.022,
-        0.082,
-        0.182,
-        0.264,
-        0.245,
-        0.144,
-        0.051,
-        0.006,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.204,
+        0.51,
+        0.286,
+        0,
         0,
         0
       ]
     },
     {
-      "division": 0.196,
-      "expectedWins": 10.446,
-      "playoffs": 0.737,
+      "division": 0.404,
+      "expectedWins": 12.597,
+      "playoffs": 1,
       "team": "DET",
       "winDistribution": [
         0,
@@ -39,25 +39,25 @@
         0,
         0,
         0,
-        0.001,
-        0.003,
-        0.022,
-        0.075,
-        0.171,
-        0.235,
-        0.247,
-        0.159,
-        0.068,
-        0.017,
-        0.002,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.096,
+        0.353,
+        0.411,
+        0.141,
+        0,
         0,
         0
       ]
     },
     {
-      "division": 0.038,
-      "expectedWins": 9.486,
-      "playoffs": 0.526,
+      "division": 0,
+      "expectedWins": 9.114,
+      "playoffs": 0.023,
       "team": "GB",
       "winDistribution": [
         0,
@@ -65,32 +65,25 @@
         0,
         0,
         0,
-        0.002,
-        0.015,
-        0.065,
-        0.159,
-        0.249,
-        0.254,
-        0.17,
-        0.069,
-        0.016,
-        0.068,
-        0.172,
-        0.247,
-        0.247,
-        0.162,
-        0.068,
-        0.016,
-        0.002,
+        0,
+        0,
+        0,
+        0.192,
+        0.501,
+        0.307,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0
       ]
     },
     {
-      "division": 0.464,
-      "expectedWins": 11.68,
-      "playoffs": 0.93,
+      "division": 0.095,
+      "expectedWins": 11.813,
+      "playoffs": 0.99,
       "team": "MIN",
       "winDistribution": [
         0,
@@ -100,16 +93,16 @@
         0,
         0,
         0,
-        0.003,
-        0.015,
-        0.061,
-        0.14,
-        0.227,
-        0.253,
-        0.185,
-        0.09,
-        0.023,
-        0.003,
+        0,
+        0,
+        0,
+        0.058,
+        0.285,
+        0.444,
+        0.213,
+        0,
+        0,
+        0,
         0
       ]
     }
@@ -118,564 +111,477 @@
     {
       "defense": {
         "epaPerPlay": {
-          "leaguePercentile": 64.063,
-          "leagueRank": 12,
-          "n": 408,
-          "value": -0.024
+          "leaguePercentile": 70.313,
+          "leagueRank": 10,
+          "n": 867,
+          "value": -0.018
         },
         "explosiveRate": {
-          "leaguePercentile": 26.563,
-          "leagueRank": 24,
-          "n": 408,
-          "value": 0.1
+          "leaguePercentile": 35.938,
+          "leagueRank": 21,
+          "n": 867,
+          "value": 0.098
         },
         "fourthDown": {
-          "att": 11,
-          "conv": 3
+          "att": 27,
+          "conv": 11
         },
         "passEpaPerDropback": {
-          "leaguePercentile": 64.063,
-          "leagueRank": 12,
-          "n": 267,
-          "value": 0.011
+          "leaguePercentile": 73.438,
+          "leagueRank": 9,
+          "n": 555,
+          "value": -0.018
         },
         "penalties": {
-          "count": 63,
-          "yards": 496
+          "count": 106,
+          "yards": 816
         },
         "rushEpaPerAtt": {
-          "leaguePercentile": 64.063,
-          "leagueRank": 12,
-          "n": 141,
-          "value": -0.092
+          "leaguePercentile": 29.688,
+          "leagueRank": 23,
+          "n": 312,
+          "value": -0.019
         },
         "sackRate": {
-          "leaguePercentile": 95.313,
-          "leagueRank": 2,
-          "n": 267,
-          "value": 0.082
+          "leaguePercentile": 79.688,
+          "leagueRank": 7,
+          "n": 555,
+          "value": 0.076
         },
         "successRate": {
-          "leaguePercentile": 89.063,
-          "leagueRank": 4,
-          "n": 408,
-          "value": 0.402
+          "leaguePercentile": 79.688,
+          "leagueRank": 7,
+          "n": 867,
+          "value": 0.413
         },
         "thirdDownRate": {
           "leaguePercentile": 98.438,
           "leagueRank": 1,
-          "n": 80,
-          "value": 0.237
+          "n": 177,
+          "value": 0.299
         },
-        "turnovers": 9
+        "turnovers": 21
       },
       "offense": {
         "epaPerPlay": {
-          "leaguePercentile": 73.438,
-          "leagueRank": 9,
-          "n": 566,
-          "value": 0.063
+          "leaguePercentile": 70.313,
+          "leagueRank": 10,
+          "n": 997,
+          "value": 0.049
         },
         "explosiveRate": {
-          "leaguePercentile": 70.313,
-          "leagueRank": 10,
-          "n": 566,
-          "value": 0.101
+          "leaguePercentile": 57.813,
+          "leagueRank": 14,
+          "n": 997,
+          "value": 0.094
         },
         "fourthDown": {
-          "att": 18,
-          "conv": 11
+          "att": 28,
+          "conv": 17
         },
         "passEpaPerDropback": {
-          "leaguePercentile": 70.313,
-          "leagueRank": 10,
-          "n": 313,
-          "value": 0.134
+          "leaguePercentile": 60.938,
+          "leagueRank": 13,
+          "n": 570,
+          "value": 0.078
         },
         "penalties": {
-          "count": 63,
-          "yards": 496
+          "count": 106,
+          "yards": 816
         },
         "rushEpaPerAtt": {
-          "leaguePercentile": 67.188,
-          "leagueRank": 11,
-          "n": 253,
-          "value": -0.025
+          "leaguePercentile": 70.313,
+          "leagueRank": 10,
+          "n": 427,
+          "value": 0.009
         },
         "sackRate": {
-          "leaguePercentile": 45.313,
-          "leagueRank": 18,
-          "n": 313,
-          "value": 0.061
+          "leaguePercentile": 57.813,
+          "leagueRank": 14,
+          "n": 570,
+          "value": 0.063
         },
         "successRate": {
-          "leaguePercentile": 76.563,
-          "leagueRank": 8,
-          "n": 566,
-          "value": 0.473
+          "leaguePercentile": 70.313,
+          "leagueRank": 10,
+          "n": 997,
+          "value": 0.455
         },
         "thirdDownRate": {
-          "leaguePercentile": 85.938,
-          "leagueRank": 5,
-          "n": 115,
-          "value": 0.443
+          "leaguePercentile": 82.813,
+          "leagueRank": 6,
+          "n": 206,
+          "value": 0.437
         },
-        "turnovers": 14
+        "turnovers": 24
       },
       "record": {
-        "l": 2,
+        "l": 3,
         "t": 0,
-        "w": 6
+        "w": 12
       },
       "team": "CHI"
     },
     {
       "defense": {
         "epaPerPlay": {
-          "leaguePercentile": 7.813,
-          "leagueRank": 30,
-          "n": 470,
-          "value": 0.11
+          "leaguePercentile": 32.813,
+          "leagueRank": 22,
+          "n": 908,
+          "value": 0.036
         },
         "explosiveRate": {
-          "leaguePercentile": 7.813,
-          "leagueRank": 30,
-          "n": 470,
-          "value": 0.113
+          "leaguePercentile": 64.063,
+          "leagueRank": 12,
+          "n": 908,
+          "value": 0.089
         },
         "fourthDown": {
-          "att": 13,
-          "conv": 10
+          "att": 25,
+          "conv": 16
         },
         "passEpaPerDropback": {
-          "leaguePercentile": 10.938,
-          "leagueRank": 29,
-          "n": 325,
-          "value": 0.199
+          "leaguePercentile": 39.063,
+          "leagueRank": 20,
+          "n": 623,
+          "value": 0.062
         },
         "penalties": {
-          "count": 47,
-          "yards": 384
+          "count": 93,
+          "yards": 753
         },
         "rushEpaPerAtt": {
-          "leaguePercentile": 60.938,
-          "leagueRank": 13,
-          "n": 145,
-          "value": -0.09
+          "leaguePercentile": 42.188,
+          "leagueRank": 19,
+          "n": 285,
+          "value": -0.022
         },
         "sackRate": {
-          "leaguePercentile": 79.688,
-          "leagueRank": 7,
-          "n": 325,
-          "value": 0.074
+          "leaguePercentile": 95.313,
+          "leagueRank": 2,
+          "n": 623,
+          "value": 0.083
         },
         "successRate": {
-          "leaguePercentile": 23.438,
-          "leagueRank": 25,
-          "n": 470,
-          "value": 0.455
-        },
-        "thirdDownRate": {
           "leaguePercentile": 17.188,
           "leagueRank": 27,
-          "n": 96,
-          "value": 0.458
+          "n": 908,
+          "value": 0.466
         },
-        "turnovers": 7
+        "thirdDownRate": {
+          "leaguePercentile": 26.563,
+          "leagueRank": 24,
+          "n": 190,
+          "value": 0.432
+        },
+        "turnovers": 14
       },
       "offense": {
         "epaPerPlay": {
-          "leaguePercentile": 82.813,
-          "leagueRank": 6,
-          "n": 462,
-          "value": 0.113
+          "leaguePercentile": 92.188,
+          "leagueRank": 3,
+          "n": 885,
+          "value": 0.122
         },
         "explosiveRate": {
           "leaguePercentile": 92.188,
           "leagueRank": 3,
-          "n": 462,
-          "value": 0.115
+          "n": 885,
+          "value": 0.112
         },
         "fourthDown": {
-          "att": 13,
-          "conv": 8
+          "att": 21,
+          "conv": 14
         },
         "passEpaPerDropback": {
-          "leaguePercentile": 89.063,
-          "leagueRank": 4,
-          "n": 269,
-          "value": 0.236
-        },
-        "penalties": {
-          "count": 47,
-          "yards": 384
-        },
-        "rushEpaPerAtt": {
-          "leaguePercentile": 54.688,
-          "leagueRank": 15,
-          "n": 193,
-          "value": -0.059
-        },
-        "sackRate": {
-          "leaguePercentile": 48.438,
-          "leagueRank": 17,
-          "n": 269,
-          "value": 0.059
-        },
-        "successRate": {
           "leaguePercentile": 92.188,
           "leagueRank": 3,
-          "n": 462,
-          "value": 0.494
+          "n": 497,
+          "value": 0.181
+        },
+        "penalties": {
+          "count": 93,
+          "yards": 753
+        },
+        "rushEpaPerAtt": {
+          "leaguePercentile": 89.063,
+          "leagueRank": 4,
+          "n": 388,
+          "value": 0.045
+        },
+        "sackRate": {
+          "leaguePercentile": 70.313,
+          "leagueRank": 10,
+          "n": 497,
+          "value": 0.054
+        },
+        "successRate": {
+          "leaguePercentile": 95.313,
+          "leagueRank": 2,
+          "n": 885,
+          "value": 0.497
         },
         "thirdDownRate": {
           "leaguePercentile": 54.688,
           "leagueRank": 15,
-          "n": 82,
-          "value": 0.39
+          "n": 168,
+          "value": 0.399
         },
-        "turnovers": 4
+        "turnovers": 8
       },
       "record": {
-        "l": 2,
+        "l": 3,
         "t": 0,
-        "w": 5
+        "w": 11
       },
       "team": "DET"
     },
     {
       "defense": {
         "epaPerPlay": {
-          "leaguePercentile": 79.688,
-          "leagueRank": 7,
-          "n": 530,
-          "value": -0.069
+          "leaguePercentile": 67.188,
+          "leagueRank": 11,
+          "n": 964,
+          "value": -0.015
         },
         "explosiveRate": {
-          "leaguePercentile": 92.188,
-          "leagueRank": 3,
-          "n": 530,
-          "value": 0.06
+          "leaguePercentile": 79.688,
+          "leagueRank": 7,
+          "n": 964,
+          "value": 0.079
         },
         "fourthDown": {
-          "att": 19,
-          "conv": 8
+          "att": 26,
+          "conv": 14
+        },
+        "passEpaPerDropback": {
+          "leaguePercentile": 67.188,
+          "leagueRank": 11,
+          "n": 558,
+          "value": -0.005
+        },
+        "penalties": {
+          "count": 117,
+          "yards": 967
+        },
+        "rushEpaPerAtt": {
+          "leaguePercentile": 48.438,
+          "leagueRank": 17,
+          "n": 406,
+          "value": -0.028
+        },
+        "sackRate": {
+          "leaguePercentile": 67.188,
+          "leagueRank": 11,
+          "n": 558,
+          "value": 0.073
+        },
+        "successRate": {
+          "leaguePercentile": 35.938,
+          "leagueRank": 21,
+          "n": 964,
+          "value": 0.451
+        },
+        "thirdDownRate": {
+          "leaguePercentile": 23.438,
+          "leagueRank": 25,
+          "n": 200,
+          "value": 0.435
+        },
+        "turnovers": 27
+      },
+      "offense": {
+        "epaPerPlay": {
+          "leaguePercentile": 67.188,
+          "leagueRank": 11,
+          "n": 898,
+          "value": 0.043
+        },
+        "explosiveRate": {
+          "leaguePercentile": 76.563,
+          "leagueRank": 8,
+          "n": 898,
+          "value": 0.101
+        },
+        "fourthDown": {
+          "att": 22,
+          "conv": 15
         },
         "passEpaPerDropback": {
           "leaguePercentile": 82.813,
           "leagueRank": 6,
-          "n": 325,
-          "value": -0.052
+          "n": 573,
+          "value": 0.135
         },
         "penalties": {
-          "count": 71,
-          "yards": 591
+          "count": 117,
+          "yards": 967
         },
         "rushEpaPerAtt": {
+          "leaguePercentile": 10.938,
+          "leagueRank": 29,
+          "n": 325,
+          "value": -0.12
+        },
+        "sackRate": {
           "leaguePercentile": 67.188,
           "leagueRank": 11,
-          "n": 205,
-          "value": -0.095
-        },
-        "sackRate": {
-          "leaguePercentile": 64.063,
-          "leagueRank": 12,
-          "n": 325,
-          "value": 0.068
+          "n": 573,
+          "value": 0.056
         },
         "successRate": {
-          "leaguePercentile": 51.563,
-          "leagueRank": 16,
-          "n": 530,
-          "value": 0.436
+          "leaguePercentile": 45.313,
+          "leagueRank": 18,
+          "n": 898,
+          "value": 0.433
         },
         "thirdDownRate": {
-          "leaguePercentile": 35.938,
-          "leagueRank": 21,
-          "n": 111,
-          "value": 0.414
-        },
-        "turnovers": 15
-      },
-      "offense": {
-        "epaPerPlay": {
           "leaguePercentile": 48.438,
           "leagueRank": 17,
-          "n": 490,
-          "value": 0.005
+          "n": 185,
+          "value": 0.389
         },
-        "explosiveRate": {
-          "leaguePercentile": 42.188,
-          "leagueRank": 19,
-          "n": 490,
-          "value": 0.09
-        },
-        "fourthDown": {
-          "att": 15,
-          "conv": 10
-        },
-        "passEpaPerDropback": {
-          "leaguePercentile": 60.938,
-          "leagueRank": 13,
-          "n": 328,
-          "value": 0.127
-        },
-        "penalties": {
-          "count": 71,
-          "yards": 591
-        },
-        "rushEpaPerAtt": {
-          "leaguePercentile": 1.563,
-          "leagueRank": 32,
-          "n": 162,
-          "value": -0.244
-        },
-        "sackRate": {
-          "leaguePercentile": 79.688,
-          "leagueRank": 7,
-          "n": 328,
-          "value": 0.043
-        },
-        "successRate": {
-          "leaguePercentile": 17.188,
-          "leagueRank": 27,
-          "n": 490,
-          "value": 0.404
-        },
-        "thirdDownRate": {
-          "leaguePercentile": 42.188,
-          "leagueRank": 19,
-          "n": 107,
-          "value": 0.383
-        },
-        "turnovers": 11
+        "turnovers": 21
       },
       "record": {
-        "l": 3,
+        "l": 7,
         "t": 0,
-        "w": 5
+        "w": 8
       },
       "team": "GB"
     },
     {
       "defense": {
         "epaPerPlay": {
-          "leaguePercentile": 98.438,
-          "leagueRank": 1,
-          "n": 406,
-          "value": -0.169
+          "leaguePercentile": 89.063,
+          "leagueRank": 4,
+          "n": 816,
+          "value": -0.072
         },
         "explosiveRate": {
-          "leaguePercentile": 57.813,
-          "leagueRank": 14,
-          "n": 406,
-          "value": 0.091
+          "leaguePercentile": 70.313,
+          "leagueRank": 10,
+          "n": 816,
+          "value": 0.085
         },
         "fourthDown": {
-          "att": 11,
-          "conv": 5
+          "att": 19,
+          "conv": 10
         },
         "passEpaPerDropback": {
           "leaguePercentile": 98.438,
           "leagueRank": 1,
-          "n": 235,
-          "value": -0.207
+          "n": 469,
+          "value": -0.096
         },
         "penalties": {
-          "count": 39,
-          "yards": 314
+          "count": 70,
+          "yards": 567
         },
         "rushEpaPerAtt": {
-          "leaguePercentile": 73.438,
-          "leagueRank": 9,
-          "n": 171,
-          "value": -0.116
+          "leaguePercentile": 64.063,
+          "leagueRank": 12,
+          "n": 347,
+          "value": -0.04
         },
         "sackRate": {
           "leaguePercentile": 98.438,
           "leagueRank": 1,
-          "n": 235,
-          "value": 0.106
+          "n": 469,
+          "value": 0.102
         },
         "successRate": {
-          "leaguePercentile": 98.438,
-          "leagueRank": 1,
-          "n": 406,
-          "value": 0.372
-        },
-        "thirdDownRate": {
           "leaguePercentile": 95.313,
           "leagueRank": 2,
-          "n": 91,
-          "value": 0.297
+          "n": 816,
+          "value": 0.398
         },
-        "turnovers": 12
+        "thirdDownRate": {
+          "leaguePercentile": 85.938,
+          "leagueRank": 5,
+          "n": 180,
+          "value": 0.328
+        },
+        "turnovers": 23
       },
       "offense": {
         "epaPerPlay": {
-          "leaguePercentile": 10.938,
-          "leagueRank": 29,
-          "n": 402,
-          "value": -0.096
+          "leaguePercentile": 17.188,
+          "leagueRank": 27,
+          "n": 833,
+          "value": -0.063
         },
         "explosiveRate": {
-          "leaguePercentile": 54.688,
-          "leagueRank": 15,
-          "n": 402,
-          "value": 0.092
+          "leaguePercentile": 48.438,
+          "leagueRank": 17,
+          "n": 833,
+          "value": 0.091
         },
         "fourthDown": {
-          "att": 6,
-          "conv": 4
+          "att": 17,
+          "conv": 9
         },
         "passEpaPerDropback": {
           "leaguePercentile": 26.563,
           "leagueRank": 24,
-          "n": 233,
-          "value": -0.016
+          "n": 510,
+          "value": -0.047
         },
         "penalties": {
-          "count": 39,
-          "yards": 314
+          "count": 70,
+          "yards": 567
         },
         "rushEpaPerAtt": {
-          "leaguePercentile": 14.063,
-          "leagueRank": 28,
-          "n": 169,
-          "value": -0.206
+          "leaguePercentile": 26.563,
+          "leagueRank": 24,
+          "n": 323,
+          "value": -0.088
         },
         "sackRate": {
-          "leaguePercentile": 7.813,
-          "leagueRank": 30,
-          "n": 233,
-          "value": 0.09
+          "leaguePercentile": 29.688,
+          "leagueRank": 23,
+          "n": 510,
+          "value": 0.076
         },
         "successRate": {
-          "leaguePercentile": 7.813,
-          "leagueRank": 30,
-          "n": 402,
-          "value": 0.373
+          "leaguePercentile": 35.938,
+          "leagueRank": 21,
+          "n": 833,
+          "value": 0.425
         },
         "thirdDownRate": {
-          "leaguePercentile": 20.313,
-          "leagueRank": 26,
-          "n": 100,
-          "value": 0.36
+          "leaguePercentile": 32.813,
+          "leagueRank": 22,
+          "n": 188,
+          "value": 0.367
         },
-        "turnovers": 5
+        "turnovers": 18
       },
       "record": {
-        "l": 1,
+        "l": 4,
         "t": 0,
-        "w": 6
+        "w": 10
       },
       "team": "MIN"
     }
   ],
   "season": 2026,
   "simulation": {
-    "gamesRemaining": 151,
+    "gamesRemaining": 44,
     "runs": 10000,
     "seed": 20260101
   },
   "standings": [
     {
       "conference": {
-        "l": 1,
+        "l": 2,
         "t": 0,
-        "w": 4
+        "w": 8
       },
       "division": {
-        "l": 1,
+        "l": 2,
         "t": 0,
         "w": 2
-      },
-      "l": 1,
-      "lastFive": [
-        "L",
-        "W",
-        "W",
-        "W",
-        "W"
-      ],
-      "pct": 0.857,
-      "pointsAgainst": 93,
-      "pointsFor": 140,
-      "rank": 1,
-      "resolvedBy": null,
-      "streak": "L1",
-      "t": 0,
-      "team": "MIN",
-      "w": 6
-    },
-    {
-      "conference": {
-        "l": 2,
-        "t": 0,
-        "w": 4
-      },
-      "division": {
-        "l": 2,
-        "t": 0,
-        "w": 0
-      },
-      "l": 2,
-      "lastFive": [
-        "W",
-        "W",
-        "W",
-        "L",
-        "W"
-      ],
-      "pct": 0.75,
-      "pointsAgainst": 160,
-      "pointsFor": 214,
-      "rank": 2,
-      "resolvedBy": null,
-      "streak": "W3",
-      "t": 0,
-      "team": "CHI",
-      "w": 6
-    },
-    {
-      "conference": {
-        "l": 1,
-        "t": 0,
-        "w": 4
-      },
-      "division": {
-        "l": 0,
-        "t": 0,
-        "w": 2
-      },
-      "l": 2,
-      "lastFive": [
-        "W",
-        "W",
-        "W",
-        "L",
-        "W"
-      ],
-      "pct": 0.714,
-      "pointsAgainst": 180,
-      "pointsFor": 203,
-      "rank": 3,
-      "resolvedBy": null,
-      "streak": "W3",
-      "t": 0,
-      "team": "DET",
-      "w": 5
-    },
-    {
-      "conference": {
-        "l": 3,
-        "t": 0,
-        "w": 4
-      },
-      "division": {
-        "l": 2,
-        "t": 0,
-        "w": 1
       },
       "l": 3,
       "lastFive": [
@@ -685,54 +591,132 @@
         "W",
         "W"
       ],
-      "pct": 0.625,
-      "pointsAgainst": 164,
-      "pointsFor": 171,
-      "rank": 4,
+      "pct": 0.8,
+      "pointsAgainst": 317,
+      "pointsFor": 406,
+      "rank": 1,
       "resolvedBy": null,
       "streak": "W1",
       "t": 0,
+      "team": "CHI",
+      "w": 12
+    },
+    {
+      "conference": {
+        "l": 2,
+        "t": 0,
+        "w": 7
+      },
+      "division": {
+        "l": 1,
+        "t": 0,
+        "w": 3
+      },
+      "l": 3,
+      "lastFive": [
+        "W",
+        "W",
+        "W",
+        "L",
+        "W"
+      ],
+      "pct": 0.786,
+      "pointsAgainst": 319,
+      "pointsFor": 401,
+      "rank": 2,
+      "resolvedBy": null,
+      "streak": "W3",
+      "t": 0,
+      "team": "DET",
+      "w": 11
+    },
+    {
+      "conference": {
+        "l": 3,
+        "t": 0,
+        "w": 7
+      },
+      "division": {
+        "l": 2,
+        "t": 0,
+        "w": 3
+      },
+      "l": 4,
+      "lastFive": [
+        "L",
+        "W",
+        "W",
+        "W",
+        "L"
+      ],
+      "pct": 0.714,
+      "pointsAgainst": 228,
+      "pointsFor": 278,
+      "rank": 3,
+      "resolvedBy": null,
+      "streak": "L1",
+      "t": 0,
+      "team": "MIN",
+      "w": 10
+    },
+    {
+      "conference": {
+        "l": 6,
+        "t": 0,
+        "w": 5
+      },
+      "division": {
+        "l": 4,
+        "t": 0,
+        "w": 1
+      },
+      "l": 7,
+      "lastFive": [
+        "L",
+        "W",
+        "L",
+        "W",
+        "L"
+      ],
+      "pct": 0.533,
+      "pointsAgainst": 335,
+      "pointsFor": 356,
+      "rank": 4,
+      "resolvedBy": null,
+      "streak": "L1",
+      "t": 0,
       "team": "GB",
-      "w": 5
+      "w": 8
     }
   ],
-  "throughWeek": 9,
+  "throughWeek": 16,
   "upcoming": [
     {
-      "away": "DET",
-      "divGame": false,
-      "gameId": "2026_09_DET_MIA",
-      "home": "MIA",
-      "kickoffUtc": "2026-11-08T18:00:00Z",
-      "spread": -7,
-      "week": 9
-    },
-    {
       "away": "GB",
-      "divGame": false,
-      "gameId": "2026_09_GB_NE",
-      "home": "NE",
-      "kickoffUtc": "2026-11-08T21:25:00Z",
-      "spread": 3,
-      "week": 9
-    },
-    {
-      "away": "TB",
-      "divGame": false,
-      "gameId": "2026_09_TB_CHI",
+      "divGame": true,
+      "gameId": "2026_16_GB_CHI",
       "home": "CHI",
-      "kickoffUtc": "2026-11-09T01:20:00Z",
-      "spread": 6,
-      "week": 9
+      "kickoffUtc": "2026-12-25T18:00:00Z",
+      "spread": 3.5,
+      "week": 16
     },
     {
-      "away": "BUF",
+      "away": "WAS",
       "divGame": false,
-      "gameId": "2026_09_BUF_MIN",
+      "gameId": "2026_16_WAS_MIN",
       "home": "MIN",
-      "kickoffUtc": "2026-11-10T01:15:00Z",
-      "spread": -3.5,
-      "week": 9
+      "kickoffUtc": "2026-12-27T01:00:00Z",
+      "spread": 7,
+      "week": 16
+    },
+    {
+      "away": "NYG",
+      "divGame": false,
+      "gameId": "2026_16_NYG_DET",
+      "home": "DET",
+      "kickoffUtc": "2026-12-29T01:15:00Z",
+      "spread": 6,
+      "week": 16
     }
   ]
 }
