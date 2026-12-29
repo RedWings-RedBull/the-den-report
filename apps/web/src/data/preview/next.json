@@ -1,63 +1,135 @@
 {
   "coaches": {
-    "opponent": "Jeff Hafley",
+    "opponent": "Ben Johnson",
     "team": "Dan Campbell"
   },
-  "divGame": false,
-  "gameId": "2026_09_DET_MIA",
+  "divGame": true,
+  "gameId": "2026_17_DET_CHI",
   "injuries": [
     {
-      "gsisId": "00-0036716",
-      "name": "Amen Ogbongbemiga",
-      "position": "LB",
-      "practiceStatus": "Full Participation in Practice",
+      "gsisId": "00-0039840",
+      "name": "Austin Booker",
+      "position": "DE",
+      "practiceStatus": "Limited Participation in Practice",
       "primary": null,
       "reportStatus": null,
-      "team": "DET"
+      "team": "CHI"
+    },
+    {
+      "gsisId": "00-0036870",
+      "name": "Buddy Johnson",
+      "position": "LB",
+      "practiceStatus": "Did Not Participate In Practice",
+      "primary": "Hamstring",
+      "reportStatus": "Out",
+      "team": "CHI"
+    },
+    {
+      "gsisId": "00-0035357",
+      "name": "Cam Lewis",
+      "position": "S",
+      "practiceStatus": "Limited Participation in Practice",
+      "primary": null,
+      "reportStatus": null,
+      "team": "CHI"
+    },
+    {
+      "gsisId": "00-0038568",
+      "name": "Clark Phillips III",
+      "position": "CB",
+      "practiceStatus": "Did Not Participate In Practice",
+      "primary": "Knee",
+      "reportStatus": "Out",
+      "team": "CHI"
+    },
+    {
+      "gsisId": "00-0038136",
+      "name": "Coby Bryant",
+      "position": "S",
+      "practiceStatus": "Limited Participation in Practice",
+      "primary": "Knee",
+      "reportStatus": "Questionable",
+      "team": "CHI"
+    },
+    {
+      "gsisId": "00-0040126",
+      "name": "Colston Loveland",
+      "position": "TE",
+      "practiceStatus": "Limited Participation in Practice",
+      "primary": null,
+      "reportStatus": null,
+      "team": "CHI"
+    },
+    {
+      "gsisId": "00-0041538",
+      "name": "Dillon Thieneman",
+      "position": "S",
+      "practiceStatus": "Full Participation in Practice",
+      "primary": "Concussion",
+      "reportStatus": "Questionable",
+      "team": "CHI"
+    },
+    {
+      "gsisId": "00-0037096",
+      "name": "Elijah Hicks",
+      "position": "S",
+      "practiceStatus": "Did Not Participate In Practice",
+      "primary": "Toe",
+      "reportStatus": "Out",
+      "team": "CHI"
+    },
+    {
+      "gsisId": "00-0036258",
+      "name": "Jonah Jackson",
+      "position": "G",
+      "practiceStatus": "Limited Participation in Practice",
+      "primary": null,
+      "reportStatus": null,
+      "team": "CHI"
+    },
+    {
+      "gsisId": "00-0038111",
+      "name": "Kyler Gordon",
+      "position": "CB",
+      "practiceStatus": "Did Not Participate In Practice",
+      "primary": "Hamstring",
+      "reportStatus": "Out",
+      "team": "CHI"
+    },
+    {
+      "gsisId": "00-0038440",
+      "name": "Zavier Scott",
+      "position": "RB",
+      "practiceStatus": "Full Participation in Practice",
+      "primary": "Thumb",
+      "reportStatus": "Questionable",
+      "team": "CHI"
     },
     {
       "gsisId": "00-0036963",
       "name": "Amon-Ra St. Brown",
       "position": "WR",
       "practiceStatus": "Limited Participation in Practice",
-      "primary": "Rib",
+      "primary": "Ribs",
       "reportStatus": "Questionable",
       "team": "DET"
     },
     {
-      "gsisId": "00-0039141",
-      "name": "Brian Branch",
-      "position": "S",
-      "practiceStatus": "Full Participation in Practice",
-      "primary": null,
-      "reportStatus": null,
-      "team": "DET"
-    },
-    {
-      "gsisId": "00-0037297",
-      "name": "Cade Mays",
-      "position": "C",
+      "gsisId": "00-0041439",
+      "name": "Blake Miller",
+      "position": "T",
       "practiceStatus": "Did Not Participate In Practice",
-      "primary": "Ankle",
+      "primary": "Knee",
       "reportStatus": "Out",
       "team": "DET"
     },
     {
-      "gsisId": "00-0034384",
-      "name": "D.J. Reed",
-      "position": "CB",
-      "practiceStatus": "Did Not Participate In Practice",
-      "primary": "Hip",
-      "reportStatus": "Out",
-      "team": "DET"
-    },
-    {
-      "gsisId": "00-0036335",
-      "name": "DJ Wonnum",
-      "position": "DE",
-      "practiceStatus": "Did Not Participate In Practice",
-      "primary": "Concussion",
-      "reportStatus": "Out",
+      "gsisId": "00-0037414",
+      "name": "Devin Cochran",
+      "position": "T",
+      "practiceStatus": "Limited Participation in Practice",
+      "primary": "Knee",
+      "reportStatus": "Questionable",
       "team": "DET"
     },
     {
@@ -70,559 +142,397 @@
       "team": "DET"
     },
     {
-      "gsisId": "00-0038896",
-      "name": "Jacob Saylors",
-      "position": "RB",
-      "practiceStatus": "Limited Participation in Practice",
-      "primary": "Neck",
-      "reportStatus": "Questionable",
-      "team": "DET"
-    },
-    {
-      "gsisId": "00-0037667",
-      "name": "Kerby Joseph",
-      "position": "S",
-      "practiceStatus": "Limited Participation in Practice",
-      "primary": "Knee",
+      "gsisId": "00-0039362",
+      "name": "Giovanni Manu",
+      "position": "T",
+      "practiceStatus": "Full Participation in Practice",
+      "primary": "Achilles",
       "reportStatus": "Out",
       "team": "DET"
     },
     {
-      "gsisId": "00-0035637",
-      "name": "Rock Ya-Sin",
-      "position": "CB",
-      "practiceStatus": "Full Participation in Practice",
-      "primary": null,
-      "reportStatus": null,
+      "gsisId": "00-0037197",
+      "name": "Isiah Pacheco",
+      "position": "RB",
+      "practiceStatus": "Limited Participation in Practice",
+      "primary": "Ankle",
+      "reportStatus": "Questionable",
       "team": "DET"
     },
     {
       "gsisId": "00-0039364",
       "name": "Sione Vaki",
       "position": "RB",
+      "practiceStatus": "Full Participation in Practice",
+      "primary": null,
+      "reportStatus": null,
+      "team": "DET"
+    },
+    {
+      "gsisId": "00-0039660",
+      "name": "Thomas Harper",
+      "position": "S",
       "practiceStatus": "Did Not Participate In Practice",
       "primary": "Ankle",
-      "reportStatus": "Questionable",
+      "reportStatus": "Out",
       "team": "DET"
     },
     {
-      "gsisId": "00-0039911",
-      "name": "Chop Robinson",
+      "gsisId": "00-0038660",
+      "name": "Trevor Nowaske",
       "position": "LB",
-      "practiceStatus": "Full Participation in Practice",
-      "primary": null,
-      "reportStatus": null,
-      "team": "MIA"
-    },
-    {
-      "gsisId": "00-0040182",
-      "name": "Dante Trader Jr.",
-      "position": "S",
-      "practiceStatus": "Limited Participation in Practice",
-      "primary": "Knee",
-      "reportStatus": "Out",
-      "team": "DET"
-    },
-    {
-      "gsisId": "00-0041521",
-      "name": "Kadyn Proctor",
-      "position": "T",
-      "practiceStatus": "Full Participation in Practice",
-      "primary": null,
-      "reportStatus": null,
-      "team": "MIA"
-    },
-    {
-      "gsisId": "00-0038125",
-      "name": "Roger McCreary",
-      "position": "CB",
-      "practiceStatus": "Limited Participation in Practice",
-      "primary": "Foot",
+      "practiceStatus": "Did Not Participate In Practice",
+      "primary": "Illness",
       "reportStatus": "Questionable",
       "team": "DET"
     },
     {
-      "gsisId": "00-0040672",
-      "name": "Tyleik Williams",
-      "position": "DT",
-      "practiceStatus": "Full Participation in Practice",
-      "primary": null,
-      "reportStatus": null,
-      "team": "MIA"
-    },
-    {
-      "gsisId": "00-0040182",
-      "name": "Dante Trader Jr.",
-      "position": "S",
-      "practiceStatus": "Full Participation in Practice",
-      "primary": null,
-      "reportStatus": null,
-      "team": "MIA"
-    },
-    {
-      "gsisId": "00-0037252",
-      "name": "Greg Dulcich",
-      "position": "TE",
-      "practiceStatus": "Full Participation in Practice",
-      "primary": null,
-      "reportStatus": null,
-      "team": "MIA"
-    },
-    {
-      "gsisId": "00-0038728",
-      "name": "Jared Wayne",
-      "position": "WR",
-      "practiceStatus": "Full Participation in Practice",
-      "primary": null,
-      "reportStatus": null,
-      "team": "MIA"
-    },
-    {
-      "gsisId": "00-0039874",
-      "name": "Jaylen Wright",
-      "position": "RB",
-      "practiceStatus": "Full Participation in Practice",
-      "primary": null,
-      "reportStatus": null,
-      "team": "MIA"
-    },
-    {
-      "gsisId": "00-0039156",
-      "name": "Julius Brents",
-      "position": "CB",
-      "practiceStatus": "Full Participation in Practice",
-      "primary": "Neck",
+      "gsisId": "00-0038940",
+      "name": "Tyler Lacy",
+      "position": "DE",
+      "practiceStatus": "Limited Participation in Practice",
+      "primary": "Shoulder",
       "reportStatus": "Questionable",
-      "team": "MIA"
-    },
-    {
-      "gsisId": "00-0041521",
-      "name": "Kadyn Proctor",
-      "position": "T",
-      "practiceStatus": "Did Not Participate In Practice",
-      "primary": "Concussion",
-      "reportStatus": "Out",
-      "team": "MIA"
-    },
-    {
-      "gsisId": "00-0039880",
-      "name": "Malik Washington",
-      "position": "WR",
-      "practiceStatus": "Full Participation in Practice",
-      "primary": null,
-      "reportStatus": null,
-      "team": "MIA"
-    },
-    {
-      "gsisId": "00-0036616",
-      "name": "Christian Darrisaw",
-      "position": "T",
-      "practiceStatus": "Did Not Participate In Practice",
-      "primary": null,
-      "reportStatus": null,
-      "team": "MIN"
-    },
-    {
-      "gsisId": "00-0037686",
-      "name": "Tucker Addington",
-      "position": "LS",
-      "practiceStatus": "Limited Participation in Practice",
-      "primary": null,
-      "reportStatus": null,
-      "team": "MIA"
-    },
-    {
-      "gsisId": "00-0041524",
-      "name": "Will Kacmarek",
-      "position": "TE",
-      "practiceStatus": "Full Participation in Practice",
-      "primary": null,
-      "reportStatus": null,
-      "team": "MIA"
-    },
-    {
-      "gsisId": "00-0029606",
-      "name": "Harrison Smith",
-      "position": "S",
-      "practiceStatus": "Limited Participation in Practice",
-      "primary": null,
-      "reportStatus": null,
-      "team": "MIA"
-    },
-    {
-      "gsisId": "00-0038578",
-      "name": "Jay Ward",
-      "position": "S",
-      "practiceStatus": "Limited Participation in Practice",
-      "primary": "Knee",
-      "reportStatus": "Questionable",
-      "team": "MIN"
-    },
-    {
-      "gsisId": "00-0040500",
-      "name": "Joe Huber",
-      "position": "G",
-      "practiceStatus": "Full Participation in Practice",
-      "primary": null,
-      "reportStatus": null,
-      "team": "MIA"
-    },
-    {
-      "gsisId": "00-0037686",
-      "name": "Tucker Addington",
-      "position": "LS",
-      "practiceStatus": "Limited Participation in Practice",
-      "primary": null,
-      "reportStatus": null,
-      "team": "MIA"
-    },
-    {
-      "gsisId": "00-0041524",
-      "name": "Will Kacmarek",
-      "position": "TE",
-      "practiceStatus": "Full Participation in Practice",
-      "primary": null,
-      "reportStatus": null,
-      "team": "MIA"
+      "team": "DET"
     }
   ],
   "isHome": false,
   "keyMatchups": [
     {
-      "edge": "team",
+      "edge": "even",
       "label": "Pass offense vs pass defense",
-      "oppRank": 32,
+      "oppRank": 10,
       "teamRank": 4
     },
     {
-      "edge": "even",
+      "edge": "team",
       "label": "Run offense vs run defense",
-      "oppRank": 18,
-      "teamRank": 15
+      "oppRank": 23,
+      "teamRank": 5
+    },
+    {
+      "edge": "even",
+      "label": "Pass defense vs pass offense",
+      "oppRank": 13,
+      "teamRank": 18
     },
     {
       "edge": "opponent",
-      "label": "Pass defense vs pass offense",
-      "oppRank": 21,
-      "teamRank": 29
-    },
-    {
-      "edge": "team",
       "label": "Run defense vs run offense",
-      "oppRank": 21,
-      "teamRank": 13
+      "oppRank": 10,
+      "teamRank": 19
     },
     {
       "edge": "team",
       "label": "Explosive plays",
-      "oppRank": 26,
+      "oppRank": 20,
       "teamRank": 3
     },
     {
-      "edge": "team",
+      "edge": "opponent",
       "label": "Third downs",
-      "oppRank": 31,
-      "teamRank": 15
+      "oppRank": 1,
+      "teamRank": 13
     }
   ],
-  "kickoffUtc": "2026-11-08T18:00:00Z",
+  "kickoffUtc": "2027-01-03T21:25:00Z",
   "lastMeetings": [
     {
-      "gameId": "2022_08_MIA_DET",
+      "gameId": "2026_12_CHI_DET",
       "home": true,
-      "oppScore": 31,
+      "oppScore": 39,
       "result": "L",
-      "season": 2022,
-      "teamScore": 27,
-      "week": 8
+      "season": 2026,
+      "teamScore": 35,
+      "week": 12
     },
     {
-      "gameId": "2018_07_DET_MIA",
+      "gameId": "2025_18_DET_CHI",
       "home": false,
-      "oppScore": 21,
-      "result": "W",
-      "season": 2018,
-      "teamScore": 32,
-      "week": 7
-    },
-    {
-      "gameId": "2014_10_MIA_DET",
-      "home": true,
       "oppScore": 16,
       "result": "W",
-      "season": 2014,
-      "teamScore": 20,
-      "week": 10
+      "season": 2025,
+      "teamScore": 19,
+      "week": 18
     },
     {
-      "gameId": "2010_16_DET_MIA",
-      "home": false,
-      "oppScore": 27,
+      "gameId": "2025_02_CHI_DET",
+      "home": true,
+      "oppScore": 21,
       "result": "W",
-      "season": 2010,
+      "season": 2025,
+      "teamScore": 52,
+      "week": 2
+    },
+    {
+      "gameId": "2024_16_DET_CHI",
+      "home": false,
+      "oppScore": 17,
+      "result": "W",
+      "season": 2024,
       "teamScore": 34,
       "week": 16
     },
     {
-      "gameId": "2006_12_MIA_DET",
+      "gameId": "2024_13_CHI_DET",
       "home": true,
-      "oppScore": 27,
-      "result": "L",
-      "season": 2006,
-      "teamScore": 10,
-      "week": 12
+      "oppScore": 20,
+      "result": "W",
+      "season": 2024,
+      "teamScore": 23,
+      "week": 13
     }
   ],
   "line": {
-    "spread": -7,
-    "total": 50.5
+    "spread": 4.5,
+    "total": 49.5
   },
   "opp": {
     "defense": {
       "epaPerPlay": {
-        "leaguePercentile": 1.563,
-        "leagueRank": 32,
-        "n": 399,
-        "value": 0.131
+        "leaguePercentile": 67.188,
+        "leagueRank": 11,
+        "n": 867,
+        "value": -0.018
       },
       "explosiveRate": {
-        "leaguePercentile": 20.313,
-        "leagueRank": 26,
-        "n": 399,
-        "value": 0.105
+        "leaguePercentile": 39.063,
+        "leagueRank": 20,
+        "n": 867,
+        "value": 0.098
       },
       "fourthDown": {
-        "att": 7,
-        "conv": 6
+        "att": 27,
+        "conv": 11
       },
       "passEpaPerDropback": {
-        "leaguePercentile": 1.563,
-        "leagueRank": 32,
-        "n": 217,
-        "value": 0.302
+        "leaguePercentile": 70.313,
+        "leagueRank": 10,
+        "n": 555,
+        "value": -0.018
       },
       "penalties": {
-        "count": 49,
-        "yards": 336
+        "count": 106,
+        "yards": 816
       },
       "rushEpaPerAtt": {
-        "leaguePercentile": 45.313,
-        "leagueRank": 18,
-        "n": 182,
-        "value": -0.073
+        "leaguePercentile": 29.688,
+        "leagueRank": 23,
+        "n": 312,
+        "value": -0.019
       },
       "sackRate": {
-        "leaguePercentile": 17.188,
-        "leagueRank": 27,
-        "n": 217,
-        "value": 0.041
+        "leaguePercentile": 79.688,
+        "leagueRank": 7,
+        "n": 555,
+        "value": 0.076
       },
       "successRate": {
-        "leaguePercentile": 1.563,
-        "leagueRank": 32,
-        "n": 399,
-        "value": 0.494
+        "leaguePercentile": 79.688,
+        "leagueRank": 7,
+        "n": 867,
+        "value": 0.413
       },
       "thirdDownRate": {
-        "leaguePercentile": 4.688,
-        "leagueRank": 31,
-        "n": 85,
-        "value": 0.506
+        "leaguePercentile": 98.438,
+        "leagueRank": 1,
+        "n": 177,
+        "value": 0.299
       },
-      "turnovers": 6
+      "turnovers": 21
     },
     "offense": {
       "epaPerPlay": {
-        "leaguePercentile": 29.688,
-        "leagueRank": 23,
-        "n": 397,
-        "value": -0.045
+        "leaguePercentile": 70.313,
+        "leagueRank": 10,
+        "n": 997,
+        "value": 0.049
       },
       "explosiveRate": {
-        "leaguePercentile": 82.813,
-        "leagueRank": 6,
-        "n": 397,
-        "value": 0.106
+        "leaguePercentile": 60.938,
+        "leagueRank": 13,
+        "n": 997,
+        "value": 0.094
       },
       "fourthDown": {
-        "att": 10,
-        "conv": 5
+        "att": 28,
+        "conv": 17
       },
       "passEpaPerDropback": {
-        "leaguePercentile": 35.938,
-        "leagueRank": 21,
-        "n": 227,
-        "value": 0.008
+        "leaguePercentile": 60.938,
+        "leagueRank": 13,
+        "n": 570,
+        "value": 0.078
       },
       "penalties": {
-        "count": 49,
-        "yards": 336
+        "count": 106,
+        "yards": 816
       },
       "rushEpaPerAtt": {
-        "leaguePercentile": 35.938,
-        "leagueRank": 21,
-        "n": 170,
-        "value": -0.117
+        "leaguePercentile": 70.313,
+        "leagueRank": 10,
+        "n": 427,
+        "value": 0.009
       },
       "sackRate": {
-        "leaguePercentile": 4.688,
-        "leagueRank": 31,
-        "n": 227,
-        "value": 0.093
+        "leaguePercentile": 54.688,
+        "leagueRank": 15,
+        "n": 570,
+        "value": 0.063
       },
       "successRate": {
-        "leaguePercentile": 14.063,
-        "leagueRank": 28,
-        "n": 397,
-        "value": 0.401
+        "leaguePercentile": 70.313,
+        "leagueRank": 10,
+        "n": 997,
+        "value": 0.455
       },
       "thirdDownRate": {
-        "leaguePercentile": 73.438,
-        "leagueRank": 9,
-        "n": 89,
-        "value": 0.427
+        "leaguePercentile": 82.813,
+        "leagueRank": 6,
+        "n": 206,
+        "value": 0.437
       },
-      "turnovers": 9
+      "turnovers": 24
     },
     "record": {
-      "l": 6,
+      "l": 3,
       "t": 0,
-      "w": 1
+      "w": 12
     },
-    "team": "MIA"
+    "team": "CHI"
   },
-  "opponent": "MIA",
+  "opponent": "CHI",
   "quarterbacks": {
-    "opponent": "Malik Willis",
+    "opponent": "Caleb Williams",
     "team": "Jared Goff"
   },
   "referee": null,
   "rest": {
-    "opponent": 7,
-    "team": 7
+    "opponent": 9,
+    "team": 6
   },
   "season": 2026,
   "team": {
     "defense": {
       "epaPerPlay": {
-        "leaguePercentile": 7.813,
-        "leagueRank": 30,
-        "n": 470,
-        "value": 0.11
+        "leaguePercentile": 35.938,
+        "leagueRank": 21,
+        "n": 962,
+        "value": 0.023
       },
       "explosiveRate": {
-        "leaguePercentile": 7.813,
-        "leagueRank": 30,
-        "n": 470,
-        "value": 0.113
+        "leaguePercentile": 64.063,
+        "leagueRank": 12,
+        "n": 962,
+        "value": 0.088
       },
       "fourthDown": {
-        "att": 13,
-        "conv": 10
+        "att": 28,
+        "conv": 18
       },
       "passEpaPerDropback": {
-        "leaguePercentile": 10.938,
-        "leagueRank": 29,
-        "n": 325,
-        "value": 0.199
+        "leaguePercentile": 45.313,
+        "leagueRank": 18,
+        "n": 659,
+        "value": 0.047
       },
       "penalties": {
-        "count": 47,
-        "yards": 384
+        "count": 96,
+        "yards": 798
       },
       "rushEpaPerAtt": {
-        "leaguePercentile": 60.938,
-        "leagueRank": 13,
-        "n": 145,
-        "value": -0.09
+        "leaguePercentile": 42.188,
+        "leagueRank": 19,
+        "n": 303,
+        "value": -0.027
       },
       "sackRate": {
-        "leaguePercentile": 79.688,
-        "leagueRank": 7,
-        "n": 325,
-        "value": 0.074
+        "leaguePercentile": 92.188,
+        "leagueRank": 3,
+        "n": 659,
+        "value": 0.082
       },
       "successRate": {
-        "leaguePercentile": 23.438,
-        "leagueRank": 25,
-        "n": 470,
-        "value": 0.455
+        "leaguePercentile": 20.313,
+        "leagueRank": 26,
+        "n": 962,
+        "value": 0.459
       },
       "thirdDownRate": {
-        "leaguePercentile": 17.188,
-        "leagueRank": 27,
-        "n": 96,
-        "value": 0.458
+        "leaguePercentile": 35.938,
+        "leagueRank": 21,
+        "n": 202,
+        "value": 0.411
       },
-      "turnovers": 7
+      "turnovers": 14
     },
     "offense": {
       "epaPerPlay": {
-        "leaguePercentile": 82.813,
-        "leagueRank": 6,
-        "n": 462,
-        "value": 0.113
+        "leaguePercentile": 92.188,
+        "leagueRank": 3,
+        "n": 950,
+        "value": 0.109
       },
       "explosiveRate": {
         "leaguePercentile": 92.188,
         "leagueRank": 3,
-        "n": 462,
-        "value": 0.115
+        "n": 950,
+        "value": 0.111
       },
       "fourthDown": {
-        "att": 13,
-        "conv": 8
+        "att": 21,
+        "conv": 14
       },
       "passEpaPerDropback": {
         "leaguePercentile": 89.063,
         "leagueRank": 4,
-        "n": 269,
-        "value": 0.236
+        "n": 532,
+        "value": 0.173
       },
       "penalties": {
-        "count": 47,
-        "yards": 384
+        "count": 96,
+        "yards": 798
       },
       "rushEpaPerAtt": {
-        "leaguePercentile": 54.688,
-        "leagueRank": 15,
-        "n": 193,
-        "value": -0.059
+        "leaguePercentile": 85.938,
+        "leagueRank": 5,
+        "n": 418,
+        "value": 0.028
       },
       "sackRate": {
-        "leaguePercentile": 48.438,
-        "leagueRank": 17,
-        "n": 269,
-        "value": 0.059
+        "leaguePercentile": 70.313,
+        "leagueRank": 10,
+        "n": 532,
+        "value": 0.056
       },
       "successRate": {
         "leaguePercentile": 92.188,
         "leagueRank": 3,
-        "n": 462,
-        "value": 0.494
+        "n": 950,
+        "value": 0.493
       },
       "thirdDownRate": {
-        "leaguePercentile": 54.688,
-        "leagueRank": 15,
-        "n": 82,
-        "value": 0.39
+        "leaguePercentile": 60.938,
+        "leagueRank": 13,
+        "n": 182,
+        "value": 0.401
       },
-      "turnovers": 4
+      "turnovers": 10
     },
     "record": {
-      "l": 2,
+      "l": 3,
       "t": 0,
-      "w": 5
+      "w": 12
     },
     "team": "DET"
   },
-  "throughWeek": 9,
+  "throughWeek": 16,
   "venue": {
     "roof": "outdoors",
-    "stadium": "Hard Rock Stadium",
+    "stadium": "Soldier Field",
     "surface": "grass",
     "temp": null,
     "wind": null
   },
-  "week": 9
+  "week": 17
 }

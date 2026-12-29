@@ -1,0 +1,18 @@
+{
+  "gameId": "2026_16_NYG_DET",
+  "gradesVersion": "1.1.0",
+  "pipelineVersion": "1.0.0",
+  "season": 2026,
+  "sources": {
+    "depth_charts": "2026-12-29 12:01:32 EST",
+    "ftn_charting": "2026-12-29 15:01:01 EST",
+    "nextgen_stats": "2026-12-29 02:01:32 EST",
+    "pbp": "2026-12-29 05:02:58 EST",
+    "players": "2026-12-29 03:33:40 EST",
+    "schedules": "2026-12-29 15:46:06 EST",
+    "snap_counts": "2026-12-29 07:01:13 EST",
+    "stats_player": "2026-12-29 05:02:58 EST"
+  },
+  "tier": "provisional",
+  "week": 16
+}

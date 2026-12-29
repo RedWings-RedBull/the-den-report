@@ -1,0 +1,32 @@
+{
+  "away": {
+    "score": 10,
+    "team": "NYG"
+  },
+  "gameId": "2026_16_NYG_DET",
+  "home": {
+    "score": 17,
+    "team": "DET"
+  },
+  "kickoffUtc": "2026-12-29T01:15:00Z",
+  "line": {
+    "spread": 7,
+    "total": 50.5
+  },
+  "overtime": false,
+  "season": 2026,
+  "team": {
+    "opponent": "NYG",
+    "result": "W",
+    "side": "home"
+  },
+  "tier": "provisional",
+  "venue": {
+    "roof": "dome",
+    "stadium": "Ford Field",
+    "surface": "",
+    "temp": null,
+    "wind": null
+  },
+  "week": 16
+}
