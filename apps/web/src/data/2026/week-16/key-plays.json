@@ -1,0 +1,192 @@
+{
+  "gameId": "2026_16_NYG_DET",
+  "plays": [
+    {
+      "clock": "06:31",
+      "desc": "(6:31) 39-J.Bates 48 yard field goal is No Good, Wide Right, Center-49-H.Hatten, Holder-3-J.Fox.",
+      "down": 4,
+      "epa": -2.416,
+      "playId": 514,
+      "posteam": "DET",
+      "qtr": 1,
+      "tags": [
+        "fourth-down",
+        "fg"
+      ],
+      "wpa": -0.093,
+      "yardline100": 30,
+      "ydstogo": 10
+    },
+    {
+      "clock": "03:35",
+      "desc": "(3:35) (Shotgun) 18-J.McCarthy pass short left to 29-T.Tracy to DET 34 for 11 yards (45-D.White; 53-T.Nowaske).",
+      "down": 4,
+      "epa": 2.579,
+      "playId": 635,
+      "posteam": "NYG",
+      "qtr": 1,
+      "tags": [
+        "fourth-down"
+      ],
+      "wpa": 0.125,
+      "yardline100": 45,
+      "ydstogo": 3
+    },
+    {
+      "clock": "01:26",
+      "desc": "(1:26) 30-B.Sauls 49 yard field goal is No Good, Hit Right Upright, Center-58-B.Mann, Holder-15-J.Stout.",
+      "down": 4,
+      "epa": -2.924,
+      "playId": 730,
+      "posteam": "NYG",
+      "qtr": 1,
+      "tags": [
+        "fourth-down",
+        "fg"
+      ],
+      "wpa": -0.069,
+      "yardline100": 31,
+      "ydstogo": 7
+    },
+    {
+      "clock": "13:13",
+      "desc": "(13:13) (Shotgun) 16-J.Goff pass deep right to 1-J.Williams to NYG 7 for 42 yards (31-N.Jones) [98-D.Reader].",
+      "down": 1,
+      "epa": 2.061,
+      "playId": 1107,
+      "posteam": "DET",
+      "qtr": 2,
+      "tags": [
+        "explosive"
+      ],
+      "wpa": 0.082,
+      "yardline100": 49,
+      "ydstogo": 10
+    },
+    {
+      "clock": "11:23",
+      "desc": "(11:23) (Shotgun) 16-J.Goff pass short middle to 0-J.Gibbs for 4 yards, TOUCHDOWN [98-D.Reader].",
+      "down": 3,
+      "epa": 2.155,
+      "playId": 1181,
+      "posteam": "DET",
+      "qtr": 2,
+      "tags": [
+        "td"
+      ],
+      "wpa": 0.061,
+      "yardline100": 4,
+      "ydstogo": 4
+    },
+    {
+      "clock": "03:12",
+      "desc": "(3:12) (Shotgun) 16-J.Goff pass deep middle to 14-A.St. Brown ran ob at NYG 40 for 30 yards (12-C.Hood).",
+      "down": 3,
+      "epa": 1.887,
+      "playId": 1723,
+      "posteam": "DET",
+      "qtr": 2,
+      "tags": [
+        "explosive"
+      ],
+      "wpa": 0.072,
+      "yardline100": 70,
+      "ydstogo": 7
+    },
+    {
+      "clock": "01:16",
+      "desc": "(1:16) 0-J.Gibbs left tackle for 20 yards, TOUCHDOWN.",
+      "down": 1,
+      "epa": 2.474,
+      "playId": 1807,
+      "posteam": "DET",
+      "qtr": 2,
+      "tags": [
+        "td",
+        "explosive"
+      ],
+      "wpa": 0.022,
+      "yardline100": 20,
+      "ydstogo": 10
+    },
+    {
+      "clock": "00:02",
+      "desc": "(:02) (Shotgun) 18-J.McCarthy scrambles right end to DET 2 for 1 yard (32-B.Branch; 55-D.Barnes). DET-32-B.Branch was injured during the play. NYG-18-J.McCarthy was injured during the play.",
+      "down": 1,
+      "epa": -3.381,
+      "playId": 2010,
+      "posteam": "NYG",
+      "qtr": 2,
+      "tags": [],
+      "wpa": -0.064,
+      "yardline100": 3,
+      "ydstogo": 3
+    },
+    {
+      "clock": "15:00",
+      "desc": "(15:00) 18-J.McCarthy pass deep left to 9-I.Likely for 40 yards, TOUCHDOWN.",
+      "down": 1,
+      "epa": 3.525,
+      "playId": 3086,
+      "posteam": "NYG",
+      "qtr": 4,
+      "tags": [
+        "td",
+        "explosive"
+      ],
+      "wpa": 0.082,
+      "yardline100": 40,
+      "ydstogo": 15
+    },
+    {
+      "clock": "11:50",
+      "desc": "(11:50) (Shotgun) 16-J.Goff sacked at NYG 44 for -8 yards (3-A.Carter). FUMBLES (3-A.Carter) [3-A.Carter], RECOVERED by NYG-96-D.Smoot at NYG 45.",
+      "down": 2,
+      "epa": -4.681,
+      "playId": 3271,
+      "posteam": "DET",
+      "qtr": 4,
+      "tags": [
+        "turnover",
+        "sack"
+      ],
+      "wpa": -0.116,
+      "yardline100": 36,
+      "ydstogo": 1
+    },
+    {
+      "clock": "10:02",
+      "desc": "(10:02) 30-B.Sauls 44 yard field goal is GOOD, Center-58-B.Mann, Holder-15-J.Stout.",
+      "down": 4,
+      "epa": 0.476,
+      "playId": 3442,
+      "posteam": "NYG",
+      "qtr": 4,
+      "tags": [
+        "fourth-down",
+        "fg"
+      ],
+      "wpa": 0.054,
+      "yardline100": 26,
+      "ydstogo": 8
+    },
+    {
+      "clock": "03:14",
+      "desc": "(3:14) 39-J.Bates 37 yard field goal is GOOD, Center-49-H.Hatten, Holder-3-J.Fox.",
+      "down": 4,
+      "epa": 0.209,
+      "playId": 3769,
+      "posteam": "DET",
+      "qtr": 4,
+      "tags": [
+        "fourth-down",
+        "fg"
+      ],
+      "wpa": 0.037,
+      "yardline100": 19,
+      "ydstogo": 18
+    }
+  ],
+  "season": 2026,
+  "week": 16
+}

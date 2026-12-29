@@ -39,6 +39,14 @@
       "season": 2026,
       "tier": "provisional",
       "week": 8
+    },
+    {
+      "gameId": "2026_16_NYG_DET",
+      "opponent": "NYG",
+      "result": "W",
+      "season": 2026,
+      "tier": "provisional",
+      "week": 16
     }
   ]
 }
